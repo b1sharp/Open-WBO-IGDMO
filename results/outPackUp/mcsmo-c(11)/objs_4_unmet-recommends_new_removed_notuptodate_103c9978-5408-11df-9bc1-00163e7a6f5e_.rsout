@@ -1,0 +1,2198 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/PackUp/4_unmet-recommends_new_removed_notuptodate_103c9978-5408-11df-9bc1-00163e7a6f5e.pbmo
+c File size is 934970 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            3                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:          8861                                                                   |
+c |  Number of hard clauses:      33763                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.05 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outPACKUP/mcsmo-c(11)/4_unmet-recommends_new_removed_notuptodate_103c9978-5408-11df-9bc1-00163e7a6f5e_.objv
+c effsols_file saved to: instances/outPACKUP/mcsmo-c(11)/4_unmet-recommends_new_removed_notuptodate_103c9978-5408-11df-9bc1-00163e7a6f5e_.effs
+c stats_file saved to: instances/outPACKUP/mcsmo-c(11)/4_unmet-recommends_new_removed_notuptodate_103c9978-5408-11df-9bc1-00163e7a6f5e_.stats
+c lbset_file saved to: instances/outPACKUP/mcsmo-c(11)/4_unmet-recommends_new_removed_notuptodate_103c9978-5408-11df-9bc1-00163e7a6f5e_.lbset
+c igdmo_file saved to: instances/outPACKUP/mcsmo-c(11)/4_unmet-recommends_new_removed_notuptodate_103c9978-5408-11df-9bc1-00163e7a6f5e_.igdmo
+c [Main] mxsolver->search()
+c [MCSMO] buildSolverMO -- nVars: 8861 nHard: 33763 nSoft: 0 nPB: 0 nObj: 3
+c [checkSatisfiability]
+c first call to solver
+c oi 20 930 312
+c updateMOEncoding
+
+c encode (function 0 upper bound: 632)
+c	min (1043)	1 x6218 1 x6219 1 x6220 1 x6221 1 x6222 1 x6223 1 x6224 1 x6225 1 x6226 1 x6227 1 x6228 1 x6229 1 x6230 1 x6231 1 x6232 1 x6233 1 x6234 1 x6235 1 x6236 1 x6237 ... (1043 lits)
+c max obj value: 1043
+c _const: 0
+c [KP::encode] rhs: 632, epsilon: 11.000000
+c offset: 1
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:632 /tmp/in-spica-63760.opb -o /tmp/out-spica-63760.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-63760.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-63760.opb /tmp/out-spica-63760.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	33229	98725	0
+c new rhs: 632
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 632)
+c vals size: 0
+c rhs < f_offset (0 < 1)
+c ????
+c n new clauses: 99356 / 99356
+c n new less clauses: 631 / 99356
+c different obj values: 631 (max: 632)
+c [KP::update]
+
+c encode (function 1 upper bound: 936)
+c	min (936)	1 x7261 1 x7262 1 x7263 1 x7264 1 x7265 1 x7266 1 x7267 1 x7268 1 x7269 1 x7270 1 x7271 1 x7272 1 x7273 1 x7274 1 x7275 1 x7276 1 x7277 1 x7278 1 x7279 1 x7280 ... (936 lits)
+c max obj value: 936
+c _const: 0
+c [KP::encode] rhs: 936, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:936 /tmp/in-spica-63760.opb -o /tmp/out-spica-63760.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-63760.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-63760.opb /tmp/out-spica-63760.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	54569	163667	0
+c new rhs: 936
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 936)
+c vals size: 0
+c n new clauses: 164603 / 164603
+c n new less clauses: 936 / 164603
+c different obj values: 936 (max: 936)
+c [KP::update]
+
+c encode (function 2 upper bound: 663)
+c	min (665)	1 x8197 1 x8198 1 x8199 1 x8200 1 x8201 1 x8202 1 x8203 1 x8204 1 x8205 1 x8206 1 x8207 1 x8208 1 x8209 1 x8210 1 x8211 1 x8212 1 x8213 1 x8214 1 x8215 1 x8216 ... (665 lits)
+c max obj value: 665
+c _const: 0
+c [KP::encode] rhs: 663, epsilon: 11.000000
+c offset: 17
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:663 /tmp/in-spica-63760.opb -o /tmp/out-spica-63760.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-63760.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-63760.opb /tmp/out-spica-63760.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	34261	101841	0
+c new rhs: 663
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 663)
+c vals size: 0
+c rhs < f_offset (16 < 17)
+c ????
+c n new clauses: 102487 / 102487
+c n new less clauses: 646 / 102487
+c different obj values: 646 (max: 663)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 33861 99357 632
+c objstats 2 55506 164604 937
+c objstats 3 34908 102488 647
+c search
+c o 19 31 76	[ 19 31 76]
+c o 19 31 73	[ 19 31 73]
+c o 19 31 63	[ 19 31 63]
+c o 19 31 42	[ 19 31 42]
+c o 17 28 26	[ 17 28 26]
+c o 17 24 24	[ 17 24 24]
+c o 16 23 23	[ 16 23 23]
+c o 16 22 23	[ 16 22 23]
+c o 15 22 23	[ 15 22 23]
+o 15 22 23
+c new optimal solution (time: 36.437)
+c o 14 36 23	[ 14 36 23]
+c o 14 35 22	[ 14 35 22]
+c o 14 34 20	[ 14 34 20]
+c o 14 33 20	[ 14 33 20]
+c o 14 32 20	[ 14 32 20]
+c o 13 32 20	[ 13 32 20]
+c o 12 32 20	[ 12 32 20]
+c o 11 32 20	[ 11 32 20]
+o 11 32 20
+c new optimal solution (time: 64.342)
+c o 12 31 21	[ 12 31 21]
+c o 11 31 21	[ 11 31 21]
+c o 11 29 21	[ 11 29 21]
+o 11 29 21
+c new optimal solution (time: 83.594)
+c o 17 28 21	[ 17 28 21]
+c o 17 27 21	[ 17 27 21]
+c o 16 27 21	[ 16 27 21]
+c o 16 26 21	[ 16 26 21]
+c o 15 25 21	[ 15 25 21]
+o 15 25 21
+c new optimal solution (time: 92.390)
+c o 14 24 38	[ 14 24 38]
+c o 14 24 37	[ 14 24 37]
+c o 14 23 37	[ 14 23 37]
+c o 14 23 36	[ 14 23 36]
+c o 14 23 34	[ 14 23 34]
+c o 14 23 32	[ 14 23 32]
+c o 14 23 31	[ 14 23 31]
+c o 14 23 30	[ 14 23 30]
+c o 14 23 29	[ 14 23 29]
+c o 14 23 28	[ 14 23 28]
+c o 14 23 27	[ 14 23 27]
+c o 13 23 26	[ 13 23 26]
+c o 12 23 26	[ 12 23 26]
+c o 11 23 26	[ 11 23 26]
+o 11 23 26
+c new optimal solution (time: 658.298)
+c o 12 23 25	[ 12 23 25]
+o 12 23 25
+c new optimal solution (time: 892.613)
+c o 13 22 26	[ 13 22 26]
+c o 13 21 26	[ 13 21 26]
+o 13 21 26
+c new optimal solution (time: 1136.667)
+c o 12 21 28	[ 12 21 28]
+c o 12 21 27	[ 12 21 27]
+o 12 21 27
+c new optimal solution (time: 1396.536)
+c o 11 22 47	[ 11 22 47]
+c o 11 22 46	[ 11 22 46]
+c o 11 22 45	[ 11 22 45]
+c o 11 22 44	[ 11 22 44]
+c o 11 22 43	[ 11 22 43]
+c o 11 22 42	[ 11 22 42]
+c o 11 22 40	[ 11 22 40]
+c o 11 22 39	[ 11 22 39]
+c o 10 22 37	[ 10 22 37]
+c o 9 22 36	[ 9 22 36]
+c o 9 21 34	[ 9 21 34]
+c o 9 19 34	[ 9 19 34]
+c o 9 19 33	[ 9 19 33]
+o 9 19 33
+c new optimal solution (time: 1511.553)
+c o 8 24 83	[ 8 24 83]
+c o 8 24 82	[ 8 24 82]
+c o 8 24 72	[ 8 24 72]
+c o 8 24 61	[ 8 24 61]
+c o 8 24 54	[ 8 24 54]
+c o 8 24 48	[ 8 24 48]
+c o 8 24 42	[ 8 24 42]
+c o 8 24 40	[ 8 24 40]
+c o 8 24 39	[ 8 24 39]
+c o 7 23 37	[ 7 23 37]
+c o 7 23 35	[ 7 23 35]
+c o 7 22 35	[ 7 22 35]
+c o 7 22 34	[ 7 22 34]
+c o 7 22 33	[ 7 22 33]
+c o 7 22 32	[ 7 22 32]
+c o 7 22 31	[ 7 22 31]
+o 7 22 31
+c new optimal solution (time: 1540.343)
+c o 6 31 33	[ 6 31 33]
+c o 6 31 32	[ 6 31 32]
+c o 6 31 31	[ 6 31 31]
+c o 6 30 29	[ 6 30 29]
+c o 6 29 29	[ 6 29 29]
+c o 6 28 29	[ 6 28 29]
+c o 6 28 28	[ 6 28 28]
+c o 6 27 27	[ 6 27 27]
+o 6 27 27
+c new optimal solution (time: 1564.279)
+c o 6 26 41	[ 6 26 41]
+c o 6 25 40	[ 6 25 40]
+c o 6 24 40	[ 6 24 40]
+c o 6 24 39	[ 6 24 39]
+c o 6 24 38	[ 6 24 38]
+c o 6 23 38	[ 6 23 38]
+c o 6 23 35	[ 6 23 35]
+c o 6 23 32	[ 6 23 32]
+c o 6 23 31	[ 6 23 31]
+o 6 23 31
+c new optimal solution (time: 1571.226)
+c o 7 21 85	[ 7 21 85]
+c o 7 21 83	[ 7 21 83]
+c o 7 20 83	[ 7 20 83]
+c o 7 20 81	[ 7 20 81]
+c o 7 20 80	[ 7 20 80]
+c o 7 20 79	[ 7 20 79]
+c o 7 20 78	[ 7 20 78]
+c o 7 20 76	[ 7 20 76]
+c o 7 20 75	[ 7 20 75]
+c o 7 19 74	[ 7 19 74]
+c o 7 19 59	[ 7 19 59]
+c o 7 18 53	[ 7 18 53]
+c o 7 18 45	[ 7 18 45]
+c o 7 18 43	[ 7 18 43]
+c o 7 18 40	[ 7 18 40]
+o 7 18 40
+c new optimal solution (time: 1588.403)
+c o 7 17 65	[ 7 17 65]
+c o 7 17 63	[ 7 17 63]
+c o 7 17 62	[ 7 17 62]
+c o 7 17 61	[ 7 17 61]
+c o 7 17 60	[ 7 17 60]
+c o 7 17 58	[ 7 17 58]
+c o 7 17 57	[ 7 17 57]
+c o 7 17 56	[ 7 17 56]
+c o 7 17 55	[ 7 17 55]
+c o 7 17 54	[ 7 17 54]
+c o 7 17 52	[ 7 17 52]
+c o 7 17 50	[ 7 17 50]
+c o 7 17 49	[ 7 17 49]
+c o 7 17 47	[ 7 17 47]
+c o 7 17 46	[ 7 17 46]
+c o 7 17 45	[ 7 17 45]
+c o 7 17 44	[ 7 17 44]
+c o 7 17 43	[ 7 17 43]
+c o 7 17 42	[ 7 17 42]
+o 7 17 42
+c new optimal solution (time: 1600.521)
+c o 14 15 42	[ 14 15 42]
+c o 13 15 42	[ 13 15 42]
+c o 13 15 41	[ 13 15 41]
+c o 13 15 39	[ 13 15 39]
+c o 13 14 39	[ 13 14 39]
+c o 13 14 37	[ 13 14 37]
+c o 13 14 36	[ 13 14 36]
+c o 13 14 35	[ 13 14 35]
+o 13 14 35
+c new optimal solution (time: 1659.645)
+c o 12 18 38	[ 12 18 38]
+c o 12 18 37	[ 12 18 37]
+c o 11 18 37	[ 11 18 37]
+c o 10 18 37	[ 10 18 37]
+c o 10 17 37	[ 10 17 37]
+c o 10 17 35	[ 10 17 35]
+o 10 17 35
+c new optimal solution (time: 1762.542)
+c o 12 16 42	[ 12 16 42]
+c o 12 16 41	[ 12 16 41]
+c o 12 16 36	[ 12 16 36]
+c o 12 16 33	[ 12 16 33]
+o 12 16 33
+c new optimal solution (time: 1838.906)
+c o 11 16 45	[ 11 16 45]
+c o 11 16 44	[ 11 16 44]
+c o 11 16 43	[ 11 16 43]
+c o 11 16 42	[ 11 16 42]
+c o 11 16 40	[ 11 16 40]
+c o 11 16 38	[ 11 16 38]
+c o 11 16 37	[ 11 16 37]
+c o 11 16 35	[ 11 16 35]
+o 11 16 35
+c new optimal solution (time: 1894.347)
+c o 10 25 30	[ 10 25 30]
+c o 10 22 30	[ 10 22 30]
+c o 10 22 29	[ 10 22 29]
+c o 10 22 28	[ 10 22 28]
+o 10 22 28
+c new optimal solution (time: 2136.054)
+c o 11 21 32	[ 11 21 32]
+c o 11 21 31	[ 11 21 31]
+c o 11 21 29	[ 11 21 29]
+c o 11 21 28	[ 11 21 28]
+o 11 21 28
+c new optimal solution (time: 2319.209)
+c o 9 26 29	[ 9 26 29]
+c o 9 26 28	[ 9 26 28]
+c o 9 26 27	[ 9 26 27]
+c o 9 25 26	[ 9 25 26]
+o 9 25 26
+c new optimal solution (time: 2501.142)
+c o 8 27 25	[ 8 27 25]
+o 8 27 25
+c new optimal solution (time: 2574.732)
+c o 7 32 26	[ 7 32 26]
+c o 7 31 26	[ 7 31 26]
+c o 7 30 26	[ 7 30 26]
+c o 7 29 26	[ 7 29 26]
+c o 7 29 25	[ 7 29 25]
+c o 7 28 25	[ 7 28 25]
+o 7 28 25
+c new optimal solution (time: 2610.888)
+c o 7 27 26	[ 7 27 26]
+o 7 27 26
+c new optimal solution (time: 2640.552)
+c o 6 35 26	[ 6 35 26]
+c o 6 34 26	[ 6 34 26]
+c o 6 33 26	[ 6 33 26]
+c o 6 32 26	[ 6 32 26]
+c o 6 31 26	[ 6 31 26]
+c o 6 30 26	[ 6 30 26]
+c o 6 29 26	[ 6 29 26]
+c o 6 29 25	[ 6 29 25]
+o 6 29 25
+c new optimal solution (time: 2648.080)
+c o 5 44 25	[ 5 44 25]
+c o 5 43 25	[ 5 43 25]
+c o 5 42 25	[ 5 42 25]
+c o 5 41 25	[ 5 41 25]
+c o 5 40 25	[ 5 40 25]
+c o 5 39 25	[ 5 39 25]
+c o 5 38 25	[ 5 38 25]
+c o 5 37 25	[ 5 37 25]
+c o 4 36 25	[ 4 36 25]
+c o 4 35 25	[ 4 35 25]
+c o 4 34 25	[ 4 34 25]
+c o 4 33 25	[ 4 33 25]
+c o 4 32 25	[ 4 32 25]
+o 4 32 25
+c new optimal solution (time: 2649.851)
+c o 5 36 24	[ 5 36 24]
+c o 5 34 24	[ 5 34 24]
+c o 5 33 24	[ 5 33 24]
+c o 5 32 24	[ 5 32 24]
+c o 5 31 24	[ 5 31 24]
+o 5 31 24
+c new optimal solution (time: 2656.262)
+c o 5 48 22	[ 5 48 22]
+c o 5 47 22	[ 5 47 22]
+c o 5 46 22	[ 5 46 22]
+c o 5 45 22	[ 5 45 22]
+c o 5 44 22	[ 5 44 22]
+c o 5 43 22	[ 5 43 22]
+c o 5 42 22	[ 5 42 22]
+c o 5 41 22	[ 5 41 22]
+c o 5 41 21	[ 5 41 21]
+c o 5 40 21	[ 5 40 21]
+c o 5 39 21	[ 5 39 21]
+c o 5 38 21	[ 5 38 21]
+c o 5 37 21	[ 5 37 21]
+o 5 37 21
+c new optimal solution (time: 2659.029)
+c o 5 30 42	[ 5 30 42]
+c o 5 30 41	[ 5 30 41]
+c o 5 30 40	[ 5 30 40]
+c o 5 30 39	[ 5 30 39]
+c o 5 29 38	[ 5 29 38]
+c o 5 29 35	[ 5 29 35]
+c o 5 28 35	[ 5 28 35]
+c o 5 27 35	[ 5 27 35]
+c o 5 27 33	[ 5 27 33]
+c o 5 26 33	[ 5 26 33]
+c o 5 26 31	[ 5 26 31]
+c o 5 26 30	[ 5 26 30]
+c o 5 25 30	[ 5 25 30]
+o 5 25 30
+c new optimal solution (time: 2662.138)
+c o 5 24 68	[ 5 24 68]
+c o 5 24 67	[ 5 24 67]
+c o 5 24 64	[ 5 24 64]
+c o 5 23 63	[ 5 23 63]
+c o 5 22 62	[ 5 22 62]
+c o 5 22 61	[ 5 22 61]
+c o 5 22 58	[ 5 22 58]
+c o 5 22 55	[ 5 22 55]
+c o 5 22 54	[ 5 22 54]
+c o 5 21 54	[ 5 21 54]
+c o 5 21 48	[ 5 21 48]
+c o 5 21 47	[ 5 21 47]
+c o 5 21 44	[ 5 21 44]
+c o 5 21 43	[ 5 21 43]
+c o 5 21 42	[ 5 21 42]
+c o 5 20 42	[ 5 20 42]
+o 5 20 42
+c new optimal solution (time: 2665.795)
+c o 9 14 85	[ 9 14 85]
+c o 9 11 83	[ 9 11 83]
+c o 9 11 82	[ 9 11 82]
+c o 9 11 70	[ 9 11 70]
+c o 9 11 69	[ 9 11 69]
+c o 9 11 66	[ 9 11 66]
+c o 9 11 62	[ 9 11 62]
+c o 9 11 61	[ 9 11 61]
+c o 9 11 60	[ 9 11 60]
+c o 9 11 59	[ 9 11 59]
+c o 9 11 57	[ 9 11 57]
+o 9 11 57
+c new optimal solution (time: 2672.959)
+c o 4 26 62	[ 4 26 62]
+c o 4 26 61	[ 4 26 61]
+c o 4 26 60	[ 4 26 60]
+c o 4 25 60	[ 4 25 60]
+c o 4 25 48	[ 4 25 48]
+c o 4 25 45	[ 4 25 45]
+c o 4 25 42	[ 4 25 42]
+c o 4 25 39	[ 4 25 39]
+c o 4 25 38	[ 4 25 38]
+c o 4 25 37	[ 4 25 37]
+c o 4 25 36	[ 4 25 36]
+c o 4 25 35	[ 4 25 35]
+c o 4 25 34	[ 4 25 34]
+o 4 25 34
+c new optimal solution (time: 2675.276)
+c o 17 20 32	[ 17 20 32]
+c o 16 20 32	[ 16 20 32]
+c o 16 20 30	[ 16 20 30]
+c o 16 20 29	[ 16 20 29]
+c o 15 20 29	[ 15 20 29]
+c o 15 20 28	[ 15 20 28]
+c o 15 19 28	[ 15 19 28]
+c o 15 17 28	[ 15 17 28]
+o 15 17 28
+c new optimal solution (time: 2715.337)
+c o 21 16 28	[ 21 16 28]
+c o 20 16 28	[ 20 16 28]
+c o 19 16 28	[ 19 16 28]
+c o 17 16 28	[ 17 16 28]
+c o 17 16 27	[ 17 16 27]
+o 17 16 27
+c new optimal solution (time: 2723.761)
+c o 20 15 28	[ 20 15 28]
+c o 19 15 28	[ 19 15 28]
+c o 18 15 28	[ 18 15 28]
+c o 18 15 27	[ 18 15 27]
+o 18 15 27
+c new optimal solution (time: 2725.766)
+c o 14 20 32	[ 14 20 32]
+c o 14 20 30	[ 14 20 30]
+c o 14 19 30	[ 14 19 30]
+c o 14 18 30	[ 14 18 30]
+c o 14 18 29	[ 14 18 29]
+c o 14 18 28	[ 14 18 28]
+o 14 18 28
+c new optimal solution (time: 2860.730)
+c o 15 20 27	[ 15 20 27]
+c o 15 19 27	[ 15 19 27]
+c o 14 19 27	[ 14 19 27]
+o 14 19 27
+c new optimal solution (time: 3026.686)
+c o 15 19 26	[ 15 19 26]
+o 15 19 26
+c new optimal solution (time: 3070.093)
+c o 12 28 24	[ 12 28 24]
+c o 11 28 24	[ 11 28 24]
+c o 10 28 24	[ 10 28 24]
+c o 9 28 24	[ 9 28 24]
+c o 9 27 24	[ 9 27 24]
+o 9 27 24
+c new optimal solution (time: 3162.650)
+c o 8 28 24	[ 8 28 24]
+o 8 28 24
+c new optimal solution (time: 3187.404)
+c o 8 35 23	[ 8 35 23]
+c o 8 34 23	[ 8 34 23]
+c o 8 34 22	[ 8 34 22]
+c o 8 33 22	[ 8 33 22]
+c o 8 33 21	[ 8 33 21]
+c o 8 32 21	[ 8 32 21]
+o 8 32 21
+c new optimal solution (time: 3192.409)
+c o 14 39 19	[ 14 39 19]
+c o 14 38 19	[ 14 38 19]
+c o 14 37 19	[ 14 37 19]
+c o 14 36 19	[ 14 36 19]
+c o 13 36 19	[ 13 36 19]
+c o 13 35 19	[ 13 35 19]
+c o 12 35 19	[ 12 35 19]
+c o 12 34 19	[ 12 34 19]
+o 12 34 19
+c new optimal solution (time: 3208.014)
+c o 18 38 18	[ 18 38 18]
+c o 17 38 18	[ 17 38 18]
+c o 16 38 18	[ 16 38 18]
+c o 16 37 18	[ 16 37 18]
+c o 16 36 18	[ 16 36 18]
+c o 16 34 18	[ 16 34 18]
+c o 15 34 18	[ 15 34 18]
+o 15 34 18
+c new optimal solution (time: 3213.438)
+c o 10 30 23	[ 10 30 23]
+c o 10 29 23	[ 10 29 23]
+c o 10 28 23	[ 10 28 23]
+c o 9 28 23	[ 9 28 23]
+o 9 28 23
+c new optimal solution (time: 3240.370)
+c o 12 27 23	[ 12 27 23]
+c o 11 27 23	[ 11 27 23]
+c o 11 26 23	[ 11 26 23]
+o 11 26 23
+c new optimal solution (time: 3280.836)
+c o 10 41 20	[ 10 41 20]
+c o 10 40 20	[ 10 40 20]
+c o 10 39 20	[ 10 39 20]
+c o 10 38 20	[ 10 38 20]
+c o 10 37 20	[ 10 37 20]
+c o 10 36 20	[ 10 36 20]
+c o 10 35 20	[ 10 35 20]
+c o 10 34 20	[ 10 34 20]
+c o 10 33 20	[ 10 33 20]
+o 10 33 20
+c new optimal solution (time: 3297.795)
+c o 3 38 38	[ 3 38 38]
+c o 3 36 37	[ 3 36 37]
+c o 3 35 37	[ 3 35 37]
+c o 3 34 37	[ 3 34 37]
+c o 3 34 36	[ 3 34 36]
+c o 3 34 34	[ 3 34 34]
+c o 3 33 34	[ 3 33 34]
+c o 3 32 34	[ 3 32 34]
+c o 3 32 33	[ 3 32 33]
+c o 3 31 33	[ 3 31 33]
+c o 3 31 32	[ 3 31 32]
+c o 3 31 30	[ 3 31 30]
+c o 3 31 29	[ 3 31 29]
+o 3 31 29
+c new optimal solution (time: 3300.393)
+c o 4 30 33	[ 4 30 33]
+c o 4 30 31	[ 4 30 31]
+c o 4 29 30	[ 4 29 30]
+c o 4 29 29	[ 4 29 29]
+c o 4 28 29	[ 4 28 29]
+o 4 28 29
+c new optimal solution (time: 3301.744)
+c o 5 30 27	[ 5 30 27]
+c o 5 30 26	[ 5 30 26]
+c o 5 29 26	[ 5 29 26]
+o 5 29 26
+c new optimal solution (time: 3305.351)
+c o 5 17 84	[ 5 17 84]
+c o 5 17 83	[ 5 17 83]
+c o 5 17 82	[ 5 17 82]
+c o 5 17 79	[ 5 17 79]
+c o 5 17 74	[ 5 17 74]
+c o 5 16 64	[ 5 16 64]
+c o 5 16 60	[ 5 16 60]
+o 5 16 60
+c new optimal solution (time: 3306.904)
+c o 5 15 82	[ 5 15 82]
+c o 5 15 81	[ 5 15 81]
+c o 5 15 79	[ 5 15 79]
+c o 5 15 78	[ 5 15 78]
+c o 5 15 77	[ 5 15 77]
+c o 5 15 66	[ 5 15 66]
+o 5 15 66
+c new optimal solution (time: 3307.456)
+c o 8 12 88	[ 8 12 88]
+c o 8 12 85	[ 8 12 85]
+c o 8 12 69	[ 8 12 69]
+c o 8 12 68	[ 8 12 68]
+c o 8 12 67	[ 8 12 67]
+c o 8 12 64	[ 8 12 64]
+c o 8 12 62	[ 8 12 62]
+c o 8 12 61	[ 8 12 61]
+c o 8 12 58	[ 8 12 58]
+c o 8 12 57	[ 8 12 57]
+o 8 12 57
+c new optimal solution (time: 3312.209)
+c o 9 10 89	[ 9 10 89]
+c o 9 10 88	[ 9 10 88]
+c o 9 10 85	[ 9 10 85]
+c o 9 10 83	[ 9 10 83]
+c o 9 10 82	[ 9 10 82]
+c o 9 10 80	[ 9 10 80]
+c o 9 10 79	[ 9 10 79]
+c o 9 10 68	[ 9 10 68]
+c o 9 10 67	[ 9 10 67]
+c o 9 10 66	[ 9 10 66]
+c o 9 10 65	[ 9 10 65]
+c o 9 10 63	[ 9 10 63]
+c o 9 10 62	[ 9 10 62]
+o 9 10 62
+c new optimal solution (time: 3315.872)
+c o 13 9 60	[ 13 9 60]
+c o 13 9 58	[ 13 9 58]
+c o 13 9 57	[ 13 9 57]
+c o 12 9 57	[ 12 9 57]
+c o 12 9 56	[ 12 9 56]
+c o 12 9 55	[ 12 9 55]
+c o 12 9 53	[ 12 9 53]
+c o 12 9 52	[ 12 9 52]
+o 12 9 52
+c new optimal solution (time: 3330.275)
+c o 20 9 49	[ 20 9 49]
+c o 19 9 49	[ 19 9 49]
+c o 18 9 49	[ 18 9 49]
+c o 17 9 49	[ 17 9 49]
+c o 16 9 49	[ 16 9 49]
+c o 15 9 49	[ 15 9 49]
+c o 15 9 48	[ 15 9 48]
+c o 15 9 47	[ 15 9 47]
+c o 15 9 46	[ 15 9 46]
+c o 15 9 43	[ 15 9 43]
+c o 15 9 42	[ 15 9 42]
+o 15 9 42
+c new optimal solution (time: 3344.673)
+c o 16 13 41	[ 16 13 41]
+c o 15 13 41	[ 15 13 41]
+c o 15 13 39	[ 15 13 39]
+c o 15 13 37	[ 15 13 37]
+c o 14 13 36	[ 14 13 36]
+c o 14 13 35	[ 14 13 35]
+o 14 13 35
+c new optimal solution (time: 3364.468)
+c o 19 12 41	[ 19 12 41]
+c o 19 12 38	[ 19 12 38]
+c o 19 12 36	[ 19 12 36]
+c o 19 12 35	[ 19 12 35]
+c o 18 12 35	[ 18 12 35]
+c o 17 12 35	[ 17 12 35]
+c o 17 12 34	[ 17 12 34]
+c o 16 12 34	[ 16 12 34]
+c o 16 12 33	[ 16 12 33]
+o 16 12 33
+c new optimal solution (time: 3368.477)
+c o 8 21 39	[ 8 21 39]
+c o 8 20 39	[ 8 20 39]
+c o 8 19 39	[ 8 19 39]
+c o 8 18 39	[ 8 18 39]
+c o 8 18 38	[ 8 18 38]
+c o 8 18 37	[ 8 18 37]
+o 8 18 37
+c new optimal solution (time: 3396.552)
+c o 8 25 29	[ 8 25 29]
+c o 8 24 29	[ 8 24 29]
+c o 8 24 28	[ 8 24 28]
+o 8 24 28
+c new optimal solution (time: 3541.668)
+c o 18 21 25	[ 18 21 25]
+c o 18 21 24	[ 18 21 24]
+c o 17 21 24	[ 17 21 24]
+c o 16 21 24	[ 16 21 24]
+c o 15 21 24	[ 15 21 24]
+o 15 21 24
+c new optimal solution (time: 3584.572)
+c o 16 20 24	[ 16 20 24]
+o 16 20 24
+c new optimal solution (time: 3592.458)
+c o 17 20 23	[ 17 20 23]
+o 17 20 23
+c new optimal solution (time: 3593.907)
+c o 13 20 32	[ 13 20 32]
+c o 13 19 32	[ 13 19 32]
+c o 13 18 30	[ 13 18 30]
+c o 13 18 29	[ 13 18 29]
+o 13 18 29
+c new optimal solution (time: 3795.451)
+c o 14 17 31	[ 14 17 31]
+c o 14 17 30	[ 14 17 30]
+c o 14 17 29	[ 14 17 29]
+o 14 17 29
+c new optimal solution (time: 3854.845)
+c o 17 14 32	[ 17 14 32]
+c o 17 14 31	[ 17 14 31]
+c o 17 14 30	[ 17 14 30]
+c o 16 14 30	[ 16 14 30]
+o 16 14 30
+c new optimal solution (time: 3859.615)
+c o 20 14 29	[ 20 14 29]
+c o 19 14 29	[ 19 14 29]
+c o 19 14 28	[ 19 14 28]
+c o 19 14 27	[ 19 14 27]
+o 19 14 27
+c new optimal solution (time: 3860.221)
+c o 3 50 24	[ 3 50 24]
+c o 3 48 23	[ 3 48 23]
+c o 3 47 22	[ 3 47 22]
+c o 3 46 21	[ 3 46 21]
+c o 3 45 21	[ 3 45 21]
+c o 3 44 21	[ 3 44 21]
+c o 3 43 21	[ 3 43 21]
+o 3 43 21
+c new optimal solution (time: 3861.341)
+c o 6 44 20	[ 6 44 20]
+c o 5 44 20	[ 5 44 20]
+c o 5 43 20	[ 5 43 20]
+c o 5 42 20	[ 5 42 20]
+c o 5 41 20	[ 5 41 20]
+c o 5 40 20	[ 5 40 20]
+o 5 40 20
+c new optimal solution (time: 3862.276)
+c o 5 36 23	[ 5 36 23]
+c o 5 35 23	[ 5 35 23]
+c o 5 34 23	[ 5 34 23]
+c o 5 33 23	[ 5 33 23]
+o 5 33 23
+c new optimal solution (time: 3864.921)
+c o 4 42 23	[ 4 42 23]
+c o 4 41 23	[ 4 41 23]
+c o 4 40 23	[ 4 40 23]
+c o 4 39 23	[ 4 39 23]
+c o 4 38 23	[ 4 38 23]
+c o 4 37 23	[ 4 37 23]
+c o 4 36 23	[ 4 36 23]
+c o 4 35 23	[ 4 35 23]
+o 4 35 23
+c new optimal solution (time: 3867.069)
+c o 7 36 22	[ 7 36 22]
+c o 7 35 22	[ 7 35 22]
+c o 7 34 22	[ 7 34 22]
+c o 7 33 22	[ 7 33 22]
+c o 7 32 22	[ 7 32 22]
+c o 7 31 22	[ 7 31 22]
+o 7 31 22
+c new optimal solution (time: 3870.966)
+c o 15 31 20	[ 15 31 20]
+c o 14 31 20	[ 14 31 20]
+c o 14 30 20	[ 14 30 20]
+c o 13 30 20	[ 13 30 20]
+o 13 30 20
+c new optimal solution (time: 3883.817)
+c o 16 29 20	[ 16 29 20]
+c o 16 28 20	[ 16 28 20]
+c o 15 28 20	[ 15 28 20]
+o 15 28 20
+c new optimal solution (time: 3889.974)
+c o 18 27 20	[ 18 27 20]
+c o 17 27 20	[ 17 27 20]
+c o 16 27 20	[ 16 27 20]
+o 16 27 20
+c new optimal solution (time: 3892.355)
+c o 20 27 19	[ 20 27 19]
+c o 19 27 19	[ 19 27 19]
+o 19 27 19
+c new optimal solution (time: 3892.514)
+c o 9 49 19	[ 9 49 19]
+c o 7 48 19	[ 7 48 19]
+c o 7 47 19	[ 7 47 19]
+c o 7 46 19	[ 7 46 19]
+c o 7 45 19	[ 7 45 19]
+c o 7 45 18	[ 7 45 18]
+c o 7 44 18	[ 7 44 18]
+c o 6 44 18	[ 6 44 18]
+o 6 44 18
+c new optimal solution (time: 3893.316)
+c o 10 43 19	[ 10 43 19]
+c o 9 43 19	[ 9 43 19]
+c o 9 42 19	[ 9 42 19]
+c o 9 41 19	[ 9 41 19]
+c o 9 40 19	[ 9 40 19]
+c o 9 39 19	[ 9 39 19]
+c o 9 38 19	[ 9 38 19]
+c o 9 37 19	[ 9 37 19]
+o 9 37 19
+c new optimal solution (time: 3901.110)
+c o 2 58 18	[ 2 58 18]
+o 2 58 18
+c new optimal solution (time: 3902.326)
+c o 4 57 18	[ 4 57 18]
+c o 3 57 18	[ 3 57 18]
+c o 3 56 18	[ 3 56 18]
+c o 3 54 18	[ 3 54 18]
+c o 3 53 18	[ 3 53 18]
+o 3 53 18
+c new optimal solution (time: 3902.513)
+c o 4 53 17	[ 4 53 17]
+o 4 53 17
+c new optimal solution (time: 3902.554)
+c o 8 41 19	[ 8 41 19]
+c o 8 40 19	[ 8 40 19]
+c o 8 39 19	[ 8 39 19]
+c o 8 38 19	[ 8 38 19]
+o 8 38 19
+c new optimal solution (time: 3905.356)
+c o 7 42 19	[ 7 42 19]
+c o 7 41 19	[ 7 41 19]
+c o 7 40 19	[ 7 40 19]
+c o 7 39 19	[ 7 39 19]
+o 7 39 19
+c new optimal solution (time: 3908.127)
+c o 5 52 18	[ 5 52 18]
+c o 5 51 18	[ 5 51 18]
+c o 5 49 18	[ 5 49 18]
+c o 5 48 18	[ 5 48 18]
+c o 5 47 18	[ 5 47 18]
+c o 5 46 18	[ 5 46 18]
+o 5 46 18
+c new optimal solution (time: 3908.570)
+c o 10 48 17	[ 10 48 17]
+c o 9 47 17	[ 9 47 17]
+c o 9 46 17	[ 9 46 17]
+c o 9 45 17	[ 9 45 17]
+c o 9 44 17	[ 9 44 17]
+c o 9 43 17	[ 9 43 17]
+o 9 43 17
+c new optimal solution (time: 3909.427)
+c o 9 42 18	[ 9 42 18]
+c o 8 41 18	[ 8 41 18]
+o 8 41 18
+c new optimal solution (time: 3912.438)
+c o 13 39 18	[ 13 39 18]
+c o 12 39 18	[ 12 39 18]
+c o 12 38 18	[ 12 38 18]
+c o 11 38 18	[ 11 38 18]
+o 11 38 18
+c new optimal solution (time: 3921.400)
+c o 16 42 17	[ 16 42 17]
+c o 15 42 17	[ 15 42 17]
+c o 15 41 17	[ 15 41 17]
+c o 14 40 17	[ 14 40 17]
+c o 13 40 17	[ 13 40 17]
+c o 13 39 17	[ 13 39 17]
+o 13 39 17
+c new optimal solution (time: 3924.814)
+c o 12 42 17	[ 12 42 17]
+c o 12 41 17	[ 12 41 17]
+c o 11 41 17	[ 11 41 17]
+o 11 41 17
+c new optimal solution (time: 3931.258)
+c o 18 38 17	[ 18 38 17]
+c o 17 38 17	[ 17 38 17]
+c o 17 37 17	[ 17 37 17]
+c o 15 37 17	[ 15 37 17]
+o 15 37 17
+c new optimal solution (time: 3933.622)
+c o 20 36 17	[ 20 36 17]
+c o 18 36 17	[ 18 36 17]
+c o 17 36 17	[ 17 36 17]
+c o 17 35 17	[ 17 35 17]
+o 17 35 17
+c new optimal solution (time: 3934.385)
+c o 14 37 18	[ 14 37 18]
+c o 14 36 18	[ 14 36 18]
+c o 14 35 18	[ 14 35 18]
+o 14 35 18
+c new optimal solution (time: 3942.370)
+c o 18 33 18	[ 18 33 18]
+c o 17 33 18	[ 17 33 18]
+c o 17 32 18	[ 17 32 18]
+o 17 32 18
+c new optimal solution (time: 3944.091)
+c o 20 33 17	[ 20 33 17]
+c o 20 32 17	[ 20 32 17]
+o 20 32 17
+c new optimal solution (time: 3944.193)
+c o 21 30 18	[ 21 30 18]
+c o 20 29 18	[ 20 29 18]
+o 20 29 18
+c new optimal solution (time: 3944.250)
+c o 19 30 18	[ 19 30 18]
+o 19 30 18
+c new optimal solution (time: 3944.360)
+c o 18 31 18	[ 18 31 18]
+o 18 31 18
+c new optimal solution (time: 3944.660)
+c o 17 31 19	[ 17 31 19]
+c o 16 31 19	[ 16 31 19]
+c o 15 31 19	[ 15 31 19]
+o 15 31 19
+c new optimal solution (time: 3949.378)
+c o 18 30 19	[ 18 30 19]
+c o 17 30 19	[ 17 30 19]
+c o 16 30 19	[ 16 30 19]
+o 16 30 19
+c new optimal solution (time: 3952.698)
+c o 17 8 87	[ 17 8 87]
+c o 16 8 86	[ 16 8 86]
+c o 16 8 85	[ 16 8 85]
+c o 16 8 69	[ 16 8 69]
+c o 15 8 60	[ 15 8 60]
+c o 15 8 50	[ 15 8 50]
+c o 15 8 47	[ 15 8 47]
+c o 15 8 46	[ 15 8 46]
+c o 15 8 44	[ 15 8 44]
+o 15 8 44
+c new optimal solution (time: 3978.101)
+c o 15 15 34	[ 15 15 34]
+c o 15 15 33	[ 15 15 33]
+c o 15 15 32	[ 15 15 32]
+c o 15 15 31	[ 15 15 31]
+c o 15 15 30	[ 15 15 30]
+o 15 15 30
+c new optimal solution (time: 3988.044)
+c o 16 16 29	[ 16 16 29]
+c o 15 16 29	[ 15 16 29]
+o 15 16 29
+c new optimal solution (time: 4007.113)
+c o 18 7 51	[ 18 7 51]
+c o 18 7 48	[ 18 7 48]
+c o 17 7 45	[ 17 7 45]
+c o 17 7 44	[ 17 7 44]
+c o 17 7 43	[ 17 7 43]
+c o 17 7 42	[ 17 7 42]
+o 17 7 42
+c new optimal solution (time: 4007.676)
+c o 20 9 40	[ 20 9 40]
+c o 19 8 39	[ 19 8 39]
+c o 19 8 37	[ 19 8 37]
+o 19 8 37
+c new optimal solution (time: 4008.001)
+c o 16 5 64	[ 16 5 64]
+c o 16 5 63	[ 16 5 63]
+c o 16 5 62	[ 16 5 62]
+c o 16 5 58	[ 16 5 58]
+c o 16 5 55	[ 16 5 55]
+c o 16 5 54	[ 16 5 54]
+c o 16 5 53	[ 16 5 53]
+c o 16 5 52	[ 16 5 52]
+o 16 5 52
+c new optimal solution (time: 4008.869)
+c o 15 6 58	[ 15 6 58]
+c o 15 6 57	[ 15 6 57]
+c o 15 6 56	[ 15 6 56]
+c o 15 6 53	[ 15 6 53]
+c o 15 6 52	[ 15 6 52]
+o 15 6 52
+c new optimal solution (time: 4011.390)
+c o 14 6 91	[ 14 6 91]
+c o 14 6 90	[ 14 6 90]
+c o 14 5 89	[ 14 5 89]
+c o 14 5 88	[ 14 5 88]
+c o 14 5 87	[ 14 5 87]
+c o 14 5 86	[ 14 5 86]
+c o 14 5 84	[ 14 5 84]
+c o 14 5 83	[ 14 5 83]
+c o 14 5 81	[ 14 5 81]
+c o 14 5 80	[ 14 5 80]
+c o 14 5 79	[ 14 5 79]
+c o 14 5 78	[ 14 5 78]
+c o 14 5 77	[ 14 5 77]
+c o 14 5 66	[ 14 5 66]
+c o 14 5 63	[ 14 5 63]
+c o 14 5 62	[ 14 5 62]
+o 14 5 62
+c new optimal solution (time: 4013.711)
+c o 14 3 91	[ 14 3 91]
+c o 14 3 90	[ 14 3 90]
+c o 14 3 89	[ 14 3 89]
+c o 14 3 88	[ 14 3 88]
+c o 14 3 85	[ 14 3 85]
+o 14 3 85
+c new optimal solution (time: 4014.184)
+c o 16 4 84	[ 16 4 84]
+c o 15 4 82	[ 15 4 82]
+c o 15 4 79	[ 15 4 79]
+c o 15 4 68	[ 15 4 68]
+c o 15 4 63	[ 15 4 63]
+c o 15 4 62	[ 15 4 62]
+o 15 4 62
+c new optimal solution (time: 4014.807)
+c o 13 6 89	[ 13 6 89]
+c o 13 6 88	[ 13 6 88]
+c o 13 6 87	[ 13 6 87]
+c o 13 6 81	[ 13 6 81]
+c o 13 6 79	[ 13 6 79]
+c o 13 6 72	[ 13 6 72]
+c o 13 6 70	[ 13 6 70]
+c o 13 6 67	[ 13 6 67]
+c o 13 6 66	[ 13 6 66]
+c o 13 6 63	[ 13 6 63]
+c o 13 6 62	[ 13 6 62]
+o 13 6 62
+c new optimal solution (time: 4018.139)
+c o 13 13 51	[ 13 13 51]
+c o 13 13 49	[ 13 13 49]
+c o 13 13 46	[ 13 13 46]
+c o 13 13 44	[ 13 13 44]
+c o 13 13 41	[ 13 13 41]
+c o 13 12 41	[ 13 12 41]
+c o 13 12 39	[ 13 12 39]
+o 13 12 39
+c new optimal solution (time: 4042.099)
+c o 15 12 38	[ 15 12 38]
+c o 15 12 37	[ 15 12 37]
+c o 14 12 37	[ 14 12 37]
+o 14 12 37
+c new optimal solution (time: 4059.929)
+c o 11 15 56	[ 11 15 56]
+c o 11 15 53	[ 11 15 53]
+c o 11 14 51	[ 11 14 51]
+c o 11 13 49	[ 11 13 49]
+c o 11 13 47	[ 11 13 47]
+c o 10 13 47	[ 10 13 47]
+c o 10 13 45	[ 10 13 45]
+c o 10 13 44	[ 10 13 44]
+o 10 13 44
+c new optimal solution (time: 4080.199)
+c o 12 15 43	[ 12 15 43]
+c o 12 15 42	[ 12 15 42]
+c o 12 15 41	[ 12 15 41]
+c o 12 15 40	[ 12 15 40]
+c o 12 15 39	[ 12 15 39]
+c o 12 14 39	[ 12 14 39]
+c o 12 14 38	[ 12 14 38]
+c o 12 14 37	[ 12 14 37]
+o 12 14 37
+c new optimal solution (time: 4125.213)
+c o 12 12 51	[ 12 12 51]
+c o 12 12 48	[ 12 12 48]
+c o 12 12 47	[ 12 12 47]
+c o 12 12 46	[ 12 12 46]
+c o 12 12 44	[ 12 12 44]
+c o 12 12 43	[ 12 12 43]
+c o 12 12 42	[ 12 12 42]
+o 12 12 42
+c new optimal solution (time: 4149.525)
+c o 11 7 85	[ 11 7 85]
+c o 11 7 82	[ 11 7 82]
+c o 11 7 80	[ 11 7 80]
+c o 11 7 69	[ 11 7 69]
+c o 11 7 68	[ 11 7 68]
+o 11 7 68
+c new optimal solution (time: 4152.015)
+c o 10 8 91	[ 10 8 91]
+c o 10 8 90	[ 10 8 90]
+c o 10 8 89	[ 10 8 89]
+c o 10 8 86	[ 10 8 86]
+c o 10 8 85	[ 10 8 85]
+c o 10 8 84	[ 10 8 84]
+c o 10 8 83	[ 10 8 83]
+c o 10 8 81	[ 10 8 81]
+c o 10 8 80	[ 10 8 80]
+c o 10 8 69	[ 10 8 69]
+c o 10 8 68	[ 10 8 68]
+o 10 8 68
+c new optimal solution (time: 4155.495)
+c o 14 11 51	[ 14 11 51]
+c o 14 10 51	[ 14 10 51]
+c o 14 10 49	[ 14 10 49]
+c o 14 10 47	[ 14 10 47]
+c o 14 10 43	[ 14 10 43]
+c o 14 10 42	[ 14 10 42]
+o 14 10 42
+c new optimal solution (time: 4164.688)
+c o 18 11 41	[ 18 11 41]
+c o 18 11 39	[ 18 11 39]
+c o 18 10 38	[ 18 10 38]
+c o 17 10 38	[ 17 10 38]
+c o 17 10 37	[ 17 10 37]
+c o 17 10 36	[ 17 10 36]
+c o 17 10 35	[ 17 10 35]
+o 17 10 35
+c new optimal solution (time: 4167.982)
+c o 16 9 41	[ 16 9 41]
+c o 16 9 40	[ 16 9 40]
+c o 16 9 39	[ 16 9 39]
+o 16 9 39
+c new optimal solution (time: 4171.264)
+c o 11 12 56	[ 11 12 56]
+c o 11 12 55	[ 11 12 55]
+c o 11 12 53	[ 11 12 53]
+c o 10 12 52	[ 10 12 52]
+c o 10 12 51	[ 10 12 51]
+c o 10 12 50	[ 10 12 50]
+c o 10 12 47	[ 10 12 47]
+o 10 12 47
+c new optimal solution (time: 4181.518)
+c o 9 16 55	[ 9 16 55]
+c o 9 16 53	[ 9 16 53]
+c o 9 15 52	[ 9 15 52]
+c o 9 15 47	[ 9 15 47]
+c o 9 15 45	[ 9 15 45]
+c o 9 15 43	[ 9 15 43]
+c o 9 15 42	[ 9 15 42]
+o 9 15 42
+c new optimal solution (time: 4204.854)
+c o 9 14 56	[ 9 14 56]
+c o 9 14 55	[ 9 14 55]
+c o 9 14 53	[ 9 14 53]
+c o 9 14 52	[ 9 14 52]
+c o 9 14 50	[ 9 14 50]
+c o 9 14 47	[ 9 14 47]
+c o 9 14 46	[ 9 14 46]
+c o 9 14 45	[ 9 14 45]
+c o 9 14 44	[ 9 14 44]
+o 9 14 44
+c new optimal solution (time: 4221.613)
+c o 6 22 41	[ 6 22 41]
+c o 6 22 39	[ 6 22 39]
+c o 6 22 38	[ 6 22 38]
+c o 6 21 38	[ 6 21 38]
+c o 6 21 37	[ 6 21 37]
+c o 6 21 35	[ 6 21 35]
+o 6 21 35
+c new optimal solution (time: 4235.035)
+c o 2 30 87	[ 2 30 87]
+c o 2 30 85	[ 2 30 85]
+c o 2 30 83	[ 2 30 83]
+c o 2 30 81	[ 2 30 81]
+c o 2 30 80	[ 2 30 80]
+c o 2 30 77	[ 2 30 77]
+c o 2 30 66	[ 2 30 66]
+c o 2 29 64	[ 2 29 64]
+c o 2 29 63	[ 2 29 63]
+c o 2 29 62	[ 2 29 62]
+c o 2 29 61	[ 2 29 61]
+c o 2 29 50	[ 2 29 50]
+c o 2 29 49	[ 2 29 49]
+c o 2 29 48	[ 2 29 48]
+c o 2 29 47	[ 2 29 47]
+c o 2 29 45	[ 2 29 45]
+o 2 29 45
+c new optimal solution (time: 4272.785)
+c o 3 30 44	[ 3 30 44]
+c o 3 30 43	[ 3 30 43]
+c o 3 30 41	[ 3 30 41]
+c o 3 30 40	[ 3 30 40]
+c o 3 30 39	[ 3 30 39]
+c o 3 29 38	[ 3 29 38]
+c o 3 29 36	[ 3 29 36]
+c o 3 29 34	[ 3 29 34]
+c o 3 29 32	[ 3 29 32]
+o 3 29 32
+c new optimal solution (time: 4274.130)
+c o 3 27 72	[ 3 27 72]
+c o 3 25 71	[ 3 25 71]
+c o 3 23 70	[ 3 23 70]
+c o 3 23 69	[ 3 23 69]
+c o 3 23 68	[ 3 23 68]
+c o 3 23 61	[ 3 23 61]
+c o 3 23 55	[ 3 23 55]
+c o 3 23 50	[ 3 23 50]
+o 3 23 50
+c new optimal solution (time: 4275.058)
+c o 5 19 58	[ 5 19 58]
+c o 5 19 57	[ 5 19 57]
+c o 5 19 56	[ 5 19 56]
+c o 5 19 53	[ 5 19 53]
+c o 5 19 51	[ 5 19 51]
+c o 5 19 50	[ 5 19 50]
+c o 5 18 50	[ 5 18 50]
+o 5 18 50
+c new optimal solution (time: 4278.840)
+c o 8 16 56	[ 8 16 56]
+c o 8 15 56	[ 8 15 56]
+c o 8 15 52	[ 8 15 52]
+c o 8 15 50	[ 8 15 50]
+c o 8 15 47	[ 8 15 47]
+c o 8 15 46	[ 8 15 46]
+c o 8 15 45	[ 8 15 45]
+c o 8 15 44	[ 8 15 44]
+o 8 15 44
+c new optimal solution (time: 4294.422)
+c o 9 17 41	[ 9 17 41]
+c o 9 17 40	[ 9 17 40]
+c o 9 17 39	[ 9 17 39]
+c o 9 17 38	[ 9 17 38]
+c o 9 17 37	[ 9 17 37]
+o 9 17 37
+c new optimal solution (time: 4368.966)
+c o 8 20 36	[ 8 20 36]
+c o 8 20 35	[ 8 20 35]
+c o 8 20 34	[ 8 20 34]
+c o 8 20 33	[ 8 20 33]
+o 8 20 33
+c new optimal solution (time: 4405.954)
+c o 4 20 83	[ 4 20 83]
+c o 4 20 82	[ 4 20 82]
+c o 4 20 81	[ 4 20 81]
+c o 4 20 80	[ 4 20 80]
+c o 4 20 79	[ 4 20 79]
+c o 4 20 77	[ 4 20 77]
+c o 4 20 67	[ 4 20 67]
+c o 4 20 66	[ 4 20 66]
+c o 4 20 65	[ 4 20 65]
+c o 4 20 64	[ 4 20 64]
+c o 4 20 61	[ 4 20 61]
+c o 4 20 59	[ 4 20 59]
+c o 4 20 57	[ 4 20 57]
+c o 4 20 56	[ 4 20 56]
+c o 4 20 52	[ 4 20 52]
+c o 4 20 51	[ 4 20 51]
+c o 4 20 50	[ 4 20 50]
+o 4 20 50
+c new optimal solution (time: 4419.511)
+c o 14 28 22	[ 14 28 22]
+c o 13 26 22	[ 13 26 22]
+c o 12 26 22	[ 12 26 22]
+o 12 26 22
+c new optimal solution (time: 4464.993)
+c o 13 25 22	[ 13 25 22]
+o 13 25 22
+c new optimal solution (time: 4476.829)
+c o 20 23 21	[ 20 23 21]
+c o 19 23 21	[ 19 23 21]
+c o 18 22 21	[ 18 22 21]
+o 18 22 21
+c new optimal solution (time: 4477.137)
+c o 17 24 22	[ 17 24 22]
+c o 17 22 22	[ 17 22 22]
+c o 17 21 22	[ 17 21 22]
+o 17 21 22
+c new optimal solution (time: 4477.798)
+c o 16 24 22	[ 16 24 22]
+c o 15 23 22	[ 15 23 22]
+o 15 23 22
+c new optimal solution (time: 4480.488)
+c o 11 20 32	[ 11 20 32]
+c o 11 20 31	[ 11 20 31]
+c o 11 19 31	[ 11 19 31]
+c o 11 19 30	[ 11 19 30]
+o 11 19 30
+c new optimal solution (time: 4634.474)
+c o 11 18 31	[ 11 18 31]
+o 11 18 31
+c new optimal solution (time: 4680.885)
+c o 11 17 33	[ 11 17 33]
+o 11 17 33
+c new optimal solution (time: 4751.046)
+c o 10 18 33	[ 10 18 33]
+o 10 18 33
+c new optimal solution (time: 4793.805)
+c o 7 14 87	[ 7 14 87]
+c o 7 14 86	[ 7 14 86]
+c o 7 14 85	[ 7 14 85]
+c o 7 13 83	[ 7 13 83]
+c o 7 13 81	[ 7 13 81]
+c o 7 13 80	[ 7 13 80]
+c o 7 13 68	[ 7 13 68]
+c o 7 13 62	[ 7 13 62]
+c o 7 13 61	[ 7 13 61]
+c o 7 13 60	[ 7 13 60]
+o 7 13 60
+c new optimal solution (time: 4805.739)
+c o 7 11 86	[ 7 11 86]
+c o 7 11 85	[ 7 11 85]
+c o 7 11 84	[ 7 11 84]
+c o 7 11 83	[ 7 11 83]
+o 7 11 83
+c new optimal solution (time: 4806.237)
+c o 7 12 82	[ 7 12 82]
+c o 7 12 80	[ 7 12 80]
+c o 7 12 79	[ 7 12 79]
+c o 7 12 78	[ 7 12 78]
+c o 7 12 68	[ 7 12 68]
+c o 7 12 66	[ 7 12 66]
+o 7 12 66
+c new optimal solution (time: 4806.714)
+c o 7 16 59	[ 7 16 59]
+c o 7 15 59	[ 7 15 59]
+c o 7 15 57	[ 7 15 57]
+c o 7 15 56	[ 7 15 56]
+c o 7 15 55	[ 7 15 55]
+c o 7 15 54	[ 7 15 54]
+c o 7 15 53	[ 7 15 53]
+c o 7 15 52	[ 7 15 52]
+c o 7 15 51	[ 7 15 51]
+c o 7 15 50	[ 7 15 50]
+o 7 15 50
+c new optimal solution (time: 4813.036)
+c o 11 15 41	[ 11 15 41]
+c o 11 15 40	[ 11 15 40]
+c o 11 15 39	[ 11 15 39]
+c o 11 15 38	[ 11 15 38]
+c o 11 15 37	[ 11 15 37]
+o 11 15 37
+c new optimal solution (time: 4858.048)
+c o 14 6 61	[ 14 6 61]
+c o 14 6 60	[ 14 6 60]
+c o 14 6 57	[ 14 6 57]
+o 14 6 57
+c new optimal solution (time: 4860.826)
+c o 6 19 49	[ 6 19 49]
+c o 6 19 48	[ 6 19 48]
+c o 6 19 47	[ 6 19 47]
+c o 6 19 45	[ 6 19 45]
+c o 6 19 44	[ 6 19 44]
+c o 6 19 43	[ 6 19 43]
+c o 6 19 42	[ 6 19 42]
+c o 6 18 42	[ 6 18 42]
+o 6 18 42
+c new optimal solution (time: 4863.868)
+c o 5 24 41	[ 5 24 41]
+c o 5 24 40	[ 5 24 40]
+c o 5 24 38	[ 5 24 38]
+c o 5 24 37	[ 5 24 37]
+c o 5 23 36	[ 5 23 36]
+c o 5 23 35	[ 5 23 35]
+c o 5 23 34	[ 5 23 34]
+o 5 23 34
+c new optimal solution (time: 4872.214)
+c o 4 19 84	[ 4 19 84]
+c o 4 19 83	[ 4 19 83]
+c o 4 17 83	[ 4 17 83]
+c o 4 17 82	[ 4 17 82]
+c o 4 17 67	[ 4 17 67]
+c o 4 17 66	[ 4 17 66]
+o 4 17 66
+c new optimal solution (time: 4882.589)
+c o 5 17 56	[ 5 17 56]
+c o 5 17 55	[ 5 17 55]
+o 5 17 55
+c new optimal solution (time: 4883.651)
+c o 20 6 51	[ 20 6 51]
+c o 19 6 51	[ 19 6 51]
+c o 18 6 49	[ 18 6 49]
+c o 18 6 48	[ 18 6 48]
+c o 17 6 48	[ 17 6 48]
+c o 17 6 47	[ 17 6 47]
+c o 17 6 45	[ 17 6 45]
+c o 17 6 44	[ 17 6 44]
+o 17 6 44
+c new optimal solution (time: 4889.413)
+c o 4 24 48	[ 4 24 48]
+c o 4 23 48	[ 4 23 48]
+c o 4 23 47	[ 4 23 47]
+c o 4 23 46	[ 4 23 46]
+c o 4 23 42	[ 4 23 42]
+c o 4 23 41	[ 4 23 41]
+c o 4 23 40	[ 4 23 40]
+c o 4 23 39	[ 4 23 39]
+o 4 23 39
+c new optimal solution (time: 4893.414)
+c o 2 44 42	[ 2 44 42]
+c o 2 43 41	[ 2 43 41]
+c o 2 42 40	[ 2 42 40]
+c o 2 41 40	[ 2 41 40]
+c o 2 40 39	[ 2 40 39]
+c o 2 39 39	[ 2 39 39]
+c o 2 38 39	[ 2 38 39]
+c o 2 37 39	[ 2 37 39]
+c o 2 35 39	[ 2 35 39]
+c o 2 34 36	[ 2 34 36]
+c o 2 33 36	[ 2 33 36]
+c o 2 33 35	[ 2 33 35]
+c o 2 33 34	[ 2 33 34]
+o 2 33 34
+c new optimal solution (time: 4895.931)
+c o 2 34 33	[ 2 34 33]
+c o 2 34 32	[ 2 34 32]
+o 2 34 32
+c new optimal solution (time: 4896.485)
+c o 2 37 30	[ 2 37 30]
+c o 2 36 30	[ 2 36 30]
+c o 2 36 29	[ 2 36 29]
+o 2 36 29
+c new optimal solution (time: 4897.091)
+c o 3 42 27	[ 3 42 27]
+c o 3 40 25	[ 3 40 25]
+c o 3 40 24	[ 3 40 24]
+c o 3 39 24	[ 3 39 24]
+c o 3 39 23	[ 3 39 23]
+c o 3 38 23	[ 3 38 23]
+o 3 38 23
+c new optimal solution (time: 4897.579)
+c o 4 47 20	[ 4 47 20]
+c o 4 46 20	[ 4 46 20]
+c o 4 45 20	[ 4 45 20]
+c o 4 44 20	[ 4 44 20]
+c o 4 43 20	[ 4 43 20]
+o 4 43 20
+c new optimal solution (time: 4898.517)
+c o 4 41 22	[ 4 41 22]
+c o 4 40 22	[ 4 40 22]
+c o 4 39 22	[ 4 39 22]
+c o 4 38 22	[ 4 38 22]
+c o 4 37 22	[ 4 37 22]
+o 4 37 22
+c new optimal solution (time: 4901.633)
+c o 2 48 27	[ 2 48 27]
+c o 2 47 25	[ 2 47 25]
+c o 2 46 23	[ 2 46 23]
+c o 2 46 22	[ 2 46 22]
+c o 2 45 22	[ 2 45 22]
+o 2 45 22
+c new optimal solution (time: 4921.791)
+c o 3 52 20	[ 3 52 20]
+c o 3 51 20	[ 3 51 20]
+c o 3 50 20	[ 3 50 20]
+c o 3 49 20	[ 3 49 20]
+c o 3 48 20	[ 3 48 20]
+c o 3 47 20	[ 3 47 20]
+c o 3 46 20	[ 3 46 20]
+o 3 46 20
+c new optimal solution (time: 4922.242)
+c o 3 51 19	[ 3 51 19]
+c o 3 50 19	[ 3 50 19]
+c o 3 49 19	[ 3 49 19]
+o 3 49 19
+c new optimal solution (time: 4922.394)
+c o 3 58 17	[ 3 58 17]
+o 3 58 17
+c new optimal solution (time: 4922.449)
+c o 8 52 17	[ 8 52 17]
+c o 7 52 17	[ 7 52 17]
+c o 7 51 17	[ 7 51 17]
+c o 6 49 17	[ 6 49 17]
+c o 6 48 17	[ 6 48 17]
+o 6 48 17
+c new optimal solution (time: 4922.787)
+c o 7 47 17	[ 7 47 17]
+c o 7 46 17	[ 7 46 17]
+o 7 46 17
+c new optimal solution (time: 4923.043)
+c o 8 37 20	[ 8 37 20]
+c o 8 36 20	[ 8 36 20]
+c o 8 35 20	[ 8 35 20]
+o 8 35 20
+c new optimal solution (time: 4933.884)
+c o 16 33 18	[ 16 33 18]
+o 16 33 18
+c new optimal solution (time: 4941.895)
+c o 14 33 19	[ 14 33 19]
+c o 14 32 19	[ 14 32 19]
+o 14 32 19
+c new optimal solution (time: 4952.909)
+c o 8 14 54	[ 8 14 54]
+c o 8 14 50	[ 8 14 50]
+c o 8 14 49	[ 8 14 49]
+c o 8 14 48	[ 8 14 48]
+c o 8 14 47	[ 8 14 47]
+o 8 14 47
+c new optimal solution (time: 4972.528)
+c o 9 23 30	[ 9 23 30]
+c o 9 22 30	[ 9 22 30]
+c o 9 22 29	[ 9 22 29]
+o 9 22 29
+c new optimal solution (time: 5162.791)
+c o 7 38 20	[ 7 38 20]
+c o 7 37 20	[ 7 37 20]
+c o 7 36 20	[ 7 36 20]
+o 7 36 20
+c new optimal solution (time: 5171.671)
+c o 13 37 18	[ 13 37 18]
+c o 13 36 18	[ 13 36 18]
+o 13 36 18
+c new optimal solution (time: 5186.745)
+c o 10 40 18	[ 10 40 18]
+c o 10 39 18	[ 10 39 18]
+o 10 39 18
+c new optimal solution (time: 5195.688)
+c o 6 36 22	[ 6 36 22]
+c o 6 35 22	[ 6 35 22]
+c o 6 34 22	[ 6 34 22]
+c o 6 33 22	[ 6 33 22]
+o 6 33 22
+c new optimal solution (time: 5204.954)
+c o 3 37 28	[ 3 37 28]
+c o 3 36 28	[ 3 36 28]
+c o 3 36 25	[ 3 36 25]
+c o 3 35 25	[ 3 35 25]
+o 3 35 25
+c new optimal solution (time: 5214.233)
+c o 3 34 28	[ 3 34 28]
+c o 3 33 27	[ 3 33 27]
+o 3 33 27
+c new optimal solution (time: 5215.764)
+c o 3 32 28	[ 3 32 28]
+o 3 32 28
+c new optimal solution (time: 5216.424)
+c o 14 24 24	[ 14 24 24]
+c o 14 23 23	[ 14 23 23]
+o 14 23 23
+c new optimal solution (time: 5263.861)
+c o 2 55 19	[ 2 55 19]
+c o 2 54 19	[ 2 54 19]
+o 2 54 19
+c new optimal solution (time: 5264.506)
+c o 2 52 21	[ 2 52 21]
+c o 2 52 20	[ 2 52 20]
+c o 2 51 20	[ 2 51 20]
+o 2 51 20
+c new optimal solution (time: 5264.624)
+c o 5 45 19	[ 5 45 19]
+c o 5 44 19	[ 5 44 19]
+c o 5 43 19	[ 5 43 19]
+o 5 43 19
+c new optimal solution (time: 5265.448)
+c o 5 52 17	[ 5 52 17]
+c o 5 51 17	[ 5 51 17]
+c o 5 50 17	[ 5 50 17]
+o 5 50 17
+c new optimal solution (time: 5270.435)
+c o 4 52 18	[ 4 52 18]
+c o 4 51 18	[ 4 51 18]
+c o 4 50 18	[ 4 50 18]
+c o 4 49 18	[ 4 49 18]
+o 4 49 18
+c new optimal solution (time: 5270.681)
+c o 4 41 21	[ 4 41 21]
+c o 4 40 21	[ 4 40 21]
+o 4 40 21
+c new optimal solution (time: 5271.342)
+c o 6 42 19	[ 6 42 19]
+c o 6 41 19	[ 6 41 19]
+o 6 41 19
+c new optimal solution (time: 5272.637)
+c o 2 44 28	[ 2 44 28]
+c o 2 44 27	[ 2 44 27]
+c o 2 43 27	[ 2 43 27]
+c o 2 42 27	[ 2 42 27]
+c o 2 42 26	[ 2 42 26]
+c o 2 40 26	[ 2 40 26]
+c o 2 39 26	[ 2 39 26]
+o 2 39 26
+c new optimal solution (time: 5273.281)
+c o 2 44 25	[ 2 44 25]
+c o 2 44 24	[ 2 44 24]
+c o 2 42 24	[ 2 42 24]
+c o 2 41 24	[ 2 41 24]
+o 2 41 24
+c new optimal solution (time: 5273.604)
+c o 2 50 21	[ 2 50 21]
+c o 2 49 21	[ 2 49 21]
+c o 2 48 21	[ 2 48 21]
+o 2 48 21
+c new optimal solution (time: 5273.773)
+c o 2 44 23	[ 2 44 23]
+c o 2 43 23	[ 2 43 23]
+o 2 43 23
+c new optimal solution (time: 5273.939)
+c o 3 37 24	[ 3 37 24]
+c o 3 36 24	[ 3 36 24]
+o 3 36 24
+c new optimal solution (time: 5274.237)
+c o 2 28 57	[ 2 28 57]
+c o 2 28 56	[ 2 28 56]
+c o 2 28 54	[ 2 28 54]
+c o 2 28 51	[ 2 28 51]
+c o 2 28 50	[ 2 28 50]
+o 2 28 50
+c new optimal solution (time: 5275.464)
+c o 3 27 46	[ 3 27 46]
+c o 3 27 44	[ 3 27 44]
+c o 3 27 42	[ 3 27 42]
+c o 3 26 41	[ 3 26 41]
+c o 3 26 40	[ 3 26 40]
+c o 3 26 39	[ 3 26 39]
+o 3 26 39
+c new optimal solution (time: 5276.564)
+c o 4 48 19	[ 4 48 19]
+c o 4 47 19	[ 4 47 19]
+c o 4 46 19	[ 4 46 19]
+o 4 46 19
+c new optimal solution (time: 5303.644)
+c o 8 45 17	[ 8 45 17]
+c o 8 44 17	[ 8 44 17]
+o 8 44 17
+c new optimal solution (time: 5304.126)
+c o 11 36 19	[ 11 36 19]
+c o 11 35 19	[ 11 35 19]
+o 11 35 19
+c new optimal solution (time: 5316.631)
+c o 9 34 20	[ 9 34 20]
+o 9 34 20
+c new optimal solution (time: 5326.775)
+c o 22 17 25	[ 22 17 25]
+c o 21 17 25	[ 21 17 25]
+c o 20 17 25	[ 20 17 25]
+c o 19 17 25	[ 19 17 25]
+c o 18 17 25	[ 18 17 25]
+o 18 17 25
+c new optimal solution (time: 5328.615)
+c o 19 19 24	[ 19 19 24]
+c o 18 19 24	[ 18 19 24]
+c o 17 19 24	[ 17 19 24]
+o 17 19 24
+c new optimal solution (time: 5332.125)
+c o 4 31 28	[ 4 31 28]
+c o 4 30 27	[ 4 30 27]
+o 4 30 27
+c new optimal solution (time: 5334.116)
+c o 19 24 20	[ 19 24 20]
+o 19 24 20
+c new optimal solution (time: 5334.670)
+c o 13 20 28	[ 13 20 28]
+c o 13 20 27	[ 13 20 27]
+o 13 20 27
+c new optimal solution (time: 5781.358)
+c o 12 20 29	[ 12 20 29]
+c o 12 19 29	[ 12 19 29]
+o 12 19 29
+c new optimal solution (time: 5915.896)
+c o 11 20 29	[ 11 20 29]
+o 11 20 29
+c new optimal solution (time: 6040.909)
+c o 3 22 86	[ 3 22 86]
+c o 3 22 83	[ 3 22 83]
+c o 3 21 80	[ 3 21 80]
+c o 3 21 79	[ 3 21 79]
+c o 3 21 78	[ 3 21 78]
+c o 3 21 77	[ 3 21 77]
+c o 3 21 76	[ 3 21 76]
+c o 3 21 65	[ 3 21 65]
+c o 3 21 64	[ 3 21 64]
+c o 3 21 63	[ 3 21 63]
+c o 3 21 62	[ 3 21 62]
+c o 3 21 61	[ 3 21 61]
+c o 3 21 60	[ 3 21 60]
+o 3 21 60
+c new optimal solution (time: 6052.985)
+c o 3 25 49	[ 3 25 49]
+c o 3 25 48	[ 3 25 48]
+c o 3 25 47	[ 3 25 47]
+c o 3 25 42	[ 3 25 42]
+o 3 25 42
+c new optimal solution (time: 6054.857)
+c o 3 34 26	[ 3 34 26]
+o 3 34 26
+c new optimal solution (time: 6055.381)
+c o 7 26 28	[ 7 26 28]
+c o 7 25 28	[ 7 25 28]
+o 7 25 28
+c new optimal solution (time: 6114.777)
+c o 4 27 33	[ 4 27 33]
+c o 4 27 32	[ 4 27 32]
+c o 4 27 31	[ 4 27 31]
+c o 4 27 30	[ 4 27 30]
+o 4 27 30
+c new optimal solution (time: 6123.549)
+c o 5 28 28	[ 5 28 28]
+c o 5 28 27	[ 5 28 27]
+o 5 28 27
+c new optimal solution (time: 6126.012)
+c o 10 24 27	[ 10 24 27]
+c o 10 24 26	[ 10 24 26]
+o 10 24 26
+c new optimal solution (time: 6462.559)
+c o 10 23 27	[ 10 23 27]
+o 10 23 27
+c new optimal solution (time: 6664.469)
+c o 8 26 27	[ 8 26 27]
+c o 8 26 26	[ 8 26 26]
+o 8 26 26
+c new optimal solution (time: 6742.090)
+c o 8 25 27	[ 8 25 27]
+o 8 25 27
+c new optimal solution (time: 6822.474)
+c o 8 23 29	[ 8 23 29]
+o 8 23 29
+c new optimal solution (time: 6859.067)
+c o 18 29 19	[ 18 29 19]
+c o 17 29 19	[ 17 29 19]
+o 17 29 19
+c new optimal solution (time: 6865.592)
+c o 14 28 21	[ 14 28 21]
+c o 14 27 21	[ 14 27 21]
+c o 14 26 21	[ 14 26 21]
+o 14 26 21
+c new optimal solution (time: 6872.124)
+c o 14 38 17	[ 14 38 17]
+o 14 38 17
+c new optimal solution (time: 6875.560)
+c o 14 22 25	[ 14 22 25]
+c o 14 21 25	[ 14 21 25]
+o 14 21 25
+c new optimal solution (time: 6994.883)
+c o 13 11 51	[ 13 11 51]
+c o 13 10 50	[ 13 10 50]
+c o 13 10 48	[ 13 10 48]
+c o 13 10 47	[ 13 10 47]
+c o 13 10 44	[ 13 10 44]
+o 13 10 44
+c new optimal solution (time: 7008.738)
+c o 15 14 34	[ 15 14 34]
+c o 15 13 34	[ 15 13 34]
+c o 15 13 33	[ 15 13 33]
+o 15 13 33
+c new optimal solution (time: 7020.321)
+c o 19 13 32	[ 19 13 32]
+c o 18 12 32	[ 18 12 32]
+c o 17 12 32	[ 17 12 32]
+o 17 12 32
+c new optimal solution (time: 7021.786)
+c o 11 11 54	[ 11 11 54]
+c o 11 11 53	[ 11 11 53]
+c o 11 11 52	[ 11 11 52]
+c o 11 11 50	[ 11 11 50]
+c o 11 11 49	[ 11 11 49]
+c o 11 11 48	[ 11 11 48]
+c o 11 11 47	[ 11 11 47]
+o 11 11 47
+c new optimal solution (time: 7034.562)
+c o 4 22 47	[ 4 22 47]
+c o 4 22 46	[ 4 22 46]
+c o 4 22 45	[ 4 22 45]
+c o 4 22 43	[ 4 22 43]
+c o 4 22 42	[ 4 22 42]
+o 4 22 42
+c new optimal solution (time: 7035.936)
+c o 10 21 32	[ 10 21 32]
+c o 10 21 31	[ 10 21 31]
+c o 10 21 30	[ 10 21 30]
+c o 10 21 29	[ 10 21 29]
+c
+c  Best solution:                     0
+c  Total time:                  7193.42 s
+c  Nb SAT calls:                   1152
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	1152	0	0	     7193.42
+c
+c ---------- OUTPUT ---------------
+s SATISFIABLE
+c satisfiable, print lb set (? no
+c 223 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 15 22 23
+c pt 11 32 20
+c pt 11 29 21
+c pt 15 25 21
+c pt 11 23 26
+c pt 12 23 25
+c pt 13 21 26
+c pt 12 21 27
+c pt 9 19 33
+c pt 7 22 31
+c pt 6 27 27
+c pt 6 23 31
+c pt 7 18 40
+c pt 7 17 42
+c pt 13 14 35
+c pt 10 17 35
+c pt 12 16 33
+c pt 11 16 35
+c pt 10 22 28
+c pt 11 21 28
+c pt 9 25 26
+c pt 8 27 25
+c pt 7 28 25
+c pt 7 27 26
+c pt 6 29 25
+c pt 4 32 25
+c pt 5 31 24
+c pt 5 37 21
+c pt 5 25 30
+c pt 5 20 42
+c pt 9 11 57
+c pt 4 25 34
+c pt 15 17 28
+c pt 17 16 27
+c pt 18 15 27
+c pt 14 18 28
+c pt 14 19 27
+c pt 15 19 26
+c pt 9 27 24
+c pt 8 28 24
+c pt 8 32 21
+c pt 12 34 19
+c pt 15 34 18
+c pt 9 28 23
+c pt 11 26 23
+c pt 10 33 20
+c pt 3 31 29
+c pt 4 28 29
+c pt 5 29 26
+c pt 5 16 60
+c pt 5 15 66
+c pt 8 12 57
+c pt 9 10 62
+c pt 12 9 52
+c pt 15 9 42
+c pt 14 13 35
+c pt 16 12 33
+c pt 8 18 37
+c pt 8 24 28
+c pt 15 21 24
+c pt 16 20 24
+c pt 17 20 23
+c pt 13 18 29
+c pt 14 17 29
+c pt 16 14 30
+c pt 19 14 27
+c pt 3 43 21
+c pt 5 40 20
+c pt 5 33 23
+c pt 4 35 23
+c pt 7 31 22
+c pt 13 30 20
+c pt 15 28 20
+c pt 16 27 20
+c pt 19 27 19
+c pt 6 44 18
+c pt 9 37 19
+c pt 2 58 18
+c pt 3 53 18
+c pt 4 53 17
+c pt 8 38 19
+c pt 7 39 19
+c pt 5 46 18
+c pt 9 43 17
+c pt 8 41 18
+c pt 11 38 18
+c pt 13 39 17
+c pt 11 41 17
+c pt 15 37 17
+c pt 17 35 17
+c pt 14 35 18
+c pt 17 32 18
+c pt 20 32 17
+c pt 20 29 18
+c pt 19 30 18
+c pt 18 31 18
+c pt 15 31 19
+c pt 16 30 19
+c pt 15 8 44
+c pt 15 15 30
+c pt 15 16 29
+c pt 17 7 42
+c pt 19 8 37
+c pt 16 5 52
+c pt 15 6 52
+c pt 14 5 62
+c pt 14 3 85
+c pt 15 4 62
+c pt 13 6 62
+c pt 13 12 39
+c pt 14 12 37
+c pt 10 13 44
+c pt 12 14 37
+c pt 12 12 42
+c pt 11 7 68
+c pt 10 8 68
+c pt 14 10 42
+c pt 17 10 35
+c pt 16 9 39
+c pt 10 12 47
+c pt 9 15 42
+c pt 9 14 44
+c pt 6 21 35
+c pt 2 29 45
+c pt 3 29 32
+c pt 3 23 50
+c pt 5 18 50
+c pt 8 15 44
+c pt 9 17 37
+c pt 8 20 33
+c pt 4 20 50
+c pt 12 26 22
+c pt 13 25 22
+c pt 18 22 21
+c pt 17 21 22
+c pt 15 23 22
+c pt 11 19 30
+c pt 11 18 31
+c pt 11 17 33
+c pt 10 18 33
+c pt 7 13 60
+c pt 7 11 83
+c pt 7 12 66
+c pt 7 15 50
+c pt 11 15 37
+c pt 14 6 57
+c pt 6 18 42
+c pt 5 23 34
+c pt 4 17 66
+c pt 5 17 55
+c pt 17 6 44
+c pt 4 23 39
+c pt 2 33 34
+c pt 2 34 32
+c pt 2 36 29
+c pt 3 38 23
+c pt 4 43 20
+c pt 4 37 22
+c pt 2 45 22
+c pt 3 46 20
+c pt 3 49 19
+c pt 3 58 17
+c pt 6 48 17
+c pt 7 46 17
+c pt 8 35 20
+c pt 16 33 18
+c pt 14 32 19
+c pt 8 14 47
+c pt 9 22 29
+c pt 7 36 20
+c pt 13 36 18
+c pt 10 39 18
+c pt 6 33 22
+c pt 3 35 25
+c pt 3 33 27
+c pt 3 32 28
+c pt 14 23 23
+c pt 2 54 19
+c pt 2 51 20
+c pt 5 43 19
+c pt 5 50 17
+c pt 4 49 18
+c pt 4 40 21
+c pt 6 41 19
+c pt 2 39 26
+c pt 2 41 24
+c pt 2 48 21
+c pt 2 43 23
+c pt 3 36 24
+c pt 2 28 50
+c pt 3 26 39
+c pt 4 46 19
+c pt 8 44 17
+c pt 11 35 19
+c pt 9 34 20
+c pt 18 17 25
+c pt 17 19 24
+c pt 4 30 27
+c pt 19 24 20
+c pt 13 20 27
+c pt 12 19 29
+c pt 11 20 29
+c pt 3 21 60
+c pt 3 25 42
+c pt 3 34 26
+c pt 7 25 28
+c pt 4 27 30
+c pt 5 28 27
+c pt 10 24 26
+c pt 10 23 27
+c pt 8 26 26
+c pt 8 25 27
+c pt 8 23 29
+c pt 17 29 19
+c pt 14 26 21
+c pt 14 38 17
+c pt 14 21 25
+c pt 13 10 44
+c pt 15 13 33
+c pt 17 12 32
+c pt 11 11 47
+c pt 4 22 42
+c pt 10 21 29
+c ------- 
+c 223 points T
+c ------- 
+c lower bound set of transformed prob
+c lb 15 22 23
+c lb 11 32 20
+c lb 11 29 21
+c lb 15 25 21
+c lb 11 23 26
+c lb 12 23 25
+c lb 13 21 26
+c lb 12 21 27
+c lb 9 19 33
+c lb 7 22 31
+c lb 6 27 27
+c lb 6 23 31
+c lb 7 18 40
+c lb 7 17 42
+c lb 13 14 35
+c lb 10 17 35
+c lb 12 16 33
+c lb 11 16 35
+c lb 10 22 28
+c lb 11 21 28
+c lb 9 25 26
+c lb 8 27 25
+c lb 7 28 25
+c lb 7 27 26
+c lb 6 29 25
+c lb 4 32 25
+c lb 5 31 24
+c lb 5 37 21
+c lb 5 25 30
+c lb 5 20 42
+c lb 9 11 57
+c lb 4 25 34
+c lb 15 17 28
+c lb 17 16 27
+c lb 18 15 27
+c lb 14 18 28
+c lb 14 19 27
+c lb 15 19 26
+c lb 9 27 24
+c lb 8 28 24
+c lb 8 32 21
+c lb 12 34 19
+c lb 15 34 18
+c lb 9 28 23
+c lb 11 26 23
+c lb 10 33 20
+c lb 3 31 29
+c lb 4 28 29
+c lb 5 29 26
+c lb 5 16 60
+c lb 5 15 66
+c lb 8 12 57
+c lb 9 10 62
+c lb 12 9 52
+c lb 15 9 42
+c lb 14 13 35
+c lb 16 12 33
+c lb 8 18 37
+c lb 8 24 28
+c lb 15 21 24
+c lb 16 20 24
+c lb 17 20 23
+c lb 13 18 29
+c lb 14 17 29
+c lb 16 14 30
+c lb 19 14 27
+c lb 3 43 21
+c lb 5 40 20
+c lb 5 33 23
+c lb 4 35 23
+c lb 7 31 22
+c lb 13 30 20
+c lb 15 28 20
+c lb 16 27 20
+c lb 19 27 19
+c lb 6 44 18
+c lb 9 37 19
+c lb 2 58 18
+c lb 3 53 18
+c lb 4 53 17
+c lb 8 38 19
+c lb 7 39 19
+c lb 5 46 18
+c lb 9 43 17
+c lb 8 41 18
+c lb 11 38 18
+c lb 13 39 17
+c lb 11 41 17
+c lb 15 37 17
+c lb 17 35 17
+c lb 14 35 18
+c lb 17 32 18
+c lb 20 32 17
+c lb 20 29 18
+c lb 19 30 18
+c lb 18 31 18
+c lb 15 31 19
+c lb 16 30 19
+c lb 15 8 44
+c lb 15 15 30
+c lb 15 16 29
+c lb 17 7 42
+c lb 19 8 37
+c lb 16 5 52
+c lb 15 6 52
+c lb 14 5 62
+c lb 14 3 85
+c lb 15 4 62
+c lb 13 6 62
+c lb 13 12 39
+c lb 14 12 37
+c lb 10 13 44
+c lb 12 14 37
+c lb 12 12 42
+c lb 11 7 68
+c lb 10 8 68
+c lb 14 10 42
+c lb 17 10 35
+c lb 16 9 39
+c lb 10 12 47
+c lb 9 15 42
+c lb 9 14 44
+c lb 6 21 35
+c lb 2 29 45
+c lb 3 29 32
+c lb 3 23 50
+c lb 5 18 50
+c lb 8 15 44
+c lb 9 17 37
+c lb 8 20 33
+c lb 4 20 50
+c lb 12 26 22
+c lb 13 25 22
+c lb 18 22 21
+c lb 17 21 22
+c lb 15 23 22
+c lb 11 19 30
+c lb 11 18 31
+c lb 11 17 33
+c lb 10 18 33
+c lb 7 13 60
+c lb 7 11 83
+c lb 7 12 66
+c lb 7 15 50
+c lb 11 15 37
+c lb 14 6 57
+c lb 6 18 42
+c lb 5 23 34
+c lb 4 17 66
+c lb 5 17 55
+c lb 17 6 44
+c lb 4 23 39
+c lb 2 33 34
+c lb 2 34 32
+c lb 2 36 29
+c lb 3 38 23
+c lb 4 43 20
+c lb 4 37 22
+c lb 2 45 22
+c lb 3 46 20
+c lb 3 49 19
+c lb 3 58 17
+c lb 6 48 17
+c lb 7 46 17
+c lb 8 35 20
+c lb 16 33 18
+c lb 14 32 19
+c lb 8 14 47
+c lb 9 22 29
+c lb 7 36 20
+c lb 13 36 18
+c lb 10 39 18
+c lb 6 33 22
+c lb 3 35 25
+c lb 3 33 27
+c lb 3 32 28
+c lb 14 23 23
+c lb 2 54 19
+c lb 2 51 20
+c lb 5 43 19
+c lb 5 50 17
+c lb 4 49 18
+c lb 4 40 21
+c lb 6 41 19
+c lb 2 39 26
+c lb 2 41 24
+c lb 2 48 21
+c lb 2 43 23
+c lb 3 36 24
+c lb 2 28 50
+c lb 3 26 39
+c lb 4 46 19
+c lb 8 44 17
+c lb 11 35 19
+c lb 9 34 20
+c lb 18 17 25
+c lb 17 19 24
+c lb 4 30 27
+c lb 19 24 20
+c lb 13 20 27
+c lb 12 19 29
+c lb 11 20 29
+c lb 3 21 60
+c lb 3 25 42
+c lb 3 34 26
+c lb 7 25 28
+c lb 4 27 30
+c lb 5 28 27
+c lb 10 24 26
+c lb 10 23 27
+c lb 8 26 26
+c lb 8 25 27
+c lb 8 23 29
+c lb 17 29 19
+c lb 14 26 21
+c lb 14 38 17
+c lb 14 21 25
+c lb 13 10 44
+c lb 15 13 33
+c lb 17 12 32
+c lb 11 11 47
+c lb 4 22 42
+c lb 10 21 29
+c ------- 
+c 223 lbs T
+c ------- 
+c 223 nondominated points
+c _consts: 0 0 0
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 33861 99357 632
+c objstats 2 55506 164604 937
+c objstats 3 34908 102488 647
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0         1152         1376          223          223         8861              33763       124275             366449               2216                  1            -1.0000          3
+cltimestats  time_1stSol    totaltime
+ctimestats         0.06      7193.71

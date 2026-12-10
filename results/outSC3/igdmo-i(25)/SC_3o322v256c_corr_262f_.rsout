@@ -1,0 +1,561 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/SC_3o/SC_3o322v256c_corr_262f.pbmo
+c File size is 524645 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            3                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           322                                                                   |
+c |  Number of hard clauses:        256                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.03 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outSC3/igdmo-i(25)/SC_3o322v256c_corr_262f_.objv
+c effsols_file saved to: instances/outSC3/igdmo-i(25)/SC_3o322v256c_corr_262f_.effs
+c stats_file saved to: instances/outSC3/igdmo-i(25)/SC_3o322v256c_corr_262f_.stats
+c lbset_file saved to: instances/outSC3/igdmo-i(25)/SC_3o322v256c_corr_262f_.lbset
+c igdmo_file saved to: instances/outSC3/igdmo-i(25)/SC_3o322v256c_corr_262f_.igdmo
+c Reference points file instances/reference/SC_3o25m-1/SC_3o322v256c_corr_262f_.ref
+c Reference points file size is 272 bytes.
+c [Main] mxsolver->search()
+c [IGDMO] buildSolverMO -- nVars: 322 nHard: 256 nSoft: 0 nPB: 0 nObj: 3
+c [checkSatisfiability]
+c first call to solver
+c oi 272 273 365
+c updateMOEncoding
+
+c encode (function 0 upper bound: 31825)
+c	min (322)	196 x1 173 x2 79 x3 139 x4 174 x5 135 x6 20 x7 194 x8 36 x9 35 x10 69 x11 75 x12 130 x13 92 x14 145 x15 167 x16 64 x17 12 x18 126 x19 191 x20 ... (322 lits)
+c max obj value: 31825
+c _const: 0
+c [KP::encode] rhs: 31825, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:31825 /tmp/in-sextans-665123.opb -o /tmp/out-sextans-665123.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-665123.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-665123.opb /tmp/out-sextans-665123.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	78049	238932	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 31825)
+c vals size: 0
+c n new clauses: 302839 / 302839
+c n new less clauses: 63907 / 302839
+c different obj values: 31825 (max: 31825)
+c [KP::update]
+
+c encode (function 1 upper bound: 30839)
+c	min (322)	110 x1 37 x2 118 x3 180 x4 91 x5 190 x6 118 x7 177 x8 140 x9 153 x10 48 x11 45 x12 184 x13 147 x14 27 x15 95 x16 68 x17 110 x18 41 x19 168 x20 ... (322 lits)
+c max obj value: 30839
+c _const: 0
+c [KP::encode] rhs: 30839, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:30839 /tmp/in-sextans-665123.opb -o /tmp/out-sextans-665123.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-665123.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-665123.opb /tmp/out-sextans-665123.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	78221	239160	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 30839)
+c vals size: 0
+c n new clauses: 301065 / 301065
+c n new less clauses: 61905 / 301065
+c different obj values: 30839 (max: 30839)
+c [KP::update]
+
+c encode (function 2 upper bound: 35833)
+c	min (322)	21 x1 36 x2 129 x3 77 x4 46 x5 69 x6 200 x7 8 x8 172 x9 185 x10 142 x11 130 x12 77 x13 128 x14 69 x15 48 x16 153 x17 200 x18 84 x19 10 x20 ... (322 lits)
+c max obj value: 35833
+c _const: 0
+c [KP::encode] rhs: 35833, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:35833 /tmp/in-sextans-665123.opb -o /tmp/out-sextans-665123.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-665123.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-665123.opb /tmp/out-sextans-665123.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	79114	241967	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 35833)
+c vals size: 0
+c n new clauses: 313819 / 313819
+c n new less clauses: 71852 / 313819
+c different obj values: 35833 (max: 35833)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 110122 302841 31826
+c objstats 2 109308 301067 30840
+c objstats 3 115195 313821 35834
+c search
+c o 287 154 331	[ 287 154 331]
+c o 141 229 480	[ 141 229 480]
+c o 154 297 468	[ 154 297 468]
+c o 159 280 469	[ 159 280 469]
+c o 134 109 495	[ 134 109 495]
+c o 59 75 578	[ 59 75 578]
+c o 47 138 578	[ 47 138 578]
+c o 42 112 589	[ 42 112 589]
+c o 40 104 596	[ 40 104 596]
+c o 22 98 599	[ 22 98 599]
+c o 21 139 597	[ 21 139 597]
+c o 13 128 615	[ 13 128 615]
+c o 12 137 607	[ 12 137 607]
+c o 7 152 620	[ 7 152 620]
+c o 21 106 596	[ 21 106 596]
+c o 27 73 623	[ 27 73 623]
+c o 29 81 616	[ 29 81 616]
+c o 25 52 608	[ 25 52 608]
+c o 45 52 596	[ 45 52 596]
+c o 40 47 591	[ 40 47 591]
+c o 27 51 596	[ 27 51 596]
+c o 36 31 594	[ 36 31 594]
+c o 45 43 591	[ 45 43 591]
+c o 37 40 590	[ 37 40 590]
+c o 33 34 582	[ 33 34 582]
+c o 50 78 577	[ 50 78 577]
+c o 62 100 574	[ 62 100 574]
+c o 71 54 567	[ 71 54 567]
+c o 56 77 575	[ 56 77 575]
+c o 63 74 563	[ 63 74 563]
+c o 62 100 560	[ 62 100 560]
+c o 55 84 566	[ 55 84 566]
+c o 49 53 566	[ 49 53 566]
+c o 51 87 557	[ 51 87 557]
+c o 142 303 477	[ 142 303 477]
+c o 200 253 449	[ 200 253 449]
+c o 186 196 451	[ 186 196 451]
+c o 124 278 500	[ 124 278 500]
+c o 128 317 487	[ 128 317 487]
+c o 159 206 473	[ 159 206 473]
+c o 180 396 454	[ 180 396 454]
+c o 197 174 437	[ 197 174 437]
+c o 163 142 471	[ 163 142 471]
+c o 181 251 437	[ 181 251 437]
+c o 116 339 498	[ 116 339 498]
+c o 128 258 494	[ 128 258 494]
+c o 166 326 457	[ 166 326 457]
+c o 125 196 500	[ 125 196 500]
+c o 120 166 496	[ 120 166 496]
+c o 164 289 457	[ 164 289 457]
+c o 147 415 464	[ 147 415 464]
+c o 131 273 491	[ 131 273 491]
+c o 158 207 464	[ 158 207 464]
+c o 133 313 487	[ 133 313 487]
+c o 200 331 420	[ 200 331 420]
+c o 148 175 474	[ 148 175 474]
+c o 199 425 431	[ 199 425 431]
+c o 150 251 470	[ 150 251 470]
+c o 199 145 412	[ 199 145 412]
+c o 193 223 434	[ 193 223 434]
+c o 157 263 469	[ 157 263 469]
+c o 171 163 456	[ 171 163 456]
+c o 194 208 430	[ 194 208 430]
+c o 179 122 439	[ 179 122 439]
+c o 150 122 468	[ 150 122 468]
+c o 155 375 466	[ 155 375 466]
+c o 147 358 473	[ 147 358 473]
+c o 194 262 419	[ 194 262 419]
+c o 139 165 493	[ 139 165 493]
+c o 152 302 463	[ 152 302 463]
+c o 162 270 460	[ 162 270 460]
+c o 174 211 448	[ 174 211 448]
+c o 195 56 441	[ 195 56 441]
+c o 191 70 443	[ 191 70 443]
+c o 141 222 491	[ 141 222 491]
+c o 134 209 482	[ 134 209 482]
+c o 193 330 432	[ 193 330 432]
+c o 185 190 435	[ 185 190 435]
+c o 168 58 445	[ 168 58 445]
+c o 190 124 422	[ 190 124 422]
+c o 167 252 454	[ 167 252 454]
+c o 176 226 437	[ 176 226 437]
+c o 183 299 429	[ 183 299 429]
+c o 142 406 473	[ 142 406 473]
+c o 153 200 461	[ 153 200 461]
+c o 157 114 483	[ 157 114 483]
+c o 191 73 438	[ 191 73 438]
+c o 192 97 428	[ 192 97 428]
+c o 186 192 431	[ 186 192 431]
+c o 180 307 433	[ 180 307 433]
+c o 196 235 413	[ 196 235 413]
+c o 195 302 411	[ 195 302 411]
+c o 194 295 411	[ 194 295 411]
+c o 195 228 413	[ 195 228 413]
+c o 134 286 472	[ 134 286 472]
+c o 182 400 424	[ 182 400 424]
+c o 189 107 428	[ 189 107 428]
+c o 127 202 486	[ 127 202 486]
+c o 160 255 458	[ 160 255 458]
+c o 146 126 478	[ 146 126 478]
+c o 191 190 415	[ 191 190 415]
+c o 166 334 451	[ 166 334 451]
+c o 188 72 420	[ 188 72 420]
+c o 167 168 466	[ 167 168 466]
+c o 139 148 478	[ 139 148 478]
+c o 187 230 428	[ 187 230 428]
+c o 166 83 470	[ 166 83 470]
+c o 155 81 481	[ 155 81 481]
+c o 147 115 476	[ 147 115 476]
+c o 131 291 483	[ 131 291 483]
+c o 173 344 442	[ 173 344 442]
+c o 122 261 492	[ 122 261 492]
+c o 193 67 422	[ 193 67 422]
+c o 167 405 450	[ 167 405 450]
+c o 153 194 460	[ 153 194 460]
+c o 138 178 481	[ 138 178 481]
+c o 183 250 436	[ 183 250 436]
+c o 187 306 427	[ 187 306 427]
+c o 175 337 441	[ 175 337 441]
+c o 160 55 461	[ 160 55 461]
+c o 154 24 461	[ 154 24 461]
+c o 171 23 468	[ 171 23 468]
+c o 141 21 492	[ 141 21 492]
+c o 191 24 439	[ 191 24 439]
+c o 164 179 457	[ 164 179 457]
+c o 166 231 446	[ 166 231 446]
+c o 159 129 457	[ 159 129 457]
+c o 123 159 492	[ 123 159 492]
+c o 190 63 443	[ 190 63 443]
+c o 187 34 452	[ 187 34 452]
+c o 178 22 455	[ 178 22 455]
+c o 152 307 461	[ 152 307 461]
+c o 150 316 467	[ 150 316 467]
+c o 184 166 436	[ 184 166 436]
+c o 173 190 439	[ 173 190 439]
+c o 158 307 457	[ 158 307 457]
+c o 120 270 488	[ 120 270 488]
+c o 132 105 484	[ 132 105 484]
+c o 166 148 454	[ 166 148 454]
+c o 166 110 455	[ 166 110 455]
+c o 175 202 438	[ 175 202 438]
+c o 177 277 434	[ 177 277 434]
+c o 179 358 433	[ 179 358 433]
+c o 144 359 470	[ 144 359 470]
+c o 166 89 458	[ 166 89 458]
+c o 161 365 451	[ 161 365 451]
+c o 151 23 480	[ 151 23 480]
+c o 166 178 447	[ 166 178 447]
+c o 130 407 482	[ 130 407 482]
+c o 177 324 430	[ 177 324 430]
+c o 186 101 443	[ 186 101 443]
+c o 136 215 479	[ 136 215 479]
+c o 161 293 451	[ 161 293 451]
+c o 165 226 447	[ 165 226 447]
+c o 145 254 471	[ 145 254 471]
+c o 149 322 462	[ 149 322 462]
+c o 121 185 491	[ 121 185 491]
+c o 188 54 429	[ 188 54 429]
+c o 187 77 432	[ 187 77 432]
+c o 181 219 436	[ 181 219 436]
+c o 143 222 477	[ 143 222 477]
+c o 180 98 442	[ 180 98 442]
+c o 176 188 441	[ 176 188 441]
+c o 183 269 423	[ 183 269 423]
+c o 161 187 254	[ 161 187 254]
+c o 158 248 457	[ 158 248 457]
+c o 157 161 459	[ 157 161 459]
+c o 158 388 453	[ 158 388 453]
+c o 153 232 459	[ 153 232 459]
+c o 161 178 455	[ 161 178 455]
+c o 155 183 460	[ 155 183 460]
+c o 155 233 458	[ 155 233 458]
+c o 160 319 448	[ 160 319 448]
+c o 158 301 456	[ 158 301 456]
+c o 160 202 455	[ 160 202 455]
+c o 159 386 451	[ 159 386 451]
+c o 153 216 458	[ 153 216 458]
+c o 158 146 453	[ 158 146 453]
+c o 156 389 457	[ 156 389 457]
+c o 161 144 448	[ 161 144 448]
+c o 156 283 456	[ 156 283 456]
+c o 156 205 449	[ 156 205 449]
+c o 160 230 446	[ 160 230 446]
+c o 151 346 460	[ 151 346 460]
+c o 160 37 458	[ 160 37 458]
+c o 152 299 460	[ 152 299 460]
+c o 155 354 455	[ 155 354 455]
+c o 160 159 450	[ 160 159 450]
+c o 157 169 451	[ 157 169 451]
+c o 153 284 455	[ 153 284 455]
+c o 155 160 460	[ 155 160 460]
+c o 155 172 454	[ 155 172 454]
+c o 153 321 453	[ 153 321 453]
+c o 154 355 451	[ 154 355 451]
+c o 148 289 457	[ 148 289 457]
+c o 152 149 456	[ 152 149 456]
+c o 153 200 455	[ 153 200 455]
+c o 151 143 457	[ 151 143 457]
+c o 159 173 446	[ 159 173 446]
+c o 159 58 453	[ 159 58 453]
+c o 149 158 459	[ 149 158 459]
+c o 156 58 452	[ 156 58 452]
+c o 155 121 455	[ 155 121 455]
+c o 150 92 460	[ 150 92 460]
+c o 154 322 452	[ 154 322 452]
+c o 147 206 458	[ 147 206 458]
+c o 146 301 457	[ 146 301 457]
+c o 123 304 292	[ 123 304 292]
+c o 65 298 364	[ 65 298 364]
+c o 93 62 549	[ 93 62 549]
+c o 91 34 535	[ 91 34 535]
+c o 94 31 547	[ 94 31 547]
+c o 99 25 524	[ 99 25 524]
+c o 92 11 542	[ 92 11 542]
+c o 87 18 538	[ 87 18 538]
+c o 114 66 514	[ 114 66 514]
+c o 107 41 512	[ 107 41 512]
+c o 115 83 502	[ 115 83 502]
+c o 110 84 510	[ 110 84 510]
+c o 117 37 509	[ 117 37 509]
+c o 112 57 503	[ 112 57 503]
+c o 106 76 505	[ 106 76 505]
+c o 108 76 499	[ 108 76 499]
+c o 132 14 484	[ 132 14 484]
+c o 140 7 486	[ 140 7 486]
+c o 152 31 471	[ 152 31 471]
+c o 149 28 475	[ 149 28 475]
+c o 149 48 464	[ 149 48 464]
+c o 150 44 467	[ 150 44 467]
+c o 143 36 470	[ 143 36 470]
+c o 143 40 464	[ 143 40 464]
+c o 183 122 248	[ 183 122 248]
+c o 186 113 231	[ 186 113 231]
+c o 193 12 422	[ 193 12 422]
+c o 187 13 421	[ 187 13 421]
+c o 232 249 189	[ 232 249 189]
+c o 250 209 167	[ 250 209 167]
+c o 262 49 358	[ 262 49 358]
+c o 252 47 395	[ 252 47 395]
+c o 261 33 388	[ 261 33 388]
+c o 273 17 368	[ 273 17 368]
+c o 255 19 384	[ 255 19 384]
+c o 268 21 378	[ 268 21 378]
+c o 249 9 387	[ 249 9 387]
+c o 259 16 380	[ 259 16 380]
+c o 259 17 376	[ 259 17 376]
+c o 249 16 381	[ 249 16 381]
+c o 235 13 381	[ 235 13 381]
+c o 254 8 376	[ 254 8 376]
+c o 337 14 315	[ 337 14 315]
+c o 285 42 345	[ 285 42 345]
+c o 311 41 337	[ 311 41 337]
+c o 334 44 291	[ 334 44 291]
+c o 332 12 299	[ 332 12 299]
+c o 270 33 352	[ 270 33 352]
+c o 330 46 303	[ 330 46 303]
+c o 316 49 320	[ 316 49 320]
+c o 282 41 351	[ 282 41 351]
+c o 301 49 320	[ 301 49 320]
+c o 324 47 302	[ 324 47 302]
+c o 296 32 344	[ 296 32 344]
+c o 294 43 340	[ 294 43 340]
+c o 295 38 346	[ 295 38 346]
+c o 302 31 321	[ 302 31 321]
+c o 305 31 318	[ 305 31 318]
+c o 284 24 338	[ 284 24 338]
+c o 300 28 318	[ 300 28 318]
+c o 285 23 329	[ 285 23 329]
+c o 296 22 332	[ 296 22 332]
+c o 304 18 333	[ 304 18 333]
+c o 304 11 323	[ 304 11 323]
+c o 294 11 318	[ 294 11 318]
+c o 420 44 201	[ 420 44 201]
+c o 344 34 270	[ 344 34 270]
+c o 355 21 267	[ 355 21 267]
+c o 373 31 242	[ 373 31 242]
+c o 387 11 236	[ 387 11 236]
+c o 380 22 247	[ 380 22 247]
+c o 367 20 253	[ 367 20 253]
+c o 376 11 244	[ 376 11 244]
+c o 402 45 220	[ 402 45 220]
+c o 417 26 221	[ 417 26 221]
+c o 422 22 211	[ 422 22 211]
+c o 403 13 219	[ 403 13 219]
+c o 412 42 215	[ 412 42 215]
+c o 419 12 215	[ 419 12 215]
+c o 411 35 218	[ 411 35 218]
+c o 420 31 199	[ 420 31 199]
+c o 411 13 215	[ 411 13 215]
+c o 416 29 201	[ 416 29 201]
+c o 410 37 213	[ 410 37 213]
+c o 415 20 213	[ 415 20 213]
+c o 413 20 212	[ 413 20 212]
+c o 407 29 205	[ 407 29 205]
+c o 462 35 176	[ 462 35 176]
+c o 463 21 167	[ 463 21 167]
+c o 443 20 196	[ 443 20 196]
+c o 444 30 189	[ 444 30 189]
+c o 438 20 187	[ 438 20 187]
+c o 444 12 175	[ 444 12 175]
+c o 488 53 161	[ 488 53 161]
+c o 497 57 152	[ 497 57 152]
+c o 487 47 147	[ 487 47 147]
+c o 491 23 147	[ 491 23 147]
+c o 490 45 143	[ 490 45 143]
+c o 481 48 149	[ 481 48 149]
+c o 470 43 155	[ 470 43 155]
+c o 480 25 154	[ 480 25 154]
+c o 484 22 150	[ 484 22 150]
+c o 479 33 147	[ 479 33 147]
+c o 476 38 143	[ 476 38 143]
+c o 475 30 136	[ 475 30 136]
+c o 502 17 132	[ 502 17 132]
+c o 499 22 128	[ 499 22 128]
+c o 503 82 127	[ 503 82 127]
+c o 503 81 124	[ 503 81 124]
+c o 499 75 124	[ 499 75 124]
+c o 499 57 123	[ 499 57 123]
+c o 493 82 117	[ 493 82 117]
+c o 547 81 78	[ 547 81 78]
+c o 534 86 105	[ 534 86 105]
+c o 527 87 113	[ 527 87 113]
+c o 513 88 109	[ 513 88 109]
+c o 537 49 99	[ 537 49 99]
+c o 513 78 104	[ 513 78 104]
+c o 524 44 104	[ 524 44 104]
+c o 532 59 95	[ 532 59 95]
+c o 529 71 102	[ 529 71 102]
+c o 531 52 94	[ 531 52 94]
+c o 520 69 101	[ 520 69 101]
+c o 517 65 99	[ 517 65 99]
+c o 521 71 94	[ 521 71 94]
+c o 520 62 96	[ 520 62 96]
+c o 521 65 91	[ 521 65 91]
+c o 557 64 74	[ 557 64 74]
+c o 552 65 85	[ 552 65 85]
+c o 551 62 84	[ 551 62 84]
+c o 545 71 85	[ 545 71 85]
+c o 550 46 85	[ 550 46 85]
+c o 549 68 81	[ 549 68 81]
+c o 551 49 82	[ 551 49 82]
+c o 548 54 78	[ 548 54 78]
+c o 547 61 75	[ 547 61 75]
+c o 572 140 65	[ 572 140 65]
+c o 573 98 60	[ 573 98 60]
+c o 571 54 63	[ 571 54 63]
+c o 574 121 50	[ 574 121 50]
+c o 568 143 55	[ 568 143 55]
+c o 566 138 52	[ 566 138 52]
+o 7 152 620
+o 21 106 596
+o 33 34 582
+o 51 87 557
+o 65 298 364
+o 87 18 538
+o 108 76 499
+o 123 304 292
+o 140 7 486
+o 143 40 464
+o 161 187 254
+o 186 113 231
+o 187 13 421
+o 232 249 189
+o 250 209 167
+o 254 8 376
+o 294 11 318
+o 376 11 244
+o 407 29 205
+o 444 12 175
+o 475 30 136
+o 493 82 117
+o 521 65 91
+o 547 61 75
+o 566 138 52
+c no more optimal solutions left (time: 116.771)
+c Done searching
+c
+c  Best solution:                     0
+c  Total time:                   116.77 s
+c  Nb SAT calls:                    349
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	349	0	0	      116.77
+c
+c ---------- OUTPUT ---------------
+s OPTIMUM FOUND
+c 25 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 7 152 620
+c pt 21 106 596
+c pt 33 34 582
+c pt 51 87 557
+c pt 65 298 364
+c pt 87 18 538
+c pt 108 76 499
+c pt 123 304 292
+c pt 140 7 486
+c pt 143 40 464
+c pt 161 187 254
+c pt 186 113 231
+c pt 187 13 421
+c pt 232 249 189
+c pt 250 209 167
+c pt 254 8 376
+c pt 294 11 318
+c pt 376 11 244
+c pt 407 29 205
+c pt 444 12 175
+c pt 475 30 136
+c pt 493 82 117
+c pt 521 65 91
+c pt 547 61 75
+c pt 566 138 52
+c ------- 
+c 25 points T
+c ------- 
+c lower bound set of transformed prob
+c ------- 
+c 0 lbs T
+c ------- 
+c 25 nondominated points
+c _consts: 0 0 0
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 0.0000
+c eapprox <= -1.0000
+c ------- 
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 0.0000
+c eapprox <= -1.0000
+c ------- 
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 110122 302841 31826
+c objstats 2 109308 301067 30840
+c objstats 3 115195 313821 35834
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0          349          375           25           25          322                256       334625             917729              98500                  1             0.0000          3
+cltimestats  time_1stSol    totaltime
+ctimestats         1.36       116.77

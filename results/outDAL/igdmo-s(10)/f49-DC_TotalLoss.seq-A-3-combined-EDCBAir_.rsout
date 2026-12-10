@@ -1,0 +1,496 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/DAL/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir.pbmo
+c File size is 2051146 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            7                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:         17917                                                                   |
+c |  Number of hard clauses:      69679                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                 132                                                                   |
+c |  Parse time:                   0.10 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outDAL/igdmo-s(10)/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir_.objv
+c effsols_file saved to: instances/outDAL/igdmo-s(10)/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir_.effs
+c stats_file saved to: instances/outDAL/igdmo-s(10)/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir_.stats
+c lbset_file saved to: instances/outDAL/igdmo-s(10)/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir_.lbset
+c igdmo_file saved to: instances/outDAL/igdmo-s(10)/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir_.igdmo
+c Reference points file instances/reference/DAL_10m/f49-DC_TotalLoss.seq-A-3-combined-EDCBAir_.ref
+c Reference points file size is 187 bytes.
+c [Main] mxsolver->search()
+c [IGDMO] buildSolverMO -- nVars: 17917 nHard: 69679 nSoft: 0 nPB: 132 nObj: 7
+c [checkSatisfiability]
+c first call to solver
+c oi 33 33 22 18 26 294 6
+c updateMOEncoding
+
+c encode (function 0 upper bound: 33)
+c	min (33)	1 ~x17910 1 ~x17901 1 ~x17892 1 ~x17883 1 ~x17874 1 ~x17865 1 ~x17856 1 ~x17847 1 ~x17838 1 ~x17829 1 ~x17820 1 ~x17811 1 ~x17802 1 ~x17793 1 ~x17784 1 ~x17775 1 ~x17766 1 ~x17757 1 ~x17748 1 ~x17739 ... (33 lits)
+c max obj value: 33
+c _const: -33
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 33
+c no need to convert, all vars have assigned values!
+c lkpa nvars nclauses nvars_root
+c kpa	0	0	0
+
+c encode (function 1 upper bound: 33)
+c	min (33)	1 ~x17912 1 ~x17903 1 ~x17894 1 ~x17885 1 ~x17876 1 ~x17867 1 ~x17858 1 ~x17849 1 ~x17840 1 ~x17831 1 ~x17822 1 ~x17813 1 ~x17804 1 ~x17795 1 ~x17786 1 ~x17777 1 ~x17768 1 ~x17759 1 ~x17750 1 ~x17741 ... (33 lits)
+c max obj value: 33
+c _const: -33
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 33
+c no need to convert, all vars have assigned values!
+c lkpa nvars nclauses nvars_root
+c kpa	0	0	0
+
+c encode (function 2 upper bound: 33)
+c	min (33)	1 ~x17914 1 ~x17905 1 ~x17896 1 ~x17887 1 ~x17878 1 ~x17869 1 ~x17860 1 ~x17851 1 ~x17842 1 ~x17833 1 ~x17824 1 ~x17815 1 ~x17806 1 ~x17797 1 ~x17788 1 ~x17779 1 ~x17770 1 ~x17761 1 ~x17752 1 ~x17743 ... (33 lits)
+c max obj value: 33
+c _const: -33
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-145289.opb -o /tmp/out-sextans-145289.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-145289.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-145289.opb /tmp/out-sextans-145289.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1361	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1394 / 1394
+c n new less clauses: 33 / 1394
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 3 upper bound: 33)
+c	min (33)	1 ~x17916 1 ~x17907 1 ~x17898 1 ~x17889 1 ~x17880 1 ~x17871 1 ~x17862 1 ~x17853 1 ~x17844 1 ~x17835 1 ~x17826 1 ~x17817 1 ~x17808 1 ~x17799 1 ~x17790 1 ~x17781 1 ~x17772 1 ~x17763 1 ~x17754 1 ~x17745 ... (33 lits)
+c max obj value: 33
+c _const: -33
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-145289.opb -o /tmp/out-sextans-145289.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-145289.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-145289.opb /tmp/out-sextans-145289.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1361	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1394 / 1394
+c n new less clauses: 33 / 1394
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 4 upper bound: 33)
+c	min (33)	1 ~x17917 1 ~x17908 1 ~x17899 1 ~x17890 1 ~x17881 1 ~x17872 1 ~x17863 1 ~x17854 1 ~x17845 1 ~x17836 1 ~x17827 1 ~x17818 1 ~x17809 1 ~x17800 1 ~x17791 1 ~x17782 1 ~x17773 1 ~x17764 1 ~x17755 1 ~x17746 ... (33 lits)
+c max obj value: 33
+c _const: -33
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-145289.opb -o /tmp/out-sextans-145289.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-145289.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-145289.opb /tmp/out-sextans-145289.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1361	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1394 / 1394
+c n new less clauses: 33 / 1394
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 5 upper bound: 375)
+c	min (375)	1 x14097 1 x13992 1 x13669 1 x15112 1 x14755 1 x16176 1 x15742 1 x15259 1 x14090 1 x14622 1 x14321 1 x15665 1 x14643 1 x15210 1 x13856 1 x13889 1 x14370 1 x16001 1 x15987 1 x14503 ... (375 lits)
+c max obj value: 375
+c _const: 0
+c [KP::encode] rhs: 375, epsilon: 1.000000
+c offset: 244
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:375 /tmp/in-sextans-145289.opb -o /tmp/out-sextans-145289.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-145289.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-145289.opb /tmp/out-sextans-145289.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	3690	10772	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 375)
+c vals size: 0
+c rhs < f_offset (243 < 244)
+c ????
+c n new clauses: 10903 / 10903
+c n new less clauses: 131 / 10903
+c different obj values: 131 (max: 375)
+c [KP::update]
+
+c encode (function 6 upper bound: 6)
+c	min (6)	1 x16339 1 x16337 1 x16335 1 x16333 1 x16331 1 x16329 
+c max obj value: 6
+c _const: 0
+c [KP::encode] rhs: 6, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:6 /tmp/in-sextans-145289.opb -o /tmp/out-sextans-145289.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-145289.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-145289.opb /tmp/out-sextans-145289.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	30	64	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 6)
+c vals size: 0
+c n new clauses: 70 / 70
+c n new less clauses: 6 / 70
+c different obj values: 6 (max: 6)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 0 0 0
+c objstats 2 0 0 0
+c objstats 3 499 1395 34
+c objstats 4 499 1395 34
+c objstats 5 499 1395 34
+c objstats 6 3822 10904 132
+c objstats 7 37 71 7
+c search
+c o 33 33 23 17 26 294 6	[ 0 0 -10 -16 -7 294 6]
+c o 33 33 23 18 25 294 6	[ 0 0 -10 -15 -8 294 6]
+c o 33 33 24 17 25 294 6	[ 0 0 -9 -16 -8 294 6]
+c o 33 33 25 16 25 294 6	[ 0 0 -8 -17 -8 294 6]
+c o 33 33 25 17 24 294 6	[ 0 0 -8 -16 -9 294 6]
+c o 33 33 24 18 24 294 6	[ 0 0 -9 -15 -9 294 6]
+c o 33 33 23 19 24 294 6	[ 0 0 -10 -14 -9 294 6]
+c o 33 33 24 17 25 292 6	[ 0 0 -9 -16 -8 292 6]
+c o 33 33 23 18 25 291 6	[ 0 0 -10 -15 -8 291 6]
+c o 33 33 23 15 28 291 6	[ 0 0 -10 -18 -5 291 6]
+c o 33 33 23 16 27 291 6	[ 0 0 -10 -17 -6 291 6]
+c o 33 33 23 16 27 289 6	[ 0 0 -10 -17 -6 289 6]
+c o 33 33 24 15 27 291 6	[ 0 0 -9 -18 -6 291 6]
+c o 33 33 26 14 26 291 6	[ 0 0 -7 -19 -7 291 6]
+c o 33 33 25 12 29 291 6	[ 0 0 -8 -21 -4 291 6]
+c o 33 33 25 13 28 291 6	[ 0 0 -8 -20 -5 291 6]
+c o 33 33 25 14 27 291 6	[ 0 0 -8 -19 -6 291 6]
+c o 33 33 26 13 27 291 6	[ 0 0 -7 -20 -6 291 6]
+c o 33 33 27 13 26 291 6	[ 0 0 -6 -20 -7 291 6]
+c o 33 33 28 13 25 291 6	[ 0 0 -5 -20 -8 291 6]
+c o 33 33 28 13 25 289 6	[ 0 0 -5 -20 -8 289 6]
+c o 33 33 28 13 25 288 6	[ 0 0 -5 -20 -8 288 6]
+c o 33 33 30 15 21 288 6	[ 0 0 -3 -18 -12 288 6]
+c o 33 33 29 16 21 288 6	[ 0 0 -4 -17 -12 288 6]
+c o 33 33 29 13 24 288 6	[ 0 0 -4 -20 -9 288 6]
+c o 33 33 29 14 23 288 6	[ 0 0 -4 -19 -10 288 6]
+c o 33 33 30 8 28 287 6	[ 0 0 -3 -25 -5 287 6]
+c o 33 33 29 8 29 287 6	[ 0 0 -4 -25 -4 287 6]
+c o 33 33 28 10 28 287 6	[ 0 0 -5 -23 -5 287 6]
+c o 33 33 28 16 22 287 6	[ 0 0 -5 -17 -11 287 6]
+c o 33 33 28 16 22 283 6	[ 0 0 -5 -17 -11 283 6]
+c o 33 33 27 19 20 283 6	[ 0 0 -6 -14 -13 283 6]
+c o 33 33 26 20 20 283 6	[ 0 0 -7 -13 -13 283 6]
+c o 33 33 25 17 24 283 6	[ 0 0 -8 -16 -9 283 6]
+c o 33 33 25 19 22 283 6	[ 0 0 -8 -14 -11 283 6]
+c o 33 33 25 21 20 283 6	[ 0 0 -8 -12 -13 283 6]
+c o 33 33 27 18 21 279 6	[ 0 0 -6 -15 -12 279 6]
+c o 33 33 24 17 25 289 6	[ 0 0 -9 -16 -8 289 6]
+c o 33 33 24 19 23 289 6	[ 0 0 -9 -14 -10 289 6]
+c o 33 33 24 20 22 287 6	[ 0 0 -9 -13 -11 287 6]
+c o 33 33 24 21 21 287 6	[ 0 0 -9 -12 -12 287 6]
+c o 33 33 25 20 21 287 6	[ 0 0 -8 -13 -12 287 6]
+c o 33 33 26 19 21 289 6	[ 0 0 -7 -14 -12 289 6]
+c o 33 33 26 19 21 288 6	[ 0 0 -7 -14 -12 288 6]
+c o 33 33 26 17 23 288 6	[ 0 0 -7 -16 -10 288 6]
+c o 33 33 26 18 22 284 6	[ 0 0 -7 -15 -11 284 6]
+c o 33 33 26 21 19 289 6	[ 0 0 -7 -12 -14 289 6]
+c o 33 33 26 21 19 287 6	[ 0 0 -7 -12 -14 287 6]
+c o 33 33 26 21 19 282 6	[ 0 0 -7 -12 -14 282 6]
+c o 33 33 29 23 14 278 6	[ 0 0 -4 -10 -19 278 6]
+c o 33 33 29 20 17 280 6	[ 0 0 -4 -13 -16 280 6]
+c o 33 33 28 11 27 286 6	[ 0 0 -5 -22 -6 286 6]
+c o 33 33 28 12 26 288 6	[ 0 0 -5 -21 -7 288 6]
+c o 33 33 27 13 26 288 6	[ 0 0 -6 -20 -7 288 6]
+c o 33 33 27 13 26 286 6	[ 0 0 -6 -20 -7 286 6]
+c o 33 33 27 14 25 286 6	[ 0 0 -6 -19 -8 286 6]
+c o 33 33 27 15 24 286 6	[ 0 0 -6 -18 -9 286 6]
+c o 33 33 28 14 24 286 6	[ 0 0 -5 -19 -9 286 6]
+c o 33 33 30 14 22 280 6	[ 0 0 -3 -19 -11 280 6]
+c o 33 33 30 15 21 280 6	[ 0 0 -3 -18 -12 280 6]
+c o 33 33 29 15 22 280 6	[ 0 0 -4 -18 -11 280 6]
+c o 33 33 26 22 18 289 6	[ 0 0 -7 -11 -15 289 6]
+c o 33 33 26 22 18 281 6	[ 0 0 -7 -11 -15 281 6]
+c o 33 33 26 23 17 281 6	[ 0 0 -7 -10 -16 281 6]
+c o 33 33 26 24 16 281 6	[ 0 0 -7 -9 -17 281 6]
+c o 33 33 28 25 13 281 6	[ 0 0 -5 -8 -20 281 6]
+c o 33 33 27 26 13 281 6	[ 0 0 -6 -7 -20 281 6]
+c o 33 33 28 23 15 279 6	[ 0 0 -5 -10 -18 279 6]
+c o 33 33 27 23 16 279 6	[ 0 0 -6 -10 -17 279 6]
+c o 33 33 27 24 15 279 6	[ 0 0 -6 -9 -18 279 6]
+c o 33 33 27 25 14 279 6	[ 0 0 -6 -8 -19 279 6]
+c o 33 33 27 25 14 278 6	[ 0 0 -6 -8 -19 278 6]
+c o 33 33 27 25 14 277 6	[ 0 0 -6 -8 -19 277 6]
+c o 33 33 26 27 13 277 6	[ 0 0 -7 -6 -20 277 6]
+c o 33 33 26 29 11 277 6	[ 0 0 -7 -4 -22 277 6]
+c o 33 33 26 28 12 277 6	[ 0 0 -7 -5 -21 277 6]
+c o 33 33 28 21 17 283 6	[ 0 0 -5 -12 -16 283 6]
+c o 33 33 28 22 16 283 6	[ 0 0 -5 -11 -17 283 6]
+c o 33 33 29 21 16 282 6	[ 0 0 -4 -12 -17 282 6]
+c o 33 33 29 21 16 281 6	[ 0 0 -4 -12 -17 281 6]
+c o 33 33 29 22 15 281 6	[ 0 0 -4 -11 -18 281 6]
+c o 33 33 28 22 16 282 6	[ 0 0 -5 -11 -17 282 6]
+c o 33 33 28 21 17 282 6	[ 0 0 -5 -12 -16 282 6]
+c o 33 33 25 23 18 287 6	[ 0 0 -8 -10 -15 287 6]
+c o 33 33 25 23 18 286 6	[ 0 0 -8 -10 -15 286 6]
+c o 33 33 25 23 18 285 6	[ 0 0 -8 -10 -15 285 6]
+c o 33 33 24 24 18 284 6	[ 0 0 -9 -9 -15 284 6]
+c o 33 33 25 23 18 284 6	[ 0 0 -8 -10 -15 284 6]
+c o 33 33 17 31 18 282 6	[ 0 0 -16 -2 -15 282 6]
+c o 33 33 19 28 19 282 6	[ 0 0 -14 -5 -14 282 6]
+c o 33 33 19 29 18 282 6	[ 0 0 -14 -4 -15 282 6]
+c o 33 33 21 28 17 282 6	[ 0 0 -12 -5 -16 282 6]
+c o 33 33 21 29 16 282 6	[ 0 0 -12 -4 -17 282 6]
+c o 33 33 21 27 18 282 6	[ 0 0 -12 -6 -15 282 6]
+c o 33 33 23 27 16 282 6	[ 0 0 -10 -6 -17 282 6]
+c o 33 33 26 25 15 276 6	[ 0 0 -7 -8 -18 276 6]
+c o 33 33 24 25 17 276 6	[ 0 0 -9 -8 -16 276 6]
+c o 33 33 23 26 17 276 6	[ 0 0 -10 -7 -16 276 6]
+c o 33 33 21 27 18 276 6	[ 0 0 -12 -6 -15 276 6]
+c o 33 33 21 23 22 276 6	[ 0 0 -12 -10 -11 276 6]
+c o 33 33 22 23 21 276 6	[ 0 0 -11 -10 -12 276 6]
+c o 33 33 21 25 20 276 6	[ 0 0 -12 -8 -13 276 6]
+c o 33 33 21 27 18 275 6	[ 0 0 -12 -6 -15 275 6]
+c o 33 33 18 29 19 275 6	[ 0 0 -15 -4 -14 275 6]
+c o 33 33 16 31 19 275 6	[ 0 0 -17 -2 -14 275 6]
+c o 33 33 12 33 21 274 6	[ 0 0 -21 0 -12 274 6]
+c o 33 33 25 23 18 279 6	[ 0 0 -8 -10 -15 279 6]
+c o 33 33 25 23 18 278 6	[ 0 0 -8 -10 -15 278 6]
+c o 33 33 25 23 18 277 6	[ 0 0 -8 -10 -15 277 6]
+c o 33 33 27 19 20 277 6	[ 0 0 -6 -14 -13 277 6]
+c o 33 33 24 18 24 280 6	[ 0 0 -9 -15 -9 280 6]
+c o 33 33 25 20 21 280 6	[ 0 0 -8 -13 -12 280 6]
+c o 33 33 25 21 20 280 6	[ 0 0 -8 -12 -13 280 6]
+c o 33 33 25 21 20 279 6	[ 0 0 -8 -12 -13 279 6]
+c o 33 33 25 21 20 278 6	[ 0 0 -8 -12 -13 278 6]
+c o 33 33 24 23 19 280 6	[ 0 0 -9 -10 -14 280 6]
+c o 33 33 25 21 20 276 6	[ 0 0 -8 -12 -13 276 6]
+c o 33 33 28 22 16 276 6	[ 0 0 -5 -11 -17 276 6]
+c o 33 33 29 20 17 275 6	[ 0 0 -4 -13 -16 275 6]
+c o 33 33 29 18 19 276 6	[ 0 0 -4 -15 -14 276 6]
+c o 33 33 29 16 21 276 6	[ 0 0 -4 -17 -12 276 6]
+c o 33 33 30 17 19 276 6	[ 0 0 -3 -16 -14 276 6]
+c o 33 33 28 19 19 276 6	[ 0 0 -5 -14 -14 276 6]
+c o 33 33 26 23 17 277 6	[ 0 0 -7 -10 -16 277 6]
+c o 33 33 27 16 23 276 6	[ 0 0 -6 -17 -10 276 6]
+c o 33 33 24 17 25 276 6	[ 0 0 -9 -16 -8 276 6]
+c o 33 33 24 17 25 275 6	[ 0 0 -9 -16 -8 275 6]
+c o 33 33 24 22 20 279 6	[ 0 0 -9 -11 -13 279 6]
+c o 33 33 24 26 16 274 6	[ 0 0 -9 -7 -17 274 6]
+c o 33 33 24 24 18 274 6	[ 0 0 -9 -9 -15 274 6]
+c o 33 33 28 21 17 274 6	[ 0 0 -5 -12 -16 274 6]
+c o 33 33 28 22 16 274 6	[ 0 0 -5 -11 -17 274 6]
+c o 33 33 26 16 24 275 6	[ 0 0 -7 -17 -9 275 6]
+c o 33 33 26 17 23 275 6	[ 0 0 -7 -16 -10 275 6]
+c o 33 33 26 18 22 275 6	[ 0 0 -7 -15 -11 275 6]
+c o 33 33 26 19 21 275 6	[ 0 0 -7 -14 -12 275 6]
+c o 33 33 26 16 24 274 6	[ 0 0 -7 -17 -9 274 6]
+c o 33 33 25 18 23 274 6	[ 0 0 -8 -15 -10 274 6]
+c o 33 33 26 17 23 274 6	[ 0 0 -7 -16 -10 274 6]
+c o 33 33 28 17 21 273 6	[ 0 0 -5 -16 -12 273 6]
+c o 33 33 24 20 22 279 6	[ 0 0 -9 -13 -11 279 6]
+c o 33 33 25 20 21 275 6	[ 0 0 -8 -13 -12 275 6]
+c o 33 33 25 20 21 274 6	[ 0 0 -8 -13 -12 274 6]
+c o 33 33 26 20 20 274 6	[ 0 0 -7 -13 -13 274 6]
+c o 33 33 24 14 28 277 6	[ 0 0 -9 -19 -5 277 6]
+c o 33 33 24 23 19 279 6	[ 0 0 -9 -10 -14 279 6]
+c o 33 33 24 23 19 278 6	[ 0 0 -9 -10 -14 278 6]
+c o 33 33 23 23 20 279 6	[ 0 0 -10 -10 -13 279 6]
+c o 33 33 23 24 19 279 6	[ 0 0 -10 -9 -14 279 6]
+c o 33 33 23 24 19 278 6	[ 0 0 -10 -9 -14 278 6]
+c o 33 33 24 21 21 278 6	[ 0 0 -9 -12 -12 278 6]
+c o 33 33 24 19 23 278 6	[ 0 0 -9 -14 -10 278 6]
+c o 33 33 27 21 18 275 6	[ 0 0 -6 -12 -15 275 6]
+c o 33 33 24 26 16 273 6	[ 0 0 -9 -7 -17 273 6]
+c o 33 33 24 24 18 273 6	[ 0 0 -9 -9 -15 273 6]
+c o 33 33 26 19 21 273 6	[ 0 0 -7 -14 -12 273 6]
+c o 33 33 26 20 20 273 6	[ 0 0 -7 -13 -13 273 6]
+c o 33 33 26 18 22 273 6	[ 0 0 -7 -15 -11 273 6]
+c o 33 33 24 23 19 273 6	[ 0 0 -9 -10 -14 273 6]
+c o 33 33 25 23 18 273 6	[ 0 0 -8 -10 -15 273 6]
+c o 33 33 23 24 19 273 6	[ 0 0 -10 -9 -14 273 6]
+c o 33 33 21 24 21 273 6	[ 0 0 -12 -9 -12 273 6]
+c o 33 33 21 23 22 273 6	[ 0 0 -12 -10 -11 273 6]
+c o 33 33 22 23 21 273 6	[ 0 0 -11 -10 -12 273 6]
+c o 33 33 23 21 22 273 6	[ 0 0 -10 -12 -11 273 6]
+c o 33 33 23 22 21 277 6	[ 0 0 -10 -11 -12 277 6]
+c o 33 33 23 22 21 276 6	[ 0 0 -10 -11 -12 276 6]
+c o 33 33 23 23 20 276 6	[ 0 0 -10 -10 -13 276 6]
+c o 33 33 27 22 17 275 6	[ 0 0 -6 -11 -16 275 6]
+c o 33 33 28 21 17 273 6	[ 0 0 -5 -12 -16 273 6]
+c o 33 33 27 22 17 273 6	[ 0 0 -6 -11 -16 273 6]
+c o 33 33 26 23 17 274 6	[ 0 0 -7 -10 -16 274 6]
+c o 33 33 25 24 17 274 6	[ 0 0 -8 -9 -16 274 6]
+c o 33 33 24 25 17 274 6	[ 0 0 -9 -8 -16 274 6]
+c o 33 33 22 21 23 277 6	[ 0 0 -11 -12 -10 277 6]
+c o 33 33 27 24 15 274 6	[ 0 0 -6 -9 -18 274 6]
+c o 33 33 26 24 16 274 6	[ 0 0 -7 -9 -17 274 6]
+c o 33 33 27 25 14 274 6	[ 0 0 -6 -8 -19 274 6]
+c o 33 33 26 25 15 273 6	[ 0 0 -7 -8 -18 273 6]
+c o 33 33 26 23 17 273 6	[ 0 0 -7 -10 -16 273 6]
+c o 33 33 25 24 17 273 6	[ 0 0 -8 -9 -16 273 6]
+c o 33 33 25 25 16 274 6	[ 0 0 -8 -8 -17 274 6]
+c o 33 33 25 17 24 273 6	[ 0 0 -8 -16 -9 273 6]
+c o 33 33 23 19 24 273 6	[ 0 0 -10 -14 -9 273 6]
+c o 33 33 24 20 22 278 6	[ 0 0 -9 -13 -11 278 6]
+c o 33 33 26 17 23 273 6	[ 0 0 -7 -16 -10 273 6]
+c o 33 33 25 19 22 273 6	[ 0 0 -8 -14 -11 273 6]
+c o 33 33 25 20 21 273 6	[ 0 0 -8 -13 -12 273 6]
+c o 33 33 24 19 23 273 6	[ 0 0 -9 -14 -10 273 6]
+c o 33 33 26 16 24 273 6	[ 0 0 -7 -17 -9 273 6]
+c o 33 33 24 20 22 273 6	[ 0 0 -9 -13 -11 273 6]
+c o 33 33 21 20 25 273 6	[ 0 0 -12 -13 -8 273 6]
+c o 33 33 23 20 23 277 6	[ 0 0 -10 -13 -10 277 6]
+c o 33 33 23 20 23 276 6	[ 0 0 -10 -13 -10 276 6]
+c o 33 33 23 20 23 275 6	[ 0 0 -10 -13 -10 275 6]
+c o 33 33 24 18 24 274 6	[ 0 0 -9 -15 -9 274 6]
+c o 33 33 24 18 24 273 6	[ 0 0 -9 -15 -9 273 6]
+c o 33 33 26 24 16 273 6	[ 0 0 -7 -9 -17 273 6]
+c o 33 33 14 33 19 274 6	[ 0 0 -19 0 -14 274 6]
+c o 33 33 14 32 20 274 6	[ 0 0 -19 -1 -13 274 6]
+c o 33 33 14 31 21 275 6	[ 0 0 -19 -2 -12 275 6]
+c o 33 33 14 31 21 274 6	[ 0 0 -19 -2 -12 274 6]
+c o 33 33 14 30 22 274 6	[ 0 0 -19 -3 -11 274 6]
+c o 33 33 14 32 20 273 6	[ 0 0 -19 -1 -13 273 6]
+c o 33 33 14 31 21 273 6	[ 0 0 -19 -2 -12 273 6]
+c o 33 33 14 30 22 273 6	[ 0 0 -19 -3 -11 273 6]
+c o 33 33 14 33 19 273 6	[ 0 0 -19 0 -14 273 6]
+c o 33 33 13 32 21 275 6	[ 0 0 -20 -1 -12 275 6]
+c o 33 33 13 32 21 274 6	[ 0 0 -20 -1 -12 274 6]
+c o 33 33 13 31 22 274 6	[ 0 0 -20 -2 -11 274 6]
+c o 33 33 12 31 23 274 6	[ 0 0 -21 -2 -10 274 6]
+c o 33 33 12 32 22 274 6	[ 0 0 -21 -1 -11 274 6]
+c o 33 33 12 32 22 273 6	[ 0 0 -21 -1 -11 273 6]
+c o 33 33 13 32 21 273 6	[ 0 0 -20 -1 -12 273 6]
+c o 33 33 13 31 22 273 6	[ 0 0 -20 -2 -11 273 6]
+c o 33 33 13 30 23 273 6	[ 0 0 -20 -3 -10 273 6]
+c o 33 33 12 31 23 273 6	[ 0 0 -21 -2 -10 273 6]
+c o 33 33 23 20 23 274 6	[ 0 0 -10 -13 -10 274 6]
+c o 33 33 23 20 23 273 6	[ 0 0 -10 -13 -10 273 6]
+c o 33 33 21 17 28 275 6	[ 0 0 -12 -16 -5 275 6]
+c o 33 33 21 17 28 273 6	[ 0 0 -12 -16 -5 273 6]
+c o 33 33 21 21 24 273 6	[ 0 0 -12 -12 -9 273 6]
+c o 33 33 25 18 23 273 6	[ 0 0 -8 -15 -10 273 6]
+c o 33 33 19 19 28 273 6	[ 0 0 -14 -14 -5 273 6]
+c o 33 33 21 13 32 273 6	[ 0 0 -12 -20 -1 273 6]
+c o 33 33 21 14 31 273 6	[ 0 0 -12 -19 -2 273 6]
+c o 33 33 21 15 30 273 6	[ 0 0 -12 -18 -3 273 6]
+c o 33 33 20 17 29 273 6	[ 0 0 -13 -16 -4 273 6]
+c o 33 33 20 16 30 273 6	[ 0 0 -13 -17 -3 273 6]
+c o 33 33 20 14 32 273 6	[ 0 0 -13 -19 -1 273 6]
+c o 33 33 20 15 31 273 6	[ 0 0 -13 -18 -2 273 6]
+c o 33 33 19 15 32 273 6	[ 0 0 -14 -18 -1 273 6]
+c o 33 33 19 18 29 273 6	[ 0 0 -14 -15 -4 273 6]
+c o 33 33 19 17 30 273 6	[ 0 0 -14 -16 -3 273 6]
+c o 33 33 19 16 31 273 6	[ 0 0 -14 -17 -2 273 6]
+c o 33 33 18 19 29 274 6	[ 0 0 -15 -14 -4 274 6]
+c o 33 33 18 19 29 273 6	[ 0 0 -15 -14 -4 273 6]
+c o 33 33 18 18 30 273 6	[ 0 0 -15 -15 -3 273 6]
+o 0 0 -9 -9 -15 273 6
+o 0 0 -7 -9 -17 273 6
+o 0 0 -8 -10 -15 273 6
+o 0 0 -8 -13 -12 273 6
+o 0 0 -5 -16 -12 273 6
+o 0 0 -8 -15 -10 273 6
+o 0 0 -14 -17 -2 273 6
+o 0 0 -21 -2 -10 273 6
+o 0 0 -15 -15 -3 273 6
+c no more optimal solutions left (time: 19.494)
+c Done searching
+c
+c  Best solution:                     0
+c  Total time:                    19.49 s
+c  Nb SAT calls:                    238
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	238	0	0	       19.49
+c
+c ---------- OUTPUT ---------------
+s OPTIMUM FOUND
+c 9 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 33 33 24 24 18 273 6
+c pt 33 33 26 24 16 273 6
+c pt 33 33 25 23 18 273 6
+c pt 33 33 25 20 21 273 6
+c pt 33 33 28 17 21 273 6
+c pt 33 33 25 18 23 273 6
+c pt 33 33 19 16 31 273 6
+c pt 33 33 12 31 23 273 6
+c pt 33 33 18 18 30 273 6
+c ------- 
+c 9 points T
+c ------- 
+c lower bound set of transformed prob
+c ------- 
+c 0 lbs T
+c ------- 
+c 9 nondominated points
+c _consts: -33 -33 -33 -33 -33 0 0
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 0.0000
+c eapprox <= -1.0000
+c ------- 
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 0.0000
+c eapprox <= -1.0000
+c ------- 
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 0 0 0
+c objstats 2 0 0 0
+c objstats 3 499 1395 34
+c objstats 4 499 1395 34
+c objstats 5 499 1395 34
+c objstats 6 3822 10904 132
+c objstats 7 37 71 7
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0          238          239            9            9        17917              69679         5356              15160                241                  1             0.0000          7
+cltimestats  time_1stSol    totaltime
+ctimestats         0.15        19.52

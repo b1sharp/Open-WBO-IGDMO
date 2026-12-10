@@ -1,0 +1,145 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/AP/AP_2o5n_corr.pbmo
+c File size is 788 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            2                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:            25                                                                   |
+c |  Number of hard clauses:         10                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:          10                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.00 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outAP/mcsmo-c(11)/AP_2o5n_corr_.objv
+c effsols_file saved to: instances/outAP/mcsmo-c(11)/AP_2o5n_corr_.effs
+c stats_file saved to: instances/outAP/mcsmo-c(11)/AP_2o5n_corr_.stats
+c lbset_file saved to: instances/outAP/mcsmo-c(11)/AP_2o5n_corr_.lbset
+c igdmo_file saved to: instances/outAP/mcsmo-c(11)/AP_2o5n_corr_.igdmo
+c [Main] mxsolver->search()
+c [MCSMO] buildSolverMO -- nVars: 25 nHard: 10 nSoft: 0 nPB: 0 nObj: 2
+c [checkSatisfiability]
+c first call to solver
+c oi 279 249
+c updateMOEncoding
+
+c encode (function 0 upper bound: 423)
+c	min (25)	86 x1 95 x2 92 x3 21 x4 32 x5 73 x6 45 x7 92 x8 84 x9 71 x10 59 x11 18 x12 17 x13 42 x14 1 x15 93 x16 50 x17 53 x18 71 x19 61 x20 ... (25 lits)
+c max obj value: 1460
+c _const: 0
+c [KP::encode] rhs: 423, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:423 /tmp/in-spica-68784.opb -o /tmp/out-spica-68784.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-68784.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-68784.opb /tmp/out-spica-68784.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	1458	4346	0
+c new rhs: 265
+c [KPA] encode full version -- all obj values (rhs: 265)
+c vals size: 50
+c n new clauses: 4455 / 4455
+c n new less clauses: 109 / 4455
+c different obj values: 49 (max: 265)
+c [KP::update]
+
+c encode (function 1 upper bound: 396)
+c	min (25)	18 x1 6 x2 14 x3 89 x4 78 x5 31 x6 62 x7 18 x8 26 x9 31 x10 45 x11 84 x12 93 x13 68 x14 105 x15 14 x16 57 x17 50 x18 36 x19 45 x20 ... (25 lits)
+c max obj value: 1191
+c _const: 0
+c [KP::encode] rhs: 396, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:396 /tmp/in-spica-68784.opb -o /tmp/out-spica-68784.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-68784.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-68784.opb /tmp/out-spica-68784.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	1458	4346	0
+c new rhs: 265
+c [KPA] encode full version -- all obj values (rhs: 265)
+c vals size: 50
+c n new clauses: 4455 / 4455
+c n new less clauses: 109 / 4455
+c different obj values: 49 (max: 265)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 1520 4457 51
+c objstats 2 1520 4457 51
+c search
+c o 318 209	[ 318 209]
+o 318 209
+c new optimal solution (time: 0.034)
+c Done searching
+c epsilon: 11.000000
+c reductionFactor: -1.000000
+c time to terminate
+c updateExpectedApprox
+c
+c  Best solution:                     0
+c  Total time:                     0.05 s
+c  Nb SAT calls:                      1
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	1	0	0	        0.05
+c
+c ---------- OUTPUT ---------------
+s OPTIMUM FOUND
+c 2 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 279 249
+c pt 318 209
+c ------- 
+c 2 points T
+c ------- 
+c lower bound set of transformed prob
+c lb 45 45
+c ------- 
+c 1 lbs T
+c ------- 
+c 1 points in lower bound set
+c ------- 
+c 2 nondominated points
+c _consts: 0 0
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 6.2000
+c eapprox <= 11.0000
+c ------- 
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 6.2000
+c eapprox <= 11.0000
+c ------- 
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 1520 4457 51
+c objstats 2 1520 4457 51
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0            1            4            2            2           25                 10         3040               8914                102                  1             6.2000          2
+cltimestats  time_1stSol    totaltime
+ctimestats         0.00         0.05

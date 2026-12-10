@@ -1,0 +1,136 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/AP/AP_2o13n_corr.pbmo
+c File size is 5478 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            2                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           169                                                                   |
+c |  Number of hard clauses:         26                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:          26                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.00 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outAP/mcsmo/AP_2o13n_corr_.objv
+c effsols_file saved to: instances/outAP/mcsmo/AP_2o13n_corr_.effs
+c stats_file saved to: instances/outAP/mcsmo/AP_2o13n_corr_.stats
+c lbset_file saved to: instances/outAP/mcsmo/AP_2o13n_corr_.lbset
+c igdmo_file saved to: instances/outAP/mcsmo/AP_2o13n_corr_.igdmo
+c [Main] mxsolver->search()
+c [MCSMO] buildSolverMO -- nVars: 169 nHard: 26 nSoft: 0 nPB: 0 nObj: 2
+c [checkSatisfiability]
+c first call to solver
+c oi 716 661
+c updateMOEncoding
+
+c encode (function 0 upper bound: 1187)
+c	min (169)	60 x1 49 x2 73 x3 82 x4 90 x5 39 x6 70 x7 56 x8 98 x9 9 x10 75 x11 11 x12 34 x13 43 x14 67 x15 19 x16 30 x17 92 x18 23 x19 56 x20 ... (169 lits)
+c max obj value: 8319
+c _const: 0
+c [KP::encode] rhs: 1187, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:1187 /tmp/in-sextans-79012.opb -o /tmp/out-sextans-79012.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-79012.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-79012.opb /tmp/out-sextans-79012.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	26898	81286	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 1187)
+c vals size: 0
+c n new clauses: 83918 / 83918
+c n new less clauses: 2632 / 83918
+c different obj values: 1187 (max: 1187)
+c [KP::update]
+
+c encode (function 1 upper bound: 1257)
+c	min (169)	46 x1 60 x2 36 x3 28 x4 11 x5 67 x6 37 x7 46 x8 4 x9 94 x10 32 x11 95 x12 75 x13 58 x14 34 x15 83 x16 72 x17 15 x18 87 x19 53 x20 ... (169 lits)
+c max obj value: 9531
+c _const: 0
+c [KP::encode] rhs: 1257, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:1257 /tmp/in-sextans-79012.opb -o /tmp/out-sextans-79012.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-79012.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-79012.opb /tmp/out-sextans-79012.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	28879	87322	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 1257)
+c vals size: 0
+c n new clauses: 90093 / 90093
+c n new less clauses: 2771 / 90093
+c different obj values: 1257 (max: 1257)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 28206 83921 1188
+c objstats 2 30257 90096 1258
+c search
+c o 863 509	[ 863 509]
+c o 854 498	[ 854 498]
+c o 853 495	[ 853 495]
+c o 853 493	[ 853 493]
+c o 851 491	[ 851 491]
+c o 850 490	[ 850 490]
+c o 848 489	[ 848 489]
+c o 848 485	[ 848 485]
+c o 846 483	[ 846 483]
+c
+c  Best solution:                     0
+c  Total time:                  7194.95 s
+c  Nb SAT calls:                      9
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	9	0	0	     7194.95
+c
+c ---------- OUTPUT ---------------
+s SATISFIABLE
+c satisfiable, print lb set (? no
+c 2 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 716 661
+c pt 846 483
+c ------- 
+c 2 points T
+c ------- 
+c lower bound set of transformed prob
+c lb 716 661
+c lb 846 483
+c ------- 
+c 2 lbs T
+c ------- 
+c 2 nondominated points
+c _consts: 0 0
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 28206 83921 1188
+c objstats 2 30257 90096 1258
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0            9           11            2            2          169                 26        58463             174017               2446                  1            -1.0000          2
+cltimestats  time_1stSol    totaltime
+ctimestats         0.00      7194.95

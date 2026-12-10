@@ -1,0 +1,260 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/SC_3o/SC_3o199v153c_corr_153f.pbmo
+c File size is 181155 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            3                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           199                                                                   |
+c |  Number of hard clauses:        153                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.01 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outSC3/mcsmo-approx/SC_3o199v153c_corr_153f_.objv
+c effsols_file saved to: instances/outSC3/mcsmo-approx/SC_3o199v153c_corr_153f_.effs
+c stats_file saved to: instances/outSC3/mcsmo-approx/SC_3o199v153c_corr_153f_.stats
+c lbset_file saved to: instances/outSC3/mcsmo-approx/SC_3o199v153c_corr_153f_.lbset
+c igdmo_file saved to: instances/outSC3/mcsmo-approx/SC_3o199v153c_corr_153f_.igdmo
+c [Main] mxsolver->search()
+c [MCSMO] buildSolverMO -- nVars: 199 nHard: 153 nSoft: 0 nPB: 0 nObj: 3
+c [checkSatisfiability]
+c first call to solver
+c oi 874 1178 1263
+c updateMOEncoding
+
+c encode (function 0 upper bound: 53112)
+c	min (199)	328 x1 152 x2 321 x3 212 x4 189 x5 91 x6 372 x7 10 x8 209 x9 245 x10 308 x11 356 x12 288 x13 443 x14 457 x15 350 x16 371 x17 439 x18 298 x19 328 x20 ... (199 lits)
+c max obj value: 53112
+c _const: 0
+c [KP::encode] rhs: 53112, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:53112 /tmp/in-serpens-1899059.opb -o /tmp/out-serpens-1899059.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-1899059.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-1899059.opb /tmp/out-serpens-1899059.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	54836	167613	0
+c new rhs: 20299
+c [KPA] encode full version -- all obj values (rhs: 20299)
+c vals size: 9230
+c n new clauses: 186173 / 186173
+c n new less clauses: 18560 / 186173
+c different obj values: 9229 (max: 20299)
+c [KP::update]
+
+c encode (function 1 upper bound: 53235)
+c	min (199)	60 x1 475 x2 424 x3 211 x4 68 x5 498 x6 240 x7 170 x8 449 x9 413 x10 60 x11 363 x12 124 x13 78 x14 468 x15 250 x16 355 x17 348 x18 289 x19 86 x20 ... (199 lits)
+c max obj value: 53235
+c _const: 0
+c [KP::encode] rhs: 53235, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:53235 /tmp/in-serpens-1899059.opb -o /tmp/out-serpens-1899059.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-1899059.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-1899059.opb /tmp/out-serpens-1899059.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	54192	165657	0
+c new rhs: 19849
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 19849)
+c vals size: 0
+c n new clauses: 205312 / 205312
+c n new less clauses: 39655 / 205312
+c different obj values: 19849 (max: 19849)
+c [KP::update]
+
+c encode (function 2 upper bound: 51355)
+c	min (199)	209 x1 363 x2 218 x3 330 x4 352 x5 451 x6 135 x7 513 x8 300 x9 273 x10 220 x11 194 x12 219 x13 85 x14 61 x15 170 x16 158 x17 80 x18 230 x19 175 x20 ... (199 lits)
+c max obj value: 51355
+c _const: 0
+c [KP::encode] rhs: 51355, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:51355 /tmp/in-serpens-1899059.opb -o /tmp/out-serpens-1899059.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-1899059.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-1899059.opb /tmp/out-serpens-1899059.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	54259	165911	0
+c new rhs: 19349
+c [KPA] encode full version -- all obj values (rhs: 19349)
+c vals size: 1760
+c n new clauses: 169622 / 169622
+c n new less clauses: 3711 / 169622
+c different obj values: 1759 (max: 19349)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 64187 186175 9231
+c objstats 2 74163 205314 19851
+c objstats 3 56140 169624 1761
+c search
+c o 1034 1185 544	[ 1034 1185 544]
+c o 1399 621 191	[ 1399 621 191]
+c o 1376 471 197	[ 1376 471 197]
+c o 1362 162 225	[ 1362 162 225]
+c o 1329 87 225	[ 1329 87 225]
+o 1329 87 225
+c new optimal solution (time: 1.236)
+c o 731 86 854	[ 731 86 854]
+c o 444 98 1124	[ 444 98 1124]
+o 444 98 1124
+c new optimal solution (time: 1.886)
+c o 879 601 674	[ 879 601 674]
+c o 941 389 623	[ 941 389 623]
+c o 971 90 595	[ 971 90 595]
+c o 899 45 667	[ 899 45 667]
+o 899 45 667
+c new optimal solution (time: 2.350)
+c o 294 1351 2320	[ 294 1351 2320]
+c o 152 910 1398	[ 152 910 1398]
+c o 159 855 1382	[ 159 855 1382]
+c o 163 450 1378	[ 163 450 1378]
+c o 91 122 1480	[ 91 122 1480]
+o 91 122 1480
+c new optimal solution (time: 5.295)
+c o 59 921 1995	[ 59 921 1995]
+c o 96 820 1430	[ 96 820 1430]
+o 96 820 1430
+c new optimal solution (time: 5.435)
+c o 21 1063 2035	[ 21 1063 2035]
+o 21 1063 2035
+c new optimal solution (time: 5.632)
+c o 455 808 1092	[ 455 808 1092]
+c o 459 524 1082	[ 459 524 1082]
+o 459 524 1082
+c new optimal solution (time: 7.736)
+c o 939 1068 636	[ 939 1068 636]
+c o 865 396 695	[ 865 396 695]
+c o 960 415 648	[ 960 415 648]
+c point is dominated by:
+c 941 389 623
+c o 869 387 666	[ 869 387 666]
+c o 896 168 666	[ 896 168 666]
+o 896 168 666
+c new optimal solution (time: 11.234)
+c o 736 80 830	[ 736 80 830]
+c o 817 16 762	[ 817 16 762]
+o 817 16 762
+c new optimal solution (time: 15.533)
+c o 1009 81 567	[ 1009 81 567]
+o 1009 81 567
+c new optimal solution (time: 15.622)
+c o 653 695 377	[ 653 695 377]
+o 653 695 377
+c new optimal solution (time: 33.469)
+c o 573 35 1004	[ 573 35 1004]
+o 573 35 1004
+c new optimal solution (time: 36.600)
+c Done searching
+c epsilon: 11.000000
+c reductionFactor: -1.000000
+c time to terminate
+c updateExpectedApprox
+c
+c  Best solution:                     0
+c  Total time:                   160.91 s
+c  Nb SAT calls:                     31
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	31	0	0	      160.91
+c
+c ---------- OUTPUT ---------------
+s OPTIMUM FOUND
+c 25 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 1399 621 191
+c pt 1376 471 197
+c pt 1329 87 225
+c pt 731 86 854
+c pt 444 98 1124
+c pt 941 389 623
+c pt 971 90 595
+c pt 899 45 667
+c pt 152 910 1398
+c pt 159 855 1382
+c pt 163 450 1378
+c pt 91 122 1480
+c pt 59 921 1995
+c pt 96 820 1430
+c pt 21 1063 2035
+c pt 455 808 1092
+c pt 459 524 1082
+c pt 865 396 695
+c pt 869 387 666
+c pt 896 168 666
+c pt 736 80 830
+c pt 817 16 762
+c pt 1009 81 567
+c pt 653 695 377
+c pt 573 35 1004
+c ------- 
+c 25 points T
+c ------- 
+c lower bound set of transformed prob
+c lb 363 23 33
+c lb 133 23 253
+c lb 253 23 143
+c lb 23 33 363
+c lb 13 253 363
+c lb 4 374 484
+c lb 123 143 253
+c lb 243 33 143
+c lb 363 3 253
+c lb 363 13 143
+c lb 242 242 132
+c lb 253 13 253
+c ------- 
+c 12 lbs T
+c ------- 
+c 12 points in lower bound set
+c ------- 
+c 25 nondominated points
+c _consts: 0 0 0
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 6.8182
+c eapprox <= 11.0000
+c ------- 
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 6.8182
+c eapprox <= 11.0000
+c ------- 
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 64187 186175 9231
+c objstats 2 74163 205314 19851
+c objstats 3 56140 169624 1761
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0           31           45           25           25          199                153       194490             561113              30843                  1             6.8182          3
+cltimestats  time_1stSol    totaltime
+ctimestats         0.01       160.92

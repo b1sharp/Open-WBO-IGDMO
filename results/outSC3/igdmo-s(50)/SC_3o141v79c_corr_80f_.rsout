@@ -1,0 +1,472 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/SC_3o/SC_3o141v79c_corr_80f.pbmo
+c File size is 50130 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            3                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           141                                                                   |
+c |  Number of hard clauses:         79                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.00 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outSC3/igdmo-s(50)/SC_3o141v79c_corr_80f_.objv
+c effsols_file saved to: instances/outSC3/igdmo-s(50)/SC_3o141v79c_corr_80f_.effs
+c stats_file saved to: instances/outSC3/igdmo-s(50)/SC_3o141v79c_corr_80f_.stats
+c lbset_file saved to: instances/outSC3/igdmo-s(50)/SC_3o141v79c_corr_80f_.lbset
+c igdmo_file saved to: instances/outSC3/igdmo-s(50)/SC_3o141v79c_corr_80f_.igdmo
+c Reference points file instances/reference/SC_3o50m-1/SC_3o141v79c_corr_80f_.ref
+c Reference points file size is 624 bytes.
+c [Main] mxsolver->search()
+c [IGDMO] buildSolverMO -- nVars: 141 nHard: 79 nSoft: 0 nPB: 0 nObj: 3
+c [checkSatisfiability]
+c first call to solver
+c oi 1502 813 629
+c updateMOEncoding
+
+c encode (function 0 upper bound: 37725)
+c	min (141)	94 x1 155 x2 439 x3 362 x4 346 x5 355 x6 73 x7 43 x8 285 x9 288 x10 333 x11 456 x12 329 x13 470 x14 165 x15 151 x16 394 x17 273 x18 375 x19 170 x20 ... (141 lits)
+c max obj value: 37725
+c _const: 0
+c [KP::encode] rhs: 37725, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:37725 /tmp/in-serpens-3156862.opb -o /tmp/out-serpens-3156862.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3156862.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3156862.opb /tmp/out-serpens-3156862.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	32301	97852	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 37725)
+c vals size: 0
+c n new clauses: 174277 / 174277
+c n new less clauses: 76425 / 174277
+c different obj values: 37725 (max: 37725)
+c [KP::update]
+
+c encode (function 1 upper bound: 35103)
+c	min (141)	460 x1 165 x2 269 x3 323 x4 111 x5 110 x6 81 x7 41 x8 396 x9 207 x10 94 x11 460 x12 454 x13 452 x14 392 x15 113 x16 435 x17 207 x18 56 x19 250 x20 ... (141 lits)
+c max obj value: 35103
+c _const: 0
+c [KP::encode] rhs: 35103, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:35103 /tmp/in-serpens-3156862.opb -o /tmp/out-serpens-3156862.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3156862.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3156862.opb /tmp/out-serpens-3156862.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	30285	91704	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 35103)
+c vals size: 0
+c n new clauses: 162957 / 162957
+c n new less clauses: 71253 / 162957
+c different obj values: 35103 (max: 35103)
+c [KP::update]
+
+c encode (function 2 upper bound: 36382)
+c	min (141)	416 x1 362 x2 98 x3 156 x4 188 x5 187 x6 459 x7 494 x8 263 x9 252 x10 209 x11 82 x12 214 x13 32 x14 369 x15 363 x16 140 x17 269 x18 170 x19 358 x20 ... (141 lits)
+c max obj value: 36382
+c _const: 0
+c [KP::encode] rhs: 36382, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:36382 /tmp/in-serpens-3156862.opb -o /tmp/out-serpens-3156862.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3156862.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3156862.opb /tmp/out-serpens-3156862.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	30475	92359	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 36382)
+c vals size: 0
+c n new clauses: 167505 / 167505
+c n new less clauses: 75146 / 167505
+c different obj values: 36382 (max: 36382)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 70529 174279 37726
+c objstats 2 65891 162959 35104
+c objstats 3 67871 167507 36383
+c search
+c o 1773 777 780	[ 1773 777 780]
+c o 1357 501 688	[ 1357 501 688]
+c o 837 1340 1207	[ 837 1340 1207]
+c o 1274 684 1334	[ 1274 684 1334]
+c o 1100 404 1529	[ 1100 404 1529]
+c o 1319 650 1323	[ 1319 650 1323]
+c o 1248 1004 1399	[ 1248 1004 1399]
+c o 1222 871 919	[ 1222 871 919]
+c o 895 1078 1248	[ 895 1078 1248]
+c o 983 1062 1659	[ 983 1062 1659]
+c o 1009 779 1654	[ 1009 779 1654]
+c o 972 813 1647	[ 972 813 1647]
+c o 697 1024 1903	[ 697 1024 1903]
+c o 519 655 1600	[ 519 655 1600]
+c o 518 652 1069	[ 518 652 1069]
+c o 496 857 2115	[ 496 857 2115]
+c o 1297 453 1303	[ 1297 453 1303]
+c o 1026 353 1623	[ 1026 353 1623]
+c o 1007 421 1089	[ 1007 421 1089]
+c o 1186 913 893	[ 1186 913 893]
+c o 1354 839 759	[ 1354 839 759]
+c o 1330 1112 774	[ 1330 1112 774]
+c o 1297 864 836	[ 1297 864 836]
+c o 1253 868 874	[ 1253 868 874]
+c o 1133 669 990	[ 1133 669 990]
+c o 1275 931 809	[ 1275 931 809]
+c o 810 473 727	[ 810 473 727]
+c o 711 531 1332	[ 711 531 1332]
+c o 573 434 1499	[ 573 434 1499]
+c o 293 515 1797	[ 293 515 1797]
+c o 310 597 1784	[ 310 597 1784]
+c o 380 737 1704	[ 380 737 1704]
+c o 1308 414 1315	[ 1308 414 1315]
+c o 1544 387 1120	[ 1544 387 1120]
+c o 1365 387 732	[ 1365 387 732]
+c o 1400 402 666	[ 1400 402 666]
+c o 1429 357 685	[ 1429 357 685]
+c o 1703 195 382	[ 1703 195 382]
+c o 1414 330 672	[ 1414 330 672]
+c o 1686 849 408	[ 1686 849 408]
+c o 1304 348 745	[ 1304 348 745]
+c o 1364 219 708	[ 1364 219 708]
+c o 1552 526 550	[ 1552 526 550]
+c o 1450 748 650	[ 1450 748 650]
+c o 1070 92 505	[ 1070 92 505]
+c o 972 119 631	[ 972 119 631]
+c o 616 219 953	[ 616 219 953]
+c o 517 596 1596	[ 517 596 1596]
+c o 396 734 1692	[ 396 734 1692]
+c o 371 491 1726	[ 371 491 1726]
+c o 465 917 1658	[ 465 917 1658]
+c o 469 416 1653	[ 469 416 1653]
+c o 324 420 1780	[ 324 420 1780]
+c o 59 622 2056	[ 59 622 2056]
+c o 1783 519 331	[ 1783 519 331]
+c o 1620 494 488	[ 1620 494 488]
+c o 1648 415 449	[ 1648 415 449]
+c o 1166 239 417	[ 1166 239 417]
+c o 409 750 1170	[ 409 750 1170]
+c o 532 623 1528	[ 532 623 1528]
+c o 383 238 1707	[ 383 238 1707]
+c o 796 380 795	[ 796 380 795]
+c o 536 629 1526	[ 536 629 1526]
+c o 1276 616 309	[ 1276 616 309]
+c o 592 594 1462	[ 592 594 1462]
+c o 492 539 1616	[ 492 539 1616]
+c o 539 513 1524	[ 539 513 1524]
+c o 479 297 1593	[ 479 297 1593]
+c o 721 179 1383	[ 721 179 1383]
+c o 696 150 1396	[ 696 150 1396]
+c o 406 364 1647	[ 406 364 1647]
+c o 975 351 623	[ 975 351 623]
+c o 197 467 1892	[ 197 467 1892]
+c o 453 314 1636	[ 453 314 1636]
+c o 468 318 1610	[ 468 318 1610]
+c o 508 544 1581	[ 508 544 1581]
+c o 506 572 1553	[ 506 572 1553]
+c o 201 265 1362	[ 201 265 1362]
+c o 177 226 1927	[ 177 226 1927]
+c o 528 238 1606	[ 528 238 1606]
+c o 1688 338 411	[ 1688 338 411]
+c o 1697 343 354	[ 1697 343 354]
+c o 1371 84 176	[ 1371 84 176]
+c o 487 261 1098	[ 487 261 1098]
+c o 555 342 1002	[ 555 342 1002]
+c o 1182 77 927	[ 1182 77 927]
+c o 1127 644 437	[ 1127 644 437]
+c o 789 443 841	[ 789 443 841]
+c o 1123 644 485	[ 1123 644 485]
+c o 1005 400 573	[ 1005 400 573]
+c o 745 446 844	[ 745 446 844]
+c o 929 74 1157	[ 929 74 1157]
+c o 87 456 2026	[ 87 456 2026]
+c o 104 364 2040	[ 104 364 2040]
+c o 636 516 929	[ 636 516 929]
+c o 1031 203 576	[ 1031 203 576]
+c o 162 450 1933	[ 162 450 1933]
+c o 607 157 1493	[ 607 157 1493]
+c o 470 199 1602	[ 470 199 1602]
+c o 503 119 1567	[ 503 119 1567]
+c o 596 267 978	[ 596 267 978]
+c o 911 411 660	[ 911 411 660]
+c o 436 499 1124	[ 436 499 1124]
+c o 585 147 1490	[ 585 147 1490]
+c o 1383 82 734	[ 1383 82 734]
+c o 1131 52 949	[ 1131 52 949]
+c o 1327 56 779	[ 1327 56 779]
+c o 721 459 814	[ 721 459 814]
+c o 1584 45 506	[ 1584 45 506]
+c o 1344 38 727	[ 1344 38 727]
+c o 1193 71 891	[ 1193 71 891]
+c o 997 67 1061	[ 997 67 1061]
+c o 685 81 1421	[ 685 81 1421]
+c o 1152 201 389	[ 1152 201 389]
+c o 661 259 904	[ 661 259 904]
+c o 1141 49 941	[ 1141 49 941]
+c o 943 53 1666	[ 943 53 1666]
+c o 721 332 852	[ 721 332 852]
+c o 973 177 628	[ 973 177 628]
+c o 885 368 679	[ 885 368 679]
+c o 900 273 696	[ 900 273 696]
+c o 591 169 1012	[ 591 169 1012]
+c o 443 471 1133	[ 443 471 1133]
+c o 1117 694 485	[ 1117 694 485]
+c o 798 367 794	[ 798 367 794]
+c o 1004 437 583	[ 1004 437 583]
+c o 679 158 925	[ 679 158 925]
+c o 857 366 762	[ 857 366 762]
+c o 1079 561 498	[ 1079 561 498]
+c o 1121 590 450	[ 1121 590 450]
+c o 1089 749 477	[ 1089 749 477]
+c o 430 300 1152	[ 430 300 1152]
+c o 948 256 638	[ 948 256 638]
+c o 392 643 1193	[ 392 643 1193]
+c o 1112 84 463	[ 1112 84 463]
+c o 705 209 884	[ 705 209 884]
+c o 992 566 593	[ 992 566 593]
+c o 425 479 1161	[ 425 479 1161]
+c o 380 184 1717	[ 380 184 1717]
+c o 1360 114 241	[ 1360 114 241]
+c o 965 222 634	[ 965 222 634]
+c o 320 425 1226	[ 320 425 1226]
+c o 906 202 691	[ 906 202 691]
+c o 1101 135 471	[ 1101 135 471]
+c o 612 560 916	[ 612 560 916]
+c o 730 237 841	[ 730 237 841]
+c o 919 381 674	[ 919 381 674]
+c o 669 240 872	[ 669 240 872]
+c o 1310 349 266	[ 1310 349 266]
+c o 1023 183 552	[ 1023 183 552]
+c o 811 241 760	[ 811 241 760]
+c o 1221 96 364	[ 1221 96 364]
+c o 985 346 602	[ 985 346 602]
+c o 678 210 858	[ 678 210 858]
+c o 801 280 784	[ 801 280 784]
+c o 857 196 729	[ 857 196 729]
+c o 1017 229 535	[ 1017 229 535]
+c o 894 333 711	[ 894 333 711]
+c o 515 418 1068	[ 515 418 1068]
+c o 607 463 952	[ 607 463 952]
+c o 1218 316 355	[ 1218 316 355]
+c o 595 359 966	[ 595 359 966]
+c o 720 184 845	[ 720 184 845]
+c o 827 116 762	[ 827 116 762]
+c o 910 352 686	[ 910 352 686]
+c o 989 518 593	[ 989 518 593]
+c o 771 291 753	[ 771 291 753]
+c o 430 543 1112	[ 430 543 1112]
+c o 269 519 1271	[ 269 519 1271]
+c o 997 409 557	[ 997 409 557]
+c o 885 323 713	[ 885 323 713]
+c o 1324 115 253	[ 1324 115 253]
+c o 1240 262 342	[ 1240 262 342]
+c o 857 217 713	[ 857 217 713]
+c o 894 313 677	[ 894 313 677]
+c o 340 183 1761	[ 340 183 1761]
+c o 586 455 953	[ 586 455 953]
+c o 918 282 661	[ 918 282 661]
+c o 1147 179 399	[ 1147 179 399]
+c o 1075 743 450	[ 1075 743 450]
+c o 933 376 624	[ 933 376 624]
+c o 863 294 678	[ 863 294 678]
+c o 1251 400 322	[ 1251 400 322]
+c o 959 205 630	[ 959 205 630]
+c o 916 145 691	[ 916 145 691]
+c o 365 565 1210	[ 365 565 1210]
+c o 897 338 637	[ 897 338 637]
+c o 1262 82 790	[ 1262 82 790]
+c o 1213 77 869	[ 1213 77 869]
+c o 1135 224 389	[ 1135 224 389]
+c o 967 546 569	[ 967 546 569]
+c o 896 120 685	[ 896 120 685]
+c o 1242 50 810	[ 1242 50 810]
+c o 479 127 1593	[ 479 127 1593]
+c o 480 381 1075	[ 480 381 1075]
+c o 156 460 1990	[ 156 460 1990]
+c o 176 442 1968	[ 176 442 1968]
+c o 1243 37 858	[ 1243 37 858]
+c o 938 312 617	[ 938 312 617]
+c o 349 604 1197	[ 349 604 1197]
+c o 1317 452 232	[ 1317 452 232]
+c o 1419 230 132	[ 1419 230 132]
+c o 927 345 613	[ 927 345 613]
+c o 146 388 1976	[ 146 388 1976]
+c o 495 438 1051	[ 495 438 1051]
+c o 411 635 1118	[ 411 635 1118]
+c o 342 171 1747	[ 342 171 1747]
+c o 180 732 1421	[ 180 732 1421]
+c o 141 321 1916	[ 141 321 1916]
+c o 112 398 1975	[ 112 398 1975]
+o 59 622 2056
+o 87 456 2026
+o 112 398 1975
+o 141 321 1916
+o 177 226 1927
+o 180 732 1421
+o 201 265 1362
+o 269 519 1271
+o 320 425 1226
+o 342 171 1747
+o 349 604 1197
+o 411 635 1118
+o 430 300 1152
+o 479 127 1593
+o 487 261 1098
+o 495 438 1051
+o 503 119 1567
+o 555 342 1002
+o 586 455 953
+o 591 169 1012
+o 612 560 916
+o 678 210 858
+o 679 158 925
+o 685 81 1421
+o 721 459 814
+o 771 291 753
+o 810 473 727
+o 827 116 762
+o 863 294 678
+o 896 120 685
+o 897 338 637
+o 927 345 613
+o 943 53 1666
+o 967 546 569
+o 997 67 1061
+o 1017 229 535
+o 1070 92 505
+o 1075 743 450
+o 1112 84 463
+o 1135 224 389
+o 1141 49 941
+o 1221 96 364
+o 1243 37 858
+o 1251 400 322
+o 1317 452 232
+o 1324 115 253
+o 1344 38 727
+o 1371 84 176
+o 1419 230 132
+o 1584 45 506
+c no more optimal solutions left (time: 141.506)
+c Done searching
+c
+c  Best solution:                     0
+c  Total time:                   141.51 s
+c  Nb SAT calls:                    210
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	210	0	0	      141.51
+c
+c ---------- OUTPUT ---------------
+s OPTIMUM FOUND
+c 50 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 59 622 2056
+c pt 87 456 2026
+c pt 112 398 1975
+c pt 141 321 1916
+c pt 177 226 1927
+c pt 180 732 1421
+c pt 201 265 1362
+c pt 269 519 1271
+c pt 320 425 1226
+c pt 342 171 1747
+c pt 349 604 1197
+c pt 411 635 1118
+c pt 430 300 1152
+c pt 479 127 1593
+c pt 487 261 1098
+c pt 495 438 1051
+c pt 503 119 1567
+c pt 555 342 1002
+c pt 586 455 953
+c pt 591 169 1012
+c pt 612 560 916
+c pt 678 210 858
+c pt 679 158 925
+c pt 685 81 1421
+c pt 721 459 814
+c pt 771 291 753
+c pt 810 473 727
+c pt 827 116 762
+c pt 863 294 678
+c pt 896 120 685
+c pt 897 338 637
+c pt 927 345 613
+c pt 943 53 1666
+c pt 967 546 569
+c pt 997 67 1061
+c pt 1017 229 535
+c pt 1070 92 505
+c pt 1075 743 450
+c pt 1112 84 463
+c pt 1135 224 389
+c pt 1141 49 941
+c pt 1221 96 364
+c pt 1243 37 858
+c pt 1251 400 322
+c pt 1317 452 232
+c pt 1324 115 253
+c pt 1344 38 727
+c pt 1371 84 176
+c pt 1419 230 132
+c pt 1584 45 506
+c ------- 
+c 50 points T
+c ------- 
+c lower bound set of transformed prob
+c ------- 
+c 0 lbs T
+c ------- 
+c 50 nondominated points
+c _consts: 0 0 0
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 0.0000
+c eapprox <= -1.0000
+c ------- 
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 0.0000
+c eapprox <= -1.0000
+c ------- 
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 70529 174279 37726
+c objstats 2 65891 162959 35104
+c objstats 3 67871 167507 36383
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0          210          212           50           50          141                 79       204291             504745             109213                  1             0.0000          3
+cltimestats  time_1stSol    totaltime
+ctimestats         0.95       141.51

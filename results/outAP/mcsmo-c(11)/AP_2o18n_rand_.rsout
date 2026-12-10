@@ -1,0 +1,190 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/AP/AP_2o18n_rand.pbmo
+c File size is 10768 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            2                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           324                                                                   |
+c |  Number of hard clauses:         36                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:          36                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.00 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outAP/mcsmo-c(11)/AP_2o18n_rand_.objv
+c effsols_file saved to: instances/outAP/mcsmo-c(11)/AP_2o18n_rand_.effs
+c stats_file saved to: instances/outAP/mcsmo-c(11)/AP_2o18n_rand_.stats
+c lbset_file saved to: instances/outAP/mcsmo-c(11)/AP_2o18n_rand_.lbset
+c igdmo_file saved to: instances/outAP/mcsmo-c(11)/AP_2o18n_rand_.igdmo
+c [Main] mxsolver->search()
+c [MCSMO] buildSolverMO -- nVars: 324 nHard: 36 nSoft: 0 nPB: 0 nObj: 2
+c [checkSatisfiability]
+c first call to solver
+c oi 1004 1059
+c updateMOEncoding
+
+c encode (function 0 upper bound: 1698)
+c	min (324)	40 x1 57 x2 58 x3 69 x4 52 x5 23 x6 96 x7 52 x8 52 x9 70 x10 19 x11 72 x12 47 x13 22 x14 70 x15 51 x16 32 x17 1 x18 18 x19 40 x20 ... (324 lits)
+c max obj value: 16315
+c _const: 0
+c [KP::encode] rhs: 1698, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:1698 /tmp/in-spica-67312.opb -o /tmp/out-spica-67312.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-67312.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-67312.opb /tmp/out-spica-67312.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	62079	187935	0
+c new rhs: 1698
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 1698)
+c vals size: 0
+c n new clauses: 191139 / 191139
+c n new less clauses: 3204 / 191139
+c different obj values: 1698 (max: 1698)
+c [KP::update]
+
+c encode (function 1 upper bound: 1744)
+c	min (324)	44 x1 93 x2 63 x3 64 x4 79 x5 13 x6 84 x7 89 x8 92 x9 74 x10 80 x11 69 x12 23 x13 45 x14 8 x15 86 x16 58 x17 91 x18 58 x19 56 x20 ... (324 lits)
+c max obj value: 16911
+c _const: 0
+c [KP::encode] rhs: 1744, epsilon: 11.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:1744 /tmp/in-spica-67312.opb -o /tmp/out-spica-67312.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-spica-67312.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-spica-67312.opb /tmp/out-spica-67312.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	60906	184364	0
+c new rhs: 1744
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 1744)
+c vals size: 0
+c n new clauses: 187654 / 187654
+c n new less clauses: 3290 / 187654
+c different obj values: 1744 (max: 1744)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 63789 191142 1699
+c objstats 2 62662 187657 1745
+c search
+c o 848 404	[ 848 404]
+c o 728 421	[ 728 421]
+c o 665 278	[ 665 278]
+c o 638 274	[ 638 274]
+o 638 274
+c new optimal solution (time: 2.806)
+c o 785 799	[ 785 799]
+c point is dominated by:
+c 638 274
+c o 636 807	[ 636 807]
+c o 636 692	[ 636 692]
+c o 589 593	[ 589 593]
+c o 639 525	[ 639 525]
+c point is dominated by:
+c 638 274
+c o 651 488	[ 651 488]
+c point is dominated by:
+c 638 274
+c o 463 755	[ 463 755]
+c o 543 528	[ 543 528]
+c o 470 504	[ 470 504]
+c o 486 624	[ 486 624]
+c point is dominated by:
+c 470 504
+o 486 624
+c new optimal solution (time: 7.558)
+c o 636 464	[ 636 464]
+c o 542 476	[ 542 476]
+c o 580 430	[ 580 430]
+o 580 430
+c new optimal solution (time: 9.829)
+c o 678 357	[ 678 357]
+c point is dominated by:
+c 638 274
+o 678 357
+c new optimal solution (time: 18.640)
+c o 471 453	[ 471 453]
+o 471 453
+c new optimal solution (time: 19.012)
+c Done searching
+c epsilon: 11.000000
+c reductionFactor: -1.000000
+c time to terminate
+c updateExpectedApprox
+c
+c  Best solution:                     0
+c  Total time:                    21.72 s
+c  Nb SAT calls:                     19
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	19	0	0	       21.72
+c
+c ---------- OUTPUT ---------------
+s OPTIMUM FOUND
+c 5 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 638 274
+c pt 463 755
+c pt 470 504
+c pt 580 430
+c pt 471 453
+c ------- 
+c 5 points T
+c ------- 
+c lower bound set of transformed prob
+c lb 138 68
+c lb 98 118
+c lb 118 88
+c lb 128 78
+c lb 108 108
+c ------- 
+c 5 lbs T
+c ------- 
+c 5 points in lower bound set
+c ------- 
+c 5 nondominated points
+c _consts: 0 0
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 4.9844
+c eapprox <= 11.0000
+c ------- 
+c ------- 
+c observed and expected approx ratio
+c tapprox <= 4.9844
+c eapprox <= 11.0000
+c ------- 
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 63789 191142 1699
+c objstats 2 62662 187657 1745
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0           19           26            5            5          324                 36       126451             378799               3444                  1             4.9844          2
+cltimestats  time_1stSol    totaltime
+ctimestats         0.00        21.72

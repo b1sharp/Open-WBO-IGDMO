@@ -1,0 +1,606 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/DAL/f49-DC_TotalLoss.seq-B-2-combined-irabcde.pbmo
+c File size is 694078 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            7                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:          8385                                                                   |
+c |  Number of hard clauses:      24233                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                 132                                                                   |
+c |  Parse time:                   0.05 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outDAL/igdmo-i(10)/f49-DC_TotalLoss.seq-B-2-combined-irabcde_.objv
+c effsols_file saved to: instances/outDAL/igdmo-i(10)/f49-DC_TotalLoss.seq-B-2-combined-irabcde_.effs
+c stats_file saved to: instances/outDAL/igdmo-i(10)/f49-DC_TotalLoss.seq-B-2-combined-irabcde_.stats
+c lbset_file saved to: instances/outDAL/igdmo-i(10)/f49-DC_TotalLoss.seq-B-2-combined-irabcde_.lbset
+c igdmo_file saved to: instances/outDAL/igdmo-i(10)/f49-DC_TotalLoss.seq-B-2-combined-irabcde_.igdmo
+c Reference points file instances/reference/DAL_10m/f49-DC_TotalLoss.seq-B-2-combined-irabcde_.ref
+c Reference points file size is 17 bytes.
+c [Main] mxsolver->search()
+c [IGDMO] buildSolverMO -- nVars: 8385 nHard: 24233 nSoft: 0 nPB: 132 nObj: 7
+c [checkSatisfiability]
+c first call to solver
+c oi 118 4 18 0 8 7 0
+c updateMOEncoding
+
+c encode (function 0 upper bound: 375)
+c	min (375)	1 x1165 1 x1909 1 x3540 1 x3745 1 x5034 1 x2841 1 x914 1 x1404 1 x543 1 x1372 1 x2419 1 x1880 1 x1251 1 x686 1 x3693 1 x1785 1 x341 1 x2943 1 x1293 1 x874 ... (375 lits)
+c max obj value: 375
+c _const: 0
+c [KP::encode] rhs: 375, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:375 /tmp/in-sextans-159116.opb -o /tmp/out-sextans-159116.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-159116.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-159116.opb /tmp/out-sextans-159116.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	16602	49136	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 375)
+c vals size: 0
+c n new clauses: 49511 / 49511
+c n new less clauses: 375 / 49511
+c different obj values: 375 (max: 375)
+c [KP::update]
+
+c encode (function 1 upper bound: 4)
+c	min (4)	1 x7955 1 x7953 1 x7951 1 x7949 
+c max obj value: 4
+c _const: 0
+c [KP::encode] rhs: 4, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:4 /tmp/in-sextans-159116.opb -o /tmp/out-sextans-159116.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-159116.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-159116.opb /tmp/out-sextans-159116.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	9	16	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 4)
+c vals size: 0
+c n new clauses: 20 / 20
+c n new less clauses: 4 / 20
+c different obj values: 4 (max: 4)
+c [KP::update]
+
+c encode (function 2 upper bound: 33)
+c	min (33)	1 x8385 1 x8376 1 x8367 1 x8358 1 x8349 1 x8340 1 x8331 1 x8322 1 x8313 1 x8304 1 x8295 1 x8286 1 x8277 1 x8268 1 x8259 1 x8250 1 x8241 1 x8232 1 x8223 1 x8214 ... (33 lits)
+c max obj value: 33
+c _const: 0
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-159116.opb -o /tmp/out-sextans-159116.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-159116.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-159116.opb /tmp/out-sextans-159116.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1295	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1328 / 1328
+c n new less clauses: 33 / 1328
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 3 upper bound: 33)
+c	min (33)	1 x8384 1 x8375 1 x8366 1 x8357 1 x8348 1 x8339 1 x8330 1 x8321 1 x8312 1 x8303 1 x8294 1 x8285 1 x8276 1 x8267 1 x8258 1 x8249 1 x8240 1 x8231 1 x8222 1 x8213 ... (33 lits)
+c max obj value: 33
+c _const: 0
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-159116.opb -o /tmp/out-sextans-159116.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-159116.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-159116.opb /tmp/out-sextans-159116.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1295	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1328 / 1328
+c n new less clauses: 33 / 1328
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 4 upper bound: 33)
+c	min (33)	1 x8382 1 x8373 1 x8364 1 x8355 1 x8346 1 x8337 1 x8328 1 x8319 1 x8310 1 x8301 1 x8292 1 x8283 1 x8274 1 x8265 1 x8256 1 x8247 1 x8238 1 x8229 1 x8220 1 x8211 ... (33 lits)
+c max obj value: 33
+c _const: 0
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-159116.opb -o /tmp/out-sextans-159116.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-159116.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-159116.opb /tmp/out-sextans-159116.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1295	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1328 / 1328
+c n new less clauses: 33 / 1328
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 5 upper bound: 33)
+c	min (33)	1 x8380 1 x8371 1 x8362 1 x8353 1 x8344 1 x8335 1 x8326 1 x8317 1 x8308 1 x8299 1 x8290 1 x8281 1 x8272 1 x8263 1 x8254 1 x8245 1 x8236 1 x8227 1 x8218 1 x8209 ... (33 lits)
+c max obj value: 33
+c _const: 0
+c [KP::encode] rhs: 33, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:33 /tmp/in-sextans-159116.opb -o /tmp/out-sextans-159116.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-sextans-159116.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-sextans-159116.opb /tmp/out-sextans-159116.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	465	1295	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 33)
+c vals size: 0
+c n new clauses: 1328 / 1328
+c n new less clauses: 33 / 1328
+c different obj values: 33 (max: 33)
+c [KP::update]
+
+c encode (function 6 upper bound: 0)
+c	min (33)	1 x8378 1 x8369 1 x8360 1 x8351 1 x8342 1 x8333 1 x8324 1 x8315 1 x8306 1 x8297 1 x8288 1 x8279 1 x8270 1 x8261 1 x8252 1 x8243 1 x8234 1 x8225 1 x8216 1 x8207 ... (33 lits)
+c max obj value: 33
+c _const: 0
+c [KP::encode] rhs: 0, epsilon: 1.000000
+c offset: 0
+c no need to convert, all vars have assigned values!
+c lkpa nvars nclauses nvars_root
+c kpa	0	0	0
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 16978 49512 376
+c objstats 2 14 21 5
+c objstats 3 499 1329 34
+c objstats 4 499 1329 34
+c objstats 5 499 1329 34
+c objstats 6 499 1329 34
+c objstats 7 0 0 0
+c search
+c o 118 4 19 0 5 9 0	[ 118 4 19 0 5 9 0]
+c o 118 4 19 0 6 8 0	[ 118 4 19 0 6 8 0]
+c o 118 4 19 0 7 7 0	[ 118 4 19 0 7 7 0]
+c o 118 4 18 1 7 7 0	[ 118 4 18 1 7 7 0]
+c o 118 4 18 1 6 8 0	[ 118 4 18 1 6 8 0]
+c o 118 4 18 1 5 9 0	[ 118 4 18 1 5 9 0]
+c o 118 4 17 2 5 9 0	[ 118 4 17 2 5 9 0]
+c o 118 4 16 3 5 9 0	[ 118 4 16 3 5 9 0]
+c o 118 4 15 4 7 7 0	[ 118 4 15 4 7 7 0]
+c o 118 4 15 5 6 7 0	[ 118 4 15 5 6 7 0]
+c o 118 4 15 4 6 8 0	[ 118 4 15 4 6 8 0]
+c o 118 4 16 4 6 7 0	[ 118 4 16 4 6 7 0]
+c o 115 4 12 11 8 2 0	[ 115 4 12 11 8 2 0]
+c o 115 4 13 10 8 2 0	[ 115 4 13 10 8 2 0]
+c o 115 4 14 9 8 2 0	[ 115 4 14 9 8 2 0]
+c o 114 4 8 7 18 0 0	[ 114 4 8 7 18 0 0]
+c o 114 4 9 7 17 0 0	[ 114 4 9 7 17 0 0]
+c o 114 4 9 8 16 0 0	[ 114 4 9 8 16 0 0]
+c o 114 4 10 8 15 0 0	[ 114 4 10 8 15 0 0]
+c o 114 4 11 8 14 0 0	[ 114 4 11 8 14 0 0]
+c o 114 4 12 7 13 1 0	[ 114 4 12 7 13 1 0]
+c o 114 4 12 7 12 2 0	[ 114 4 12 7 12 2 0]
+c o 114 4 12 7 11 3 0	[ 114 4 12 7 11 3 0]
+c o 113 4 13 8 10 2 0	[ 113 4 13 8 10 2 0]
+c o 108 4 10 12 9 2 0	[ 108 4 10 12 9 2 0]
+c o 108 4 10 11 10 2 0	[ 108 4 10 11 10 2 0]
+c o 108 4 11 10 10 2 0	[ 108 4 11 10 10 2 0]
+c o 108 4 11 10 11 1 0	[ 108 4 11 10 11 1 0]
+c o 108 4 12 10 10 1 0	[ 108 4 12 10 10 1 0]
+c o 108 4 10 10 9 4 0	[ 108 4 10 10 9 4 0]
+c o 108 4 10 10 10 3 0	[ 108 4 10 10 10 3 0]
+c o 107 4 10 10 10 3 0	[ 107 4 10 10 10 3 0]
+c o 105 4 10 10 10 3 0	[ 105 4 10 10 10 3 0]
+c o 105 4 8 10 10 5 0	[ 105 4 8 10 10 5 0]
+c o 113 4 10 10 12 1 0	[ 113 4 10 10 12 1 0]
+c o 113 4 10 9 14 0 0	[ 113 4 10 9 14 0 0]
+c o 113 4 11 9 13 0 0	[ 113 4 11 9 13 0 0]
+c o 109 4 13 9 6 5 0	[ 109 4 13 9 6 5 0]
+c o 109 4 13 9 7 4 0	[ 109 4 13 9 7 4 0]
+c o 109 4 13 9 8 3 0	[ 109 4 13 9 8 3 0]
+c o 109 4 13 9 9 2 0	[ 109 4 13 9 9 2 0]
+c o 112 4 11 9 11 2 0	[ 112 4 11 9 11 2 0]
+c o 112 4 12 9 10 2 0	[ 112 4 12 9 10 2 0]
+c o 111 4 11 8 13 1 0	[ 111 4 11 8 13 1 0]
+c o 112 4 11 8 14 0 0	[ 112 4 11 8 14 0 0]
+c o 112 4 12 8 13 0 0	[ 112 4 12 8 13 0 0]
+c o 113 4 10 7 16 0 0	[ 113 4 10 7 16 0 0]
+c o 110 4 15 7 11 0 0	[ 110 4 15 7 11 0 0]
+c o 110 4 14 8 11 0 0	[ 110 4 14 8 11 0 0]
+c o 110 4 13 9 11 0 0	[ 110 4 13 9 11 0 0]
+c o 110 4 13 8 11 1 0	[ 110 4 13 8 11 1 0]
+c o 110 4 12 8 12 1 0	[ 110 4 12 8 12 1 0]
+c o 113 4 17 7 7 2 0	[ 113 4 17 7 7 2 0]
+c o 113 4 18 8 5 2 0	[ 113 4 18 8 5 2 0]
+c o 113 4 19 7 4 3 0	[ 113 4 19 7 4 3 0]
+c o 113 4 18 7 5 3 0	[ 113 4 18 7 5 3 0]
+c o 113 4 17 7 4 5 0	[ 113 4 17 7 4 5 0]
+c o 113 4 17 7 5 4 0	[ 113 4 17 7 5 4 0]
+c o 113 4 17 8 5 3 0	[ 113 4 17 8 5 3 0]
+c o 109 4 15 10 5 3 0	[ 109 4 15 10 5 3 0]
+c o 112 4 15 6 9 3 0	[ 112 4 15 6 9 3 0]
+c o 113 4 14 8 6 5 0	[ 113 4 14 8 6 5 0]
+c o 113 4 14 8 8 3 0	[ 113 4 14 8 8 3 0]
+c o 113 4 9 6 17 1 0	[ 113 4 9 6 17 1 0]
+c o 112 4 9 7 16 1 0	[ 112 4 9 7 16 1 0]
+c o 111 4 9 7 16 1 0	[ 111 4 9 7 16 1 0]
+c o 111 4 9 6 16 2 0	[ 111 4 9 6 16 2 0]
+c o 111 4 10 6 16 1 0	[ 111 4 10 6 16 1 0]
+c o 113 4 9 7 17 0 0	[ 113 4 9 7 17 0 0]
+c o 113 4 9 8 16 0 0	[ 113 4 9 8 16 0 0]
+c o 110 4 8 11 14 0 0	[ 110 4 8 11 14 0 0]
+c o 110 4 8 10 14 1 0	[ 110 4 8 10 14 1 0]
+c o 110 4 8 10 13 2 0	[ 110 4 8 10 13 2 0]
+c o 110 4 9 10 13 1 0	[ 110 4 9 10 13 1 0]
+c o 110 3 9 10 13 1 0	[ 110 3 9 10 13 1 0]
+c o 112 3 10 9 13 1 0	[ 112 3 10 9 13 1 0]
+c o 112 3 9 9 13 2 0	[ 112 3 9 9 13 2 0]
+c o 112 3 7 11 13 2 0	[ 112 3 7 11 13 2 0]
+c o 112 3 8 10 12 3 0	[ 112 3 8 10 12 3 0]
+c o 112 3 6 10 12 5 0	[ 112 3 6 10 12 5 0]
+c o 112 3 6 10 11 6 0	[ 112 3 6 10 11 6 0]
+c o 112 3 6 10 13 4 0	[ 112 3 6 10 13 4 0]
+c o 112 3 6 11 12 4 0	[ 112 3 6 11 12 4 0]
+c o 112 4 7 10 16 0 0	[ 112 4 7 10 16 0 0]
+c o 113 4 7 11 14 1 0	[ 113 4 7 11 14 1 0]
+c o 113 4 9 9 14 1 0	[ 113 4 9 9 14 1 0]
+c o 112 4 9 9 14 1 0	[ 112 4 9 9 14 1 0]
+c o 111 4 9 9 14 1 0	[ 111 4 9 9 14 1 0]
+c o 111 4 11 5 14 3 0	[ 111 4 11 5 14 3 0]
+c o 111 4 14 7 10 2 0	[ 111 4 14 7 10 2 0]
+c o 111 4 12 7 12 2 0	[ 111 4 12 7 12 2 0]
+c o 111 4 10 6 15 2 0	[ 111 4 10 6 15 2 0]
+c o 111 4 11 6 15 1 0	[ 111 4 11 6 15 1 0]
+c o 111 4 14 4 14 1 0	[ 111 4 14 4 14 1 0]
+c o 111 3 12 5 14 2 0	[ 111 3 12 5 14 2 0]
+c o 111 3 12 6 14 1 0	[ 111 3 12 6 14 1 0]
+c o 111 3 15 3 14 1 0	[ 111 3 15 3 14 1 0]
+c o 111 3 13 3 16 1 0	[ 111 3 13 3 16 1 0]
+c o 111 3 14 3 15 1 0	[ 111 3 14 3 15 1 0]
+c o 111 3 16 3 13 1 0	[ 111 3 16 3 13 1 0]
+c o 111 3 17 3 12 1 0	[ 111 3 17 3 12 1 0]
+c o 111 3 16 3 12 2 0	[ 111 3 16 3 12 2 0]
+c o 111 3 15 3 13 2 0	[ 111 3 15 3 13 2 0]
+c o 111 3 14 4 13 2 0	[ 111 3 14 4 13 2 0]
+c o 108 3 14 4 13 2 0	[ 108 3 14 4 13 2 0]
+c o 108 3 13 4 13 3 0	[ 108 3 13 4 13 3 0]
+c o 108 3 15 5 10 3 0	[ 108 3 15 5 10 3 0]
+c o 108 3 14 6 10 3 0	[ 108 3 14 6 10 3 0]
+c o 108 3 13 8 10 2 0	[ 108 3 13 8 10 2 0]
+c o 108 3 13 7 11 2 0	[ 108 3 13 7 11 2 0]
+c o 108 3 10 8 11 4 0	[ 108 3 10 8 11 4 0]
+c o 108 3 10 8 12 3 0	[ 108 3 10 8 12 3 0]
+c o 106 4 12 6 14 1 0	[ 106 4 12 6 14 1 0]
+c o 106 4 12 6 12 3 0	[ 106 4 12 6 12 3 0]
+c o 103 3 12 6 12 3 0	[ 103 3 12 6 12 3 0]
+c o 106 4 11 7 9 6 0	[ 106 4 11 7 9 6 0]
+c o 106 4 11 8 9 5 0	[ 106 4 11 8 9 5 0]
+c o 106 4 11 7 10 5 0	[ 106 4 11 7 10 5 0]
+c o 104 4 11 7 10 5 0	[ 104 4 11 7 10 5 0]
+c o 104 4 11 6 10 6 0	[ 104 4 11 6 10 6 0]
+c o 104 4 10 7 10 6 0	[ 104 4 10 7 10 6 0]
+c o 104 4 9 7 11 6 0	[ 104 4 9 7 11 6 0]
+c o 109 4 14 7 7 5 0	[ 109 4 14 7 7 5 0]
+c o 107 4 14 7 7 5 0	[ 107 4 14 7 7 5 0]
+c o 105 4 14 7 7 5 0	[ 105 4 14 7 7 5 0]
+c o 105 4 14 7 6 6 0	[ 105 4 14 7 6 6 0]
+c o 105 4 14 7 8 4 0	[ 105 4 14 7 8 4 0]
+c o 105 4 14 7 9 3 0	[ 105 4 14 7 9 3 0]
+c o 105 4 15 7 8 3 0	[ 105 4 15 7 8 3 0]
+c o 105 4 14 7 10 2 0	[ 105 4 14 7 10 2 0]
+c o 109 4 14 6 13 0 0	[ 109 4 14 6 13 0 0]
+c o 109 4 15 6 12 0 0	[ 109 4 15 6 12 0 0]
+c o 109 4 14 7 12 0 0	[ 109 4 14 7 12 0 0]
+c o 109 4 15 7 11 0 0	[ 109 4 15 7 11 0 0]
+c o 109 4 15 7 9 2 0	[ 109 4 15 7 9 2 0]
+c o 109 4 17 7 7 2 0	[ 109 4 17 7 7 2 0]
+c o 109 4 16 6 7 4 0	[ 109 4 16 6 7 4 0]
+c o 109 4 17 6 6 4 0	[ 109 4 17 6 6 4 0]
+c o 109 4 17 6 5 5 0	[ 109 4 17 6 5 5 0]
+c o 109 4 18 6 6 3 0	[ 109 4 18 6 6 3 0]
+c o 109 4 17 7 6 3 0	[ 109 4 17 7 6 3 0]
+c o 107 4 18 7 8 0 0	[ 107 4 18 7 8 0 0]
+c o 106 4 18 7 8 0 0	[ 106 4 18 7 8 0 0]
+c o 106 4 18 7 7 1 0	[ 106 4 18 7 7 1 0]
+c o 104 4 18 7 6 2 0	[ 104 4 18 7 6 2 0]
+c o 104 4 21 5 6 1 0	[ 104 4 21 5 6 1 0]
+c o 102 4 23 3 6 1 0	[ 102 4 23 3 6 1 0]
+c o 100 4 23 3 6 1 0	[ 100 4 23 3 6 1 0]
+c o 97 4 23 3 6 1 0	[ 97 4 23 3 6 1 0]
+c o 97 4 23 3 7 0 0	[ 97 4 23 3 7 0 0]
+c o 106 4 22 5 6 0 0	[ 106 4 22 5 6 0 0]
+c o 106 4 23 4 6 0 0	[ 106 4 23 4 6 0 0]
+c o 106 4 23 5 5 0 0	[ 106 4 23 5 5 0 0]
+c o 106 4 23 5 3 2 0	[ 106 4 23 5 3 2 0]
+c o 106 4 23 5 4 1 0	[ 106 4 23 5 4 1 0]
+c o 107 4 23 5 2 3 0	[ 107 4 23 5 2 3 0]
+c o 107 4 23 4 0 6 0	[ 107 4 23 4 0 6 0]
+c o 107 4 23 5 0 5 0	[ 107 4 23 5 0 5 0]
+c o 105 4 23 5 0 5 0	[ 105 4 23 5 0 5 0]
+c o 105 4 23 5 1 4 0	[ 105 4 23 5 1 4 0]
+c o 106 4 23 5 2 3 0	[ 106 4 23 5 2 3 0]
+c o 107 4 19 2 11 1 0	[ 107 4 19 2 11 1 0]
+c o 107 4 19 2 10 2 0	[ 107 4 19 2 10 2 0]
+c o 107 4 20 2 9 2 0	[ 107 4 20 2 9 2 0]
+c o 107 4 21 2 8 2 0	[ 107 4 21 2 8 2 0]
+c o 107 4 22 4 5 2 0	[ 107 4 22 4 5 2 0]
+c o 107 4 22 3 6 2 0	[ 107 4 22 3 6 2 0]
+c o 107 4 19 3 7 4 0	[ 107 4 19 3 7 4 0]
+c o 107 4 19 5 7 2 0	[ 107 4 19 5 7 2 0]
+c o 107 4 22 5 0 6 0	[ 107 4 22 5 0 6 0]
+c o 107 4 22 4 0 7 0	[ 107 4 22 4 0 7 0]
+c o 106 4 22 5 3 3 0	[ 106 4 22 5 3 3 0]
+c o 106 4 22 5 4 2 0	[ 106 4 22 5 4 2 0]
+c o 105 4 15 5 10 3 0	[ 105 4 15 5 10 3 0]
+c o 105 4 16 5 8 4 0	[ 105 4 16 5 8 4 0]
+c o 106 4 16 4 11 2 0	[ 106 4 16 4 11 2 0]
+c o 104 4 16 4 11 2 0	[ 104 4 16 4 11 2 0]
+c o 103 4 16 4 11 2 0	[ 103 4 16 4 11 2 0]
+c o 102 4 16 4 11 2 0	[ 102 4 16 4 11 2 0]
+c o 101 4 17 3 11 2 0	[ 101 4 17 3 11 2 0]
+c o 101 4 17 5 9 2 0	[ 101 4 17 5 9 2 0]
+c o 100 4 17 5 9 2 0	[ 100 4 17 5 9 2 0]
+c o 99 4 17 5 9 2 0	[ 99 4 17 5 9 2 0]
+c o 103 4 19 5 8 1 0	[ 103 4 19 5 8 1 0]
+c o 103 4 18 5 8 2 0	[ 103 4 18 5 8 2 0]
+c o 103 4 17 5 5 6 0	[ 103 4 17 5 5 6 0]
+c o 102 4 17 5 5 6 0	[ 102 4 17 5 5 6 0]
+c o 102 4 18 5 7 3 0	[ 102 4 18 5 7 3 0]
+c o 102 4 20 5 5 3 0	[ 102 4 20 5 5 3 0]
+c o 102 4 19 5 6 3 0	[ 102 4 19 5 6 3 0]
+c o 102 4 18 5 6 4 0	[ 102 4 18 5 6 4 0]
+c o 102 4 18 5 5 5 0	[ 102 4 18 5 5 5 0]
+c o 102 4 19 5 5 4 0	[ 102 4 19 5 5 4 0]
+c o 105 4 18 5 3 7 0	[ 105 4 18 5 3 7 0]
+c o 105 4 19 5 3 6 0	[ 105 4 19 5 3 6 0]
+c o 105 4 20 4 4 5 0	[ 105 4 20 4 4 5 0]
+c o 105 4 21 4 5 3 0	[ 105 4 21 4 5 3 0]
+c o 105 4 20 4 6 3 0	[ 105 4 20 4 6 3 0]
+c o 107 4 20 4 7 2 0	[ 107 4 20 4 7 2 0]
+c o 106 4 19 4 9 1 0	[ 106 4 19 4 9 1 0]
+c o 106 4 18 4 8 3 0	[ 106 4 18 4 8 3 0]
+c o 107 4 19 3 8 3 0	[ 107 4 19 3 8 3 0]
+c o 107 4 17 4 7 5 0	[ 107 4 17 4 7 5 0]
+c o 107 4 19 4 7 3 0	[ 107 4 19 4 7 3 0]
+c o 106 4 18 4 7 4 0	[ 106 4 18 4 7 4 0]
+c o 106 4 20 3 7 3 0	[ 106 4 20 3 7 3 0]
+c o 107 4 17 3 10 3 0	[ 107 4 17 3 10 3 0]
+c o 107 4 16 4 10 3 0	[ 107 4 16 4 10 3 0]
+c o 107 4 15 3 11 4 0	[ 107 4 15 3 11 4 0]
+c o 106 4 15 3 11 4 0	[ 106 4 15 3 11 4 0]
+c o 105 4 15 3 11 4 0	[ 105 4 15 3 11 4 0]
+c o 104 4 15 3 11 4 0	[ 104 4 15 3 11 4 0]
+c o 103 4 15 3 11 4 0	[ 103 4 15 3 11 4 0]
+c o 102 4 15 3 11 4 0	[ 102 4 15 3 11 4 0]
+c o 101 4 15 3 11 4 0	[ 101 4 15 3 11 4 0]
+c o 101 4 16 2 11 4 0	[ 101 4 16 2 11 4 0]
+c o 101 4 16 3 11 3 0	[ 101 4 16 3 11 3 0]
+c o 101 4 18 2 10 3 0	[ 101 4 18 2 10 3 0]
+c o 102 4 22 2 7 2 0	[ 102 4 22 2 7 2 0]
+c o 102 4 22 3 7 1 0	[ 102 4 22 3 7 1 0]
+c o 102 4 21 2 8 2 0	[ 102 4 21 2 8 2 0]
+c o 101 4 20 2 9 2 0	[ 101 4 20 2 9 2 0]
+c o 101 4 20 2 7 4 0	[ 101 4 20 2 7 4 0]
+c o 104 4 18 2 8 5 0	[ 104 4 18 2 8 5 0]
+c o 103 4 18 2 8 5 0	[ 103 4 18 2 8 5 0]
+c o 102 4 18 2 8 5 0	[ 102 4 18 2 8 5 0]
+c o 101 4 18 2 8 5 0	[ 101 4 18 2 8 5 0]
+c o 99 4 20 2 5 6 0	[ 99 4 20 2 5 6 0]
+c o 98 4 21 3 5 4 0	[ 98 4 21 3 5 4 0]
+c o 105 4 20 3 4 6 0	[ 105 4 20 3 4 6 0]
+c o 105 4 21 3 4 5 0	[ 105 4 21 3 4 5 0]
+c o 104 4 21 3 4 5 0	[ 104 4 21 3 4 5 0]
+c o 103 4 21 3 4 5 0	[ 103 4 21 3 4 5 0]
+c o 101 4 20 3 5 5 0	[ 101 4 20 3 5 5 0]
+c o 101 4 20 3 3 7 0	[ 101 4 20 3 3 7 0]
+c o 101 4 20 3 4 6 0	[ 101 4 20 3 4 6 0]
+c o 101 4 21 3 3 6 0	[ 101 4 21 3 3 6 0]
+c o 101 4 21 2 2 8 0	[ 101 4 21 2 2 8 0]
+c o 101 4 21 3 2 7 0	[ 101 4 21 3 2 7 0]
+c o 101 4 21 2 3 7 0	[ 101 4 21 2 3 7 0]
+c o 102 4 21 1 4 7 0	[ 102 4 21 1 4 7 0]
+c o 99 4 21 1 4 7 0	[ 99 4 21 1 4 7 0]
+c o 99 4 21 1 5 6 0	[ 99 4 21 1 5 6 0]
+c o 95 4 19 3 8 3 0	[ 95 4 19 3 8 3 0]
+c o 103 4 21 1 9 2 0	[ 103 4 21 1 9 2 0]
+c o 101 4 21 1 9 2 0	[ 101 4 21 1 9 2 0]
+c o 101 4 21 2 9 1 0	[ 101 4 21 2 9 1 0]
+c o 101 4 20 3 9 1 0	[ 101 4 20 3 9 1 0]
+c o 101 4 19 3 9 2 0	[ 101 4 19 3 9 2 0]
+c o 101 4 18 3 9 3 0	[ 101 4 18 3 9 3 0]
+c o 105 4 17 3 9 4 0	[ 105 4 17 3 9 4 0]
+c o 104 4 17 3 9 4 0	[ 104 4 17 3 9 4 0]
+c o 101 4 21 3 9 0 0	[ 101 4 21 3 9 0 0]
+c o 105 4 18 2 7 6 0	[ 105 4 18 2 7 6 0]
+c o 104 4 18 2 7 6 0	[ 104 4 18 2 7 6 0]
+c o 105 4 18 2 9 4 0	[ 105 4 18 2 9 4 0]
+c o 104 4 19 2 7 5 0	[ 104 4 19 2 7 5 0]
+c o 104 4 19 3 7 4 0	[ 104 4 19 3 7 4 0]
+c o 104 4 19 3 6 5 0	[ 104 4 19 3 6 5 0]
+c o 104 4 20 3 6 4 0	[ 104 4 20 3 6 4 0]
+c o 104 4 20 2 6 5 0	[ 104 4 20 2 6 5 0]
+c o 104 4 16 2 6 9 0	[ 104 4 16 2 6 9 0]
+c o 102 4 19 3 4 7 0	[ 102 4 19 3 4 7 0]
+c o 100 4 19 3 4 7 0	[ 100 4 19 3 4 7 0]
+c o 100 4 18 3 4 8 0	[ 100 4 18 3 4 8 0]
+c o 100 4 18 3 5 7 0	[ 100 4 18 3 5 7 0]
+c o 100 4 16 3 9 5 0	[ 100 4 16 3 9 5 0]
+c o 100 4 14 3 9 7 0	[ 100 4 14 3 9 7 0]
+c o 104 4 17 2 8 6 0	[ 104 4 17 2 8 6 0]
+c o 105 4 20 1 9 3 0	[ 105 4 20 1 9 3 0]
+c o 104 4 20 1 9 3 0	[ 104 4 20 1 9 3 0]
+c o 104 4 19 1 8 5 0	[ 104 4 19 1 8 5 0]
+c o 104 4 18 1 8 6 0	[ 104 4 18 1 8 6 0]
+c o 105 4 21 3 7 2 0	[ 105 4 21 3 7 2 0]
+c o 104 4 20 3 7 3 0	[ 104 4 20 3 7 3 0]
+c o 104 4 14 3 8 8 0	[ 104 4 14 3 8 8 0]
+c o 104 4 15 3 8 7 0	[ 104 4 15 3 8 7 0]
+c o 104 4 15 3 7 8 0	[ 104 4 15 3 7 8 0]
+c o 103 4 21 2 7 3 0	[ 103 4 21 2 7 3 0]
+c o 103 4 17 3 9 4 0	[ 103 4 17 3 9 4 0]
+c o 102 4 17 3 9 4 0	[ 102 4 17 3 9 4 0]
+c o 101 4 17 3 9 4 0	[ 101 4 17 3 9 4 0]
+c o 102 4 21 0 9 3 0	[ 102 4 21 0 9 3 0]
+c o 100 4 21 3 6 3 0	[ 100 4 21 3 6 3 0]
+c o 104 4 19 1 7 6 0	[ 104 4 19 1 7 6 0]
+c o 103 4 19 2 5 7 0	[ 103 4 19 2 5 7 0]
+c o 104 4 20 2 8 3 0	[ 104 4 20 2 8 3 0]
+c o 103 4 20 2 8 3 0	[ 103 4 20 2 8 3 0]
+c o 102 4 20 2 8 3 0	[ 102 4 20 2 8 3 0]
+c o 101 4 20 2 8 3 0	[ 101 4 20 2 8 3 0]
+c o 100 4 20 2 8 3 0	[ 100 4 20 2 8 3 0]
+c o 100 4 20 2 7 4 0	[ 100 4 20 2 7 4 0]
+c o 100 4 20 2 6 5 0	[ 100 4 20 2 6 5 0]
+c o 100 4 20 2 4 7 0	[ 100 4 20 2 4 7 0]
+c o 100 4 20 2 3 8 0	[ 100 4 20 2 3 8 0]
+c o 104 4 20 1 8 4 0	[ 104 4 20 1 8 4 0]
+c o 103 4 20 1 8 4 0	[ 103 4 20 1 8 4 0]
+c o 102 4 20 1 8 4 0	[ 102 4 20 1 8 4 0]
+c o 101 4 20 1 8 4 0	[ 101 4 20 1 8 4 0]
+c o 99 4 20 0 8 5 0	[ 99 4 20 0 8 5 0]
+c o 98 4 20 0 8 5 0	[ 98 4 20 0 8 5 0]
+c o 97 4 20 0 8 5 0	[ 97 4 20 0 8 5 0]
+c o 96 4 20 0 8 5 0	[ 96 4 20 0 8 5 0]
+c o 103 3 20 0 8 5 0	[ 103 3 20 0 8 5 0]
+c o 101 3 20 0 8 5 0	[ 101 3 20 0 8 5 0]
+c o 102 4 19 2 8 4 0	[ 102 4 19 2 8 4 0]
+c o 104 4 19 2 6 6 0	[ 104 4 19 2 6 6 0]
+c o 103 4 20 1 5 7 0	[ 103 4 20 1 5 7 0]
+c o 103 4 20 1 6 6 0	[ 103 4 20 1 6 6 0]
+c o 103 4 18 1 6 8 0	[ 103 4 18 1 6 8 0]
+c o 100 4 18 1 6 8 0	[ 100 4 18 1 6 8 0]
+c o 98 4 18 1 6 8 0	[ 98 4 18 1 6 8 0]
+c o 98 4 18 1 7 7 0	[ 98 4 18 1 7 7 0]
+c o 98 4 18 1 5 9 0	[ 98 4 18 1 5 9 0]
+c o 98 4 19 1 5 8 0	[ 98 4 19 1 5 8 0]
+c o 98 4 19 1 6 7 0	[ 98 4 19 1 6 7 0]
+c o 103 4 17 1 7 8 0	[ 103 4 17 1 7 8 0]
+c o 103 4 17 1 6 9 0	[ 103 4 17 1 6 9 0]
+c o 102 4 17 1 6 9 0	[ 102 4 17 1 6 9 0]
+c o 101 4 17 1 6 9 0	[ 101 4 17 1 6 9 0]
+c o 100 3 17 1 6 9 0	[ 100 3 17 1 6 9 0]
+c o 100 4 19 0 6 8 0	[ 100 4 19 0 6 8 0]
+c o 100 4 18 1 4 10 0	[ 100 4 18 1 4 10 0]
+c o 98 4 18 1 4 10 0	[ 98 4 18 1 4 10 0]
+c o 98 4 19 1 4 9 0	[ 98 4 19 1 4 9 0]
+c o 103 4 19 1 7 6 0	[ 103 4 19 1 7 6 0]
+c o 102 4 19 1 7 6 0	[ 102 4 19 1 7 6 0]
+c o 101 4 19 1 7 6 0	[ 101 4 19 1 7 6 0]
+c o 101 4 19 0 7 7 0	[ 101 4 19 0 7 7 0]
+c o 103 3 19 1 7 6 0	[ 103 3 19 1 7 6 0]
+c o 101 3 19 1 7 6 0	[ 101 3 19 1 7 6 0]
+c o 101 3 18 1 7 7 0	[ 101 3 18 1 7 7 0]
+c o 101 3 17 1 5 10 0	[ 101 3 17 1 5 10 0]
+c o 101 3 18 1 4 10 0	[ 101 3 18 1 4 10 0]
+c o 101 3 18 1 5 9 0	[ 101 3 18 1 5 9 0]
+c o 103 4 16 1 7 9 0	[ 103 4 16 1 7 9 0]
+c o 102 4 16 1 7 9 0	[ 102 4 16 1 7 9 0]
+c o 103 4 16 1 6 10 0	[ 103 4 16 1 6 10 0]
+c o 102 3 19 1 5 8 0	[ 102 3 19 1 5 8 0]
+c o 102 3 19 1 6 7 0	[ 102 3 19 1 6 7 0]
+c o 101 4 19 1 3 10 0	[ 101 4 19 1 3 10 0]
+c o 100 4 18 0 6 9 0	[ 100 4 18 0 6 9 0]
+c o 100 4 18 0 7 8 0	[ 100 4 18 0 7 8 0]
+c o 101 4 19 0 5 9 0	[ 101 4 19 0 5 9 0]
+c o 98 4 19 0 5 9 0	[ 98 4 19 0 5 9 0]
+c o 101 4 16 0 7 10 0	[ 101 4 16 0 7 10 0]
+c o 100 4 16 0 7 10 0	[ 100 4 16 0 7 10 0]
+c o 99 4 16 0 7 10 0	[ 99 4 16 0 7 10 0]
+c o 98 4 17 0 7 9 0	[ 98 4 17 0 7 9 0]
+c o 102 3 19 1 4 9 0	[ 102 3 19 1 4 9 0]
+c o 101 4 15 1 7 10 0	[ 101 4 15 1 7 10 0]
+c o 103 4 18 0 5 10 0	[ 103 4 18 0 5 10 0]
+c o 102 4 18 0 5 10 0	[ 102 4 18 0 5 10 0]
+c o 101 4 18 0 5 10 0	[ 101 4 18 0 5 10 0]
+c o 95 4 18 0 5 10 0	[ 95 4 18 0 5 10 0]
+c o 102 4 17 0 6 10 0	[ 102 4 17 0 6 10 0]
+c o 100 4 17 0 6 10 0	[ 100 4 17 0 6 10 0]
+c o 98 4 17 0 6 10 0	[ 98 4 17 0 6 10 0]
+c o 103 4 19 0 4 10 0	[ 103 4 19 0 4 10 0]
+c o 101 4 19 0 4 10 0	[ 101 4 19 0 4 10 0]
+c o 98 4 17 1 7 8 0	[ 98 4 17 1 7 8 0]
+c o 102 3 17 1 7 8 0	[ 102 3 17 1 7 8 0]
+c o 102 4 16 1 6 10 0	[ 102 4 16 1 6 10 0]
+c o 98 3 16 1 6 10 0	[ 98 3 16 1 6 10 0]
+c
+c  Best solution:                     0
+c  Total time:                  7193.28 s
+c  Nb SAT calls:                    364
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	364	0	0	     7193.28
+c
+c ---------- OUTPUT ---------------
+s SATISFIABLE
+c satisfiable, print lb set (? no
+c 1 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 100 3 17 1 6 9 0
+c ------- 
+c 1 points T
+c ------- 
+c lower bound set of transformed prob
+c ------- 
+c 0 lbs T
+c ------- 
+c 1 nondominated points
+c _consts: 0 0 0 0 0 0 0
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 16978 49512 376
+c objstats 2 14 21 5
+c objstats 3 499 1329 34
+c objstats 4 499 1329 34
+c objstats 5 499 1329 34
+c objstats 6 499 1329 34
+c objstats 7 0 0 0
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0          364          366            1            1         8385              24233        18988              54849                517                  1            -1.0000          7
+cltimestats  time_1stSol    totaltime
+ctimestats         0.11      7193.28

@@ -1,0 +1,833 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file /data/benchmarks/pbmo/set-covering/bp-150-30-5-10-22973-SC.pbmo
+c File size is 8784 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            5                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           150                                                                   |
+c |  Number of hard clauses:         30                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:           0                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.00 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outSCServer/mcsmo/bp-150-30-5-10-22973-SC_.objv
+c effsols_file saved to: instances/outSCServer/mcsmo/bp-150-30-5-10-22973-SC_.effs
+c stats_file saved to: instances/outSCServer/mcsmo/bp-150-30-5-10-22973-SC_.stats
+c lbset_file saved to: instances/outSCServer/mcsmo/bp-150-30-5-10-22973-SC_.lbset
+c igdmo_file saved to: instances/outSCServer/mcsmo/bp-150-30-5-10-22973-SC_.igdmo
+c [Main] mxsolver->search()
+c [MCSMO] buildSolverMO -- nVars: 150 nHard: 30 nSoft: 0 nPB: 0 nObj: 5
+c [checkSatisfiability]
+c first call to solver
+c oi 893 784 675 736 1047
+c updateMOEncoding
+
+c encode (function 0 upper bound: 7386)
+c	min (150)	22 x1 23 x2 85 x3 82 x4 41 x5 23 x6 26 x7 21 x8 90 x9 84 x10 35 x11 90 x12 98 x13 9 x14 43 x15 57 x16 67 x17 61 x18 1 x19 71 x20 ... (150 lits)
+c max obj value: 7386
+c _const: 0
+c [KP::encode] rhs: 7386, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:7386 /tmp/in-serpens-3742665.opb -o /tmp/out-serpens-3742665.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3742665.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3742665.opb /tmp/out-serpens-3742665.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	24953	75403	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 7386)
+c vals size: 0
+c n new clauses: 90310 / 90310
+c n new less clauses: 14907 / 90310
+c different obj values: 7386 (max: 7386)
+c [KP::update]
+
+c encode (function 1 upper bound: 7822)
+c	min (150)	65 x1 44 x2 60 x3 56 x4 19 x5 28 x6 40 x7 90 x8 34 x9 22 x10 66 x11 69 x12 7 x13 17 x14 67 x15 41 x16 74 x17 5 x18 15 x19 33 x20 ... (150 lits)
+c max obj value: 7822
+c _const: 0
+c [KP::encode] rhs: 7822, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:7822 /tmp/in-serpens-3742665.opb -o /tmp/out-serpens-3742665.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3742665.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3742665.opb /tmp/out-serpens-3742665.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	24441	73859	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 7822)
+c vals size: 0
+c n new clauses: 89643 / 89643
+c n new less clauses: 15784 / 89643
+c different obj values: 7822 (max: 7822)
+c [KP::update]
+
+c encode (function 2 upper bound: 6852)
+c	min (150)	30 x1 27 x2 29 x3 87 x4 21 x5 69 x6 90 x7 13 x8 62 x9 1 x10 43 x11 30 x12 19 x13 45 x14 91 x15 71 x16 41 x17 71 x18 94 x19 1 x20 ... (150 lits)
+c max obj value: 6852
+c _const: 0
+c [KP::encode] rhs: 6852, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:6852 /tmp/in-serpens-3742665.opb -o /tmp/out-serpens-3742665.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3742665.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3742665.opb /tmp/out-serpens-3742665.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	22326	67399	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 6852)
+c vals size: 0
+c n new clauses: 81268 / 81268
+c n new less clauses: 13869 / 81268
+c different obj values: 6852 (max: 6852)
+c [KP::update]
+
+c encode (function 3 upper bound: 7171)
+c	min (150)	78 x1 18 x2 98 x3 75 x4 46 x5 86 x6 46 x7 67 x8 52 x9 38 x10 10 x11 53 x12 78 x13 98 x14 14 x15 13 x16 73 x17 35 x18 37 x19 84 x20 ... (150 lits)
+c max obj value: 7171
+c _const: 0
+c [KP::encode] rhs: 7171, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:7171 /tmp/in-serpens-3742665.opb -o /tmp/out-serpens-3742665.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3742665.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3742665.opb /tmp/out-serpens-3742665.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	21557	65083	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 7171)
+c vals size: 0
+c n new clauses: 79586 / 79586
+c n new less clauses: 14503 / 79586
+c different obj values: 7171 (max: 7171)
+c [KP::update]
+
+c encode (function 4 upper bound: 8031)
+c	min (150)	63 x1 15 x2 68 x3 55 x4 90 x5 84 x6 79 x7 55 x8 93 x9 88 x10 75 x11 58 x12 39 x13 25 x14 52 x15 53 x16 2 x17 42 x18 33 x19 45 x20 ... (150 lits)
+c max obj value: 8031
+c _const: 0
+c [KP::encode] rhs: 8031, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:8031 /tmp/in-serpens-3742665.opb -o /tmp/out-serpens-3742665.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-3742665.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-3742665.opb /tmp/out-serpens-3742665.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	23343	70558	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 8031)
+c vals size: 0
+c n new clauses: 86740 / 86740
+c n new less clauses: 16182 / 86740
+c different obj values: 8031 (max: 8031)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 32460 90312 7387
+c objstats 2 32384 89645 7823
+c objstats 3 29299 81270 6853
+c objstats 4 28849 79588 7172
+c objstats 5 31495 86742 8032
+c search
+c o 1001 1008 799 722 408	[ 1001 1008 799 722 408]
+c o 992 991 754 624 383	[ 992 991 754 624 383]
+o 992 991 754 624 383
+c new optimal solution (time: 1.121)
+c o 838 1062 775 589 702	[ 838 1062 775 589 702]
+c o 794 971 675 565 605	[ 794 971 675 565 605]
+c o 777 740 515 545 586	[ 777 740 515 545 586]
+c o 718 738 452 543 534	[ 718 738 452 543 534]
+c o 701 716 443 530 531	[ 701 716 443 530 531]
+o 701 716 443 530 531
+c new optimal solution (time: 156.037)
+c o 696 909 723 714 895	[ 696 909 723 714 895]
+c o 691 860 720 597 847	[ 691 860 720 597 847]
+c o 677 845 430 597 745	[ 677 845 430 597 745]
+c o 633 803 429 462 736	[ 633 803 429 462 736]
+c o 572 663 410 451 652	[ 572 663 410 451 652]
+o 572 663 410 451 652
+c new optimal solution (time: 263.411)
+c o 570 836 670 450 622	[ 570 836 670 450 622]
+c o 551 810 562 431 621	[ 551 810 562 431 621]
+c o 518 767 524 430 620	[ 518 767 524 430 620]
+o 518 767 524 430 620
+c new optimal solution (time: 494.617)
+c o 515 811 721 381 558	[ 515 811 721 381 558]
+o 515 811 721 381 558
+c new optimal solution (time: 507.224)
+c o 790 807 641 422 943	[ 790 807 641 422 943]
+c o 786 793 599 406 931	[ 786 793 599 406 931]
+c o 740 790 585 360 781	[ 740 790 585 360 781]
+c o 707 743 558 309 708	[ 707 743 558 309 708]
+c o 676 709 448 307 672	[ 676 709 448 307 672]
+o 676 709 448 307 672
+c new optimal solution (time: 566.109)
+c o 926 812 450 306 802	[ 926 812 450 306 802]
+c o 811 693 435 294 767	[ 811 693 435 294 767]
+o 811 693 435 294 767
+c new optimal solution (time: 575.236)
+c o 699 692 610 443 886	[ 699 692 610 443 886]
+c o 688 607 491 386 878	[ 688 607 491 386 878]
+c o 634 590 442 353 682	[ 634 590 442 353 682]
+o 634 590 442 353 682
+c new optimal solution (time: 626.141)
+c o 597 587 382 553 658	[ 597 587 382 553 658]
+o 597 587 382 553 658
+c new optimal solution (time: 643.105)
+c o 882 830 572 529 604	[ 882 830 572 529 604]
+c o 770 795 510 514 565	[ 770 795 510 514 565]
+c o 705 672 499 481 561	[ 705 672 499 481 561]
+o 705 672 499 481 561
+c new optimal solution (time: 929.449)
+c o 848 683 375 553 574	[ 848 683 375 553 574]
+c o 818 683 364 520 511	[ 818 683 364 520 511]
+o 818 683 364 520 511
+c new optimal solution (time: 947.701)
+c o 541 747 651 557 840	[ 541 747 651 557 840]
+c o 466 711 633 551 829	[ 466 711 633 551 829]
+c o 462 711 582 527 827	[ 462 711 582 527 827]
+c o 448 708 560 481 791	[ 448 708 560 481 791]
+o 448 708 560 481 791
+c new optimal solution (time: 1009.788)
+c o 612 911 702 402 796	[ 612 911 702 402 796]
+c o 608 906 588 394 796	[ 608 906 588 394 796]
+c o 602 850 548 359 723	[ 602 850 548 359 723]
+c o 573 792 543 347 708	[ 573 792 543 347 708]
+c o 557 686 533 301 664	[ 557 686 533 301 664]
+o 557 686 533 301 664
+c new optimal solution (time: 1115.172)
+c o 571 725 526 609 862	[ 571 725 526 609 862]
+c o 569 682 509 582 735	[ 569 682 509 582 735]
+c o 566 593 469 549 707	[ 566 593 469 549 707]
+o 566 593 469 549 707
+c new optimal solution (time: 1278.451)
+c o 541 589 546 478 716	[ 541 589 546 478 716]
+o 541 589 546 478 716
+c new optimal solution (time: 1311.095)
+c o 674 580 632 527 862	[ 674 580 632 527 862]
+c o 662 552 609 479 848	[ 662 552 609 479 848]
+c o 657 551 524 461 814	[ 657 551 524 461 814]
+c o 633 544 523 425 811	[ 633 544 523 425 811]
+o 633 544 523 425 811
+c new optimal solution (time: 1341.970)
+c o 808 538 483 493 883	[ 808 538 483 493 883]
+c o 791 518 449 464 816	[ 791 518 449 464 816]
+c o 716 492 441 463 768	[ 716 492 441 463 768]
+o 716 492 441 463 768
+c new optimal solution (time: 1346.275)
+c o 867 667 342 605 846	[ 867 667 342 605 846]
+c o 864 629 308 596 827	[ 864 629 308 596 827]
+c o 835 618 308 524 739	[ 835 618 308 524 739]
+c o 746 618 300 512 686	[ 746 618 300 512 686]
+o 746 618 300 512 686
+c new optimal solution (time: 1366.884)
+c o 1020 735 315 510 960	[ 1020 735 315 510 960]
+c o 913 723 310 496 831	[ 913 723 310 496 831]
+c o 864 699 302 465 780	[ 864 699 302 465 780]
+o 864 699 302 465 780
+c new optimal solution (time: 1378.444)
+c o 1055 971 654 472 618	[ 1055 971 654 472 618]
+c o 960 882 568 402 564	[ 960 882 568 402 564]
+c o 937 792 502 342 557	[ 937 792 502 342 557]
+c o 854 786 494 332 552	[ 854 786 494 332 552]
+o 854 786 494 332 552
+c new optimal solution (time: 1390.802)
+c o 759 588 663 423 973	[ 759 588 663 423 973]
+c o 720 584 419 405 779	[ 720 584 419 405 779]
+c o 718 577 405 382 728	[ 718 577 405 382 728]
+o 718 577 405 382 728
+c new optimal solution (time: 1412.953)
+c o 940 578 378 726 1005	[ 940 578 378 726 1005]
+c o 845 574 353 519 758	[ 845 574 353 519 758]
+c o 769 546 334 499 681	[ 769 546 334 499 681]
+o 769 546 334 499 681
+c new optimal solution (time: 1426.113)
+c o 956 753 706 463 646	[ 956 753 706 463 646]
+c o 703 686 513 449 644	[ 703 686 513 449 644]
+c o 692 680 443 366 635	[ 692 680 443 366 635]
+o 692 680 443 366 635
+c new optimal solution (time: 1591.419)
+c o 675 887 495 350 890	[ 675 887 495 350 890]
+c o 645 884 407 334 758	[ 645 884 407 334 758]
+o 645 884 407 334 758
+c new optimal solution (time: 1679.343)
+c o 705 729 406 333 766	[ 705 729 406 333 766]
+c o 682 714 406 310 752	[ 682 714 406 310 752]
+o 682 714 406 310 752
+c new optimal solution (time: 1686.588)
+c o 767 1021 405 349 894	[ 767 1021 405 349 894]
+c o 747 931 390 337 754	[ 747 931 390 337 754]
+c o 707 894 375 328 741	[ 707 894 375 328 741]
+o 707 894 375 328 741
+c new optimal solution (time: 1697.096)
+c o 656 938 525 300 842	[ 656 938 525 300 842]
+c o 642 750 506 300 773	[ 642 750 506 300 773]
+o 642 750 506 300 773
+c new optimal solution (time: 1707.168)
+c o 995 852 403 429 888	[ 995 852 403 429 888]
+c o 926 826 393 423 821	[ 926 826 393 423 821]
+c o 838 606 383 382 760	[ 838 606 383 382 760]
+o 838 606 383 382 760
+c new optimal solution (time: 1726.681)
+c o 678 894 424 545 640	[ 678 894 424 545 640]
+c o 652 751 424 352 631	[ 652 751 424 352 631]
+o 652 751 424 352 631
+c new optimal solution (time: 1773.342)
+c o 953 860 415 515 645	[ 953 860 415 515 645]
+c o 802 742 380 504 571	[ 802 742 380 504 571]
+o 802 742 380 504 571
+c new optimal solution (time: 1795.042)
+c o 778 662 641 460 652	[ 778 662 641 460 652]
+c o 669 629 607 455 641	[ 669 629 607 455 641]
+c o 634 606 579 374 626	[ 634 606 579 374 626]
+o 634 606 579 374 626
+c new optimal solution (time: 1945.764)
+c o 803 969 663 446 615	[ 803 969 663 446 615]
+c o 798 858 661 366 530	[ 798 858 661 366 530]
+c o 689 780 596 362 530	[ 689 780 596 362 530]
+c o 648 672 583 296 528	[ 648 672 583 296 528]
+o 648 672 583 296 528
+c new optimal solution (time: 1966.561)
+c o 624 673 765 425 975	[ 624 673 765 425 975]
+c o 583 658 683 418 883	[ 583 658 683 418 883]
+c o 581 651 669 395 832	[ 581 651 669 395 832]
+c o 579 595 568 367 800	[ 579 595 568 367 800]
+o 579 595 568 367 800
+c new optimal solution (time: 2042.394)
+c o 548 854 695 427 875	[ 548 854 695 427 875]
+c o 507 776 693 416 837	[ 507 776 693 416 837]
+c o 504 715 611 403 821	[ 504 715 611 403 821]
+c o 487 667 538 384 787	[ 487 667 538 384 787]
+o 487 667 538 384 787
+c new optimal solution (time: 2289.957)
+c o 481 777 619 473 963	[ 481 777 619 473 963]
+c o 472 769 608 420 878	[ 472 769 608 420 878]
+c o 470 752 545 368 847	[ 470 752 545 368 847]
+o 470 752 545 368 847
+c new optimal solution (time: 2306.792)
+c o 535 876 520 799 1023	[ 535 876 520 799 1023]
+c o 522 745 504 662 873	[ 522 745 504 662 873]
+c o 479 714 504 648 864	[ 479 714 504 648 864]
+c o 461 663 491 513 845	[ 461 663 491 513 845]
+o 461 663 491 513 845
+c new optimal solution (time: 2344.781)
+c o 454 649 714 659 817	[ 454 649 714 659 817]
+c o 437 649 530 496 781	[ 437 649 530 496 781]
+o 437 649 530 496 781
+c new optimal solution (time: 2357.979)
+c o 643 545 555 544 785	[ 643 545 555 544 785]
+c o 640 537 504 458 785	[ 640 537 504 458 785]
+o 640 537 504 458 785
+c new optimal solution (time: 2403.855)
+c o 845 758 558 455 619	[ 845 758 558 455 619]
+c o 725 747 465 406 616	[ 725 747 465 406 616]
+c o 701 716 442 384 604	[ 701 716 442 384 604]
+o 701 716 442 384 604
+c new optimal solution (time: 2550.239)
+c o 854 879 408 393 702	[ 854 879 408 393 702]
+c o 853 791 407 340 696	[ 853 791 407 340 696]
+c o 774 708 392 339 667	[ 774 708 392 339 667]
+o 774 708 392 339 667
+c new optimal solution (time: 2586.153)
+c o 862 1033 885 292 948	[ 862 1033 885 292 948]
+c o 830 950 861 291 937	[ 830 950 861 291 937]
+c o 827 925 838 257 907	[ 827 925 838 257 907]
+c o 825 766 767 254 832	[ 825 766 767 254 832]
+o 825 766 767 254 832
+c new optimal solution (time: 2593.726)
+c o 730 789 393 551 978	[ 730 789 393 551 978]
+c o 722 758 390 530 965	[ 722 758 390 530 965]
+c o 678 728 370 508 772	[ 678 728 370 508 772]
+c o 677 718 363 486 755	[ 677 718 363 486 755]
+c o 675 718 355 465 730	[ 675 718 355 465 730]
+c o 656 699 352 450 693	[ 656 699 352 450 693]
+o 656 699 352 450 693
+c new optimal solution (time: 2779.051)
+c o 609 569 675 640 938	[ 609 569 675 640 938]
+c o 592 559 551 605 862	[ 592 559 551 605 862]
+c o 584 541 516 467 802	[ 584 541 516 467 802]
+o 584 541 516 467 802
+c new optimal solution (time: 2821.803)
+c o 962 915 352 674 662	[ 962 915 352 674 662]
+c o 847 875 330 559 646	[ 847 875 330 559 646]
+c o 789 821 299 399 645	[ 789 821 299 399 645]
+o 789 821 299 399 645
+c new optimal solution (time: 2829.027)
+c o 1074 866 292 787 1019	[ 1074 866 292 787 1019]
+c o 987 828 285 715 941	[ 987 828 285 715 941]
+c o 924 814 284 710 817	[ 924 814 284 710 817]
+c o 915 757 277 659 779	[ 915 757 277 659 779]
+c o 903 746 273 613 758	[ 903 746 273 613 758]
+c o 852 695 270 587 741	[ 852 695 270 587 741]
+c o 814 620 256 518 703	[ 814 620 256 518 703]
+o 814 620 256 518 703
+c new optimal solution (time: 2831.403)
+c o 781 657 503 477 674	[ 781 657 503 477 674]
+c o 738 648 432 465 620	[ 738 648 432 465 620]
+o 738 648 432 465 620
+c new optimal solution (time: 2927.841)
+c o 781 812 371 662 666	[ 781 812 371 662 666]
+c o 766 778 357 437 666	[ 766 778 357 437 666]
+c o 754 768 310 391 584	[ 754 768 310 391 584]
+o 754 768 310 391 584
+c new optimal solution (time: 2978.505)
+c o 873 766 360 433 743	[ 873 766 360 433 743]
+c o 787 762 337 427 733	[ 787 762 337 427 733]
+c o 761 739 336 389 731	[ 761 739 336 389 731]
+o 761 739 336 389 731
+c new optimal solution (time: 3010.177)
+c o 869 858 381 374 820	[ 869 858 381 374 820]
+c o 850 836 379 366 819	[ 850 836 379 366 819]
+c o 781 800 362 365 797	[ 781 800 362 365 797]
+c o 767 688 357 330 788	[ 767 688 357 330 788]
+o 767 688 357 330 788
+c new optimal solution (time: 3024.929)
+c o 878 740 332 573 611	[ 878 740 332 573 611]
+c o 842 697 325 537 575	[ 842 697 325 537 575]
+o 842 697 325 537 575
+c new optimal solution (time: 3034.743)
+c o 744 713 555 368 607	[ 744 713 555 368 607]
+c o 672 686 544 313 592	[ 672 686 544 313 592]
+o 672 686 544 313 592
+c new optimal solution (time: 3063.963)
+c o 892 920 709 272 952	[ 892 920 709 272 952]
+c o 868 871 705 265 922	[ 868 871 705 265 922]
+c o 800 826 702 265 908	[ 800 826 702 265 908]
+o 800 826 702 265 908
+c new optimal solution (time: 3074.847)
+c o 432 909 728 754 1083	[ 432 909 728 754 1083]
+c o 368 850 682 668 998	[ 368 850 682 668 998]
+c o 346 824 653 665 991	[ 346 824 653 665 991]
+o 346 824 653 665 991
+c new optimal solution (time: 3159.738)
+c o 565 884 520 616 818	[ 565 884 520 616 818]
+c o 543 820 520 607 805	[ 543 820 520 607 805]
+c o 533 770 508 562 803	[ 533 770 508 562 803]
+c o 520 746 496 550 697	[ 520 746 496 550 697]
+c o 520 723 489 472 668	[ 520 723 489 472 668]
+o 520 723 489 472 668
+c new optimal solution (time: 3430.468)
+c o 622 809 437 424 655	[ 622 809 437 424 655]
+o 622 809 437 424 655
+c new optimal solution (time: 3868.076)
+c o 615 879 419 428 950	[ 615 879 419 428 950]
+c o 580 793 414 388 847	[ 580 793 414 388 847]
+o 580 793 414 388 847
+c new optimal solution (time: 4097.000)
+c o 736 822 383 379 740	[ 736 822 383 379 740]
+c o 727 804 380 367 724	[ 727 804 380 367 724]
+c o 720 753 380 358 648	[ 720 753 380 358 648]
+o 720 753 380 358 648
+c new optimal solution (time: 4184.620)
+c o 893 891 650 499 526	[ 893 891 650 499 526]
+c o 867 881 538 499 512	[ 867 881 538 499 512]
+c o 818 838 518 473 501	[ 818 838 518 473 501]
+c o 787 731 470 471 479	[ 787 731 470 471 479]
+o 787 731 470 471 479
+c new optimal solution (time: 4324.535)
+c o 777 975 601 537 501	[ 777 975 601 537 501]
+c o 741 798 528 517 495	[ 741 798 528 517 495]
+c o 735 787 439 483 479	[ 735 787 439 483 479]
+o 735 787 439 483 479
+c new optimal solution (time: 4349.325)
+c o 640 971 632 773 548	[ 640 971 632 773 548]
+c o 637 846 587 765 526	[ 637 846 587 765 526]
+c o 608 820 529 658 525	[ 608 820 529 658 525]
+o 608 820 529 658 525
+c new optimal solution (time: 4437.053)
+c o 725 976 595 680 523	[ 725 976 595 680 523]
+c o 707 959 546 658 521	[ 707 959 546 658 521]
+c o 676 912 489 546 517	[ 676 912 489 546 517]
+c o 639 799 406 546 509	[ 639 799 406 546 509]
+o 639 799 406 546 509
+c new optimal solution (time: 4513.561)
+c o 648 729 390 509 848	[ 648 729 390 509 848]
+c o 629 704 380 500 768	[ 629 704 380 500 768]
+c o 596 677 371 468 716	[ 596 677 371 468 716]
+o 596 677 371 468 716
+c new optimal solution (time: 4654.101)
+c o 588 659 394 605 783	[ 588 659 394 605 783]
+o 588 659 394 605 783
+c new optimal solution (time: 4733.598)
+c o 800 654 395 470 766	[ 800 654 395 470 766]
+c o 737 645 387 367 760	[ 737 645 387 367 760]
+o 737 645 387 367 760
+c new optimal solution (time: 4751.774)
+c o 482 746 803 621 740	[ 482 746 803 621 740]
+c o 479 676 627 442 726	[ 479 676 627 442 726]
+c o 462 638 576 437 726	[ 462 638 576 437 726]
+o 462 638 576 437 726
+c new optimal solution (time: 4830.186)
+c o 542 772 707 417 781	[ 542 772 707 417 781]
+c o 525 727 666 392 747	[ 525 727 666 392 747]
+c o 505 715 626 378 724	[ 505 715 626 378 724]
+o 505 715 626 378 724
+c new optimal solution (time: 4879.687)
+c o 1023 812 752 289 874	[ 1023 812 752 289 874]
+c o 917 811 692 274 783	[ 917 811 692 274 783]
+c o 897 778 654 270 718	[ 897 778 654 270 718]
+c o 660 732 631 270 679	[ 660 732 631 270 679]
+o 660 732 631 270 679
+c new optimal solution (time: 4936.406)
+c o 560 810 517 424 1063	[ 560 810 517 424 1063]
+c o 557 644 507 405 866	[ 557 644 507 405 866]
+o 557 644 507 405 866
+c new optimal solution (time: 5071.346)
+c o 555 762 610 393 753	[ 555 762 610 393 753]
+c o 535 689 596 365 687	[ 535 689 596 365 687]
+o 535 689 596 365 687
+c new optimal solution (time: 5108.838)
+c o 622 774 526 428 797	[ 622 774 526 428 797]
+c o 609 773 517 427 744	[ 609 773 517 427 744]
+c o 607 721 475 376 699	[ 607 721 475 376 699]
+c o 603 592 454 372 648	[ 603 592 454 372 648]
+o 603 592 454 372 648
+c new optimal solution (time: 5281.057)
+c o 435 848 729 655 910	[ 435 848 729 655 910]
+c o 424 831 709 577 909	[ 424 831 709 577 909]
+c o 424 825 649 545 863	[ 424 825 649 545 863]
+c o 418 818 578 496 831	[ 418 818 578 496 831]
+o 418 818 578 496 831
+c new optimal solution (time: 5300.876)
+c o 426 804 702 642 1007	[ 426 804 702 642 1007]
+c o 410 761 661 489 898	[ 410 761 661 489 898]
+o 410 761 661 489 898
+c new optimal solution (time: 5303.870)
+c o 514 794 478 684 917	[ 514 794 478 684 917]
+c o 487 739 449 521 750	[ 487 739 449 521 750]
+o 487 739 449 521 750
+c new optimal solution (time: 5352.601)
+c o 485 798 482 597 960	[ 485 798 482 597 960]
+c o 479 720 475 575 870	[ 479 720 475 575 870]
+o 479 720 475 575 870
+c new optimal solution (time: 5368.647)
+c o 704 758 351 496 657	[ 704 758 351 496 657]
+c o 703 751 328 462 657	[ 703 751 328 462 657]
+o 703 751 328 462 657
+c new optimal solution (time: 5471.783)
+c o 878 746 287 501 882	[ 878 746 287 501 882]
+c o 863 670 273 491 784	[ 863 670 273 491 784]
+o 863 670 273 491 784
+c new optimal solution (time: 5476.181)
+c o 685 887 428 334 728	[ 685 887 428 334 728]
+o 685 887 428 334 728
+c new optimal solution (time: 5504.672)
+c o 817 762 349 400 582	[ 817 762 349 400 582]
+o 817 762 349 400 582
+c new optimal solution (time: 5518.142)
+c o 842 756 346 473 566	[ 842 756 346 473 566]
+o 842 756 346 473 566
+c new optimal solution (time: 5527.144)
+c o 561 629 518 597 947	[ 561 629 518 597 947]
+c o 508 584 511 585 940	[ 508 584 511 585 940]
+o 508 584 511 585 940
+c new optimal solution (time: 5571.674)
+c o 691 561 471 715 842	[ 691 561 471 715 842]
+c o 677 552 442 605 797	[ 677 552 442 605 797]
+c o 666 523 440 436 745	[ 666 523 440 436 745]
+o 666 523 440 436 745
+c new optimal solution (time: 5611.640)
+c o 866 969 974 253 991	[ 866 969 974 253 991]
+c o 860 950 767 253 983	[ 860 950 767 253 983]
+c o 852 879 759 238 956	[ 852 879 759 238 956]
+o 852 879 759 238 956
+c new optimal solution (time: 5638.566)
+c o 582 853 685 610 601	[ 582 853 685 610 601]
+c o 580 813 670 593 598	[ 580 813 670 593 598]
+c o 572 777 573 487 571	[ 572 777 573 487 571]
+o 572 777 573 487 571
+c new optimal solution (time: 5994.239)
+c o 631 952 506 748 629	[ 631 952 506 748 629]
+c o 578 907 499 736 622	[ 578 907 499 736 622]
+c o 557 811 477 625 613	[ 557 811 477 625 613]
+o 557 811 477 625 613
+c new optimal solution (time: 6179.741)
+c o 837 948 522 453 578	[ 837 948 522 453 578]
+c o 699 771 503 449 577	[ 699 771 503 449 577]
+c o 669 704 457 444 566	[ 669 704 457 444 566]
+o 669 704 457 444 566
+c new optimal solution (time: 6593.841)
+c o 787 846 298 694 858	[ 787 846 298 694 858]
+c o 782 722 293 651 782	[ 782 722 293 651 782]
+c o 704 690 285 576 709	[ 704 690 285 576 709]
+o 704 690 285 576 709
+c new optimal solution (time: 6635.562)
+c o 744 728 341 546 839	[ 744 728 341 546 839]
+c o 691 683 334 534 832	[ 691 683 334 534 832]
+c o 664 679 327 474 733	[ 664 679 327 474 733]
+o 664 679 327 474 733
+c new optimal solution (time: 6668.236)
+c o 922 706 429 438 711	[ 922 706 429 438 711]
+c o 881 691 411 426 678	[ 881 691 411 426 678]
+c o 717 679 384 359 669	[ 717 679 384 359 669]
+o 717 679 384 359 669
+c new optimal solution (time: 6903.056)
+c o 743 675 345 603 861	[ 743 675 345 603 861]
+c o 738 661 343 601 720	[ 738 661 343 601 720]
+c o 734 659 305 459 708	[ 734 659 305 459 708]
+o 734 659 305 459 708
+c new optimal solution (time: 6935.899)
+c o 860 569 433 474 965	[ 860 569 433 474 965]
+c o 695 540 419 424 879	[ 695 540 419 424 879]
+o 695 540 419 424 879
+c new optimal solution (time: 6958.572)
+c o 866 802 741 416 498	[ 866 802 741 416 498]
+c o 791 747 651 410 495	[ 791 747 651 410 495]
+o 791 747 651 410 495
+c new optimal solution (time: 6976.304)
+c o 582 796 523 411 688	[ 582 796 523 411 688]
+c o 569 759 489 397 663	[ 569 759 489 397 663]
+c
+c  Best solution:                     0
+c  Total time:                  7187.75 s
+c  Nb SAT calls:                    266
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	266	0	0	     7187.75
+c
+c ---------- OUTPUT ---------------
+s SATISFIABLE
+c satisfiable, print lb set (? no
+c 92 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 992 991 754 624 383
+c pt 701 716 443 530 531
+c pt 572 663 410 451 652
+c pt 518 767 524 430 620
+c pt 515 811 721 381 558
+c pt 676 709 448 307 672
+c pt 811 693 435 294 767
+c pt 634 590 442 353 682
+c pt 597 587 382 553 658
+c pt 705 672 499 481 561
+c pt 818 683 364 520 511
+c pt 448 708 560 481 791
+c pt 557 686 533 301 664
+c pt 566 593 469 549 707
+c pt 541 589 546 478 716
+c pt 633 544 523 425 811
+c pt 716 492 441 463 768
+c pt 746 618 300 512 686
+c pt 864 699 302 465 780
+c pt 854 786 494 332 552
+c pt 718 577 405 382 728
+c pt 769 546 334 499 681
+c pt 692 680 443 366 635
+c pt 645 884 407 334 758
+c pt 682 714 406 310 752
+c pt 707 894 375 328 741
+c pt 642 750 506 300 773
+c pt 838 606 383 382 760
+c pt 652 751 424 352 631
+c pt 802 742 380 504 571
+c pt 634 606 579 374 626
+c pt 648 672 583 296 528
+c pt 579 595 568 367 800
+c pt 487 667 538 384 787
+c pt 470 752 545 368 847
+c pt 461 663 491 513 845
+c pt 437 649 530 496 781
+c pt 640 537 504 458 785
+c pt 701 716 442 384 604
+c pt 774 708 392 339 667
+c pt 825 766 767 254 832
+c pt 656 699 352 450 693
+c pt 584 541 516 467 802
+c pt 789 821 299 399 645
+c pt 814 620 256 518 703
+c pt 738 648 432 465 620
+c pt 754 768 310 391 584
+c pt 761 739 336 389 731
+c pt 767 688 357 330 788
+c pt 842 697 325 537 575
+c pt 672 686 544 313 592
+c pt 800 826 702 265 908
+c pt 346 824 653 665 991
+c pt 520 723 489 472 668
+c pt 622 809 437 424 655
+c pt 580 793 414 388 847
+c pt 720 753 380 358 648
+c pt 787 731 470 471 479
+c pt 735 787 439 483 479
+c pt 608 820 529 658 525
+c pt 639 799 406 546 509
+c pt 596 677 371 468 716
+c pt 588 659 394 605 783
+c pt 737 645 387 367 760
+c pt 462 638 576 437 726
+c pt 505 715 626 378 724
+c pt 660 732 631 270 679
+c pt 557 644 507 405 866
+c pt 535 689 596 365 687
+c pt 603 592 454 372 648
+c pt 418 818 578 496 831
+c pt 410 761 661 489 898
+c pt 487 739 449 521 750
+c pt 479 720 475 575 870
+c pt 703 751 328 462 657
+c pt 863 670 273 491 784
+c pt 685 887 428 334 728
+c pt 817 762 349 400 582
+c pt 842 756 346 473 566
+c pt 508 584 511 585 940
+c pt 666 523 440 436 745
+c pt 852 879 759 238 956
+c pt 572 777 573 487 571
+c pt 557 811 477 625 613
+c pt 669 704 457 444 566
+c pt 704 690 285 576 709
+c pt 664 679 327 474 733
+c pt 717 679 384 359 669
+c pt 734 659 305 459 708
+c pt 695 540 419 424 879
+c pt 791 747 651 410 495
+c pt 569 759 489 397 663
+c ------- 
+c 92 points T
+c ------- 
+c lower bound set of transformed prob
+c lb 992 991 754 624 383
+c lb 701 716 443 530 531
+c lb 572 663 410 451 652
+c lb 518 767 524 430 620
+c lb 515 811 721 381 558
+c lb 676 709 448 307 672
+c lb 811 693 435 294 767
+c lb 634 590 442 353 682
+c lb 597 587 382 553 658
+c lb 705 672 499 481 561
+c lb 818 683 364 520 511
+c lb 448 708 560 481 791
+c lb 557 686 533 301 664
+c lb 566 593 469 549 707
+c lb 541 589 546 478 716
+c lb 633 544 523 425 811
+c lb 716 492 441 463 768
+c lb 746 618 300 512 686
+c lb 864 699 302 465 780
+c lb 854 786 494 332 552
+c lb 718 577 405 382 728
+c lb 769 546 334 499 681
+c lb 692 680 443 366 635
+c lb 645 884 407 334 758
+c lb 682 714 406 310 752
+c lb 707 894 375 328 741
+c lb 642 750 506 300 773
+c lb 838 606 383 382 760
+c lb 652 751 424 352 631
+c lb 802 742 380 504 571
+c lb 634 606 579 374 626
+c lb 648 672 583 296 528
+c lb 579 595 568 367 800
+c lb 487 667 538 384 787
+c lb 470 752 545 368 847
+c lb 461 663 491 513 845
+c lb 437 649 530 496 781
+c lb 640 537 504 458 785
+c lb 701 716 442 384 604
+c lb 774 708 392 339 667
+c lb 825 766 767 254 832
+c lb 656 699 352 450 693
+c lb 584 541 516 467 802
+c lb 789 821 299 399 645
+c lb 814 620 256 518 703
+c lb 738 648 432 465 620
+c lb 754 768 310 391 584
+c lb 761 739 336 389 731
+c lb 767 688 357 330 788
+c lb 842 697 325 537 575
+c lb 672 686 544 313 592
+c lb 800 826 702 265 908
+c lb 346 824 653 665 991
+c lb 520 723 489 472 668
+c lb 622 809 437 424 655
+c lb 580 793 414 388 847
+c lb 720 753 380 358 648
+c lb 787 731 470 471 479
+c lb 735 787 439 483 479
+c lb 608 820 529 658 525
+c lb 639 799 406 546 509
+c lb 596 677 371 468 716
+c lb 588 659 394 605 783
+c lb 737 645 387 367 760
+c lb 462 638 576 437 726
+c lb 505 715 626 378 724
+c lb 660 732 631 270 679
+c lb 557 644 507 405 866
+c lb 535 689 596 365 687
+c lb 603 592 454 372 648
+c lb 418 818 578 496 831
+c lb 410 761 661 489 898
+c lb 487 739 449 521 750
+c lb 479 720 475 575 870
+c lb 703 751 328 462 657
+c lb 863 670 273 491 784
+c lb 685 887 428 334 728
+c lb 817 762 349 400 582
+c lb 842 756 346 473 566
+c lb 508 584 511 585 940
+c lb 666 523 440 436 745
+c lb 852 879 759 238 956
+c lb 572 777 573 487 571
+c lb 557 811 477 625 613
+c lb 669 704 457 444 566
+c lb 704 690 285 576 709
+c lb 664 679 327 474 733
+c lb 717 679 384 359 669
+c lb 734 659 305 459 708
+c lb 695 540 419 424 879
+c lb 791 747 651 410 495
+c lb 569 759 489 397 663
+c ------- 
+c 92 lbs T
+c ------- 
+c 92 nondominated points
+c _consts: 0 0 0 0 0
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 32460 90312 7387
+c objstats 2 32384 89645 7823
+c objstats 3 29299 81270 6853
+c objstats 4 28849 79588 7172
+c objstats 5 31495 86742 8032
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0          266          359           92           92          150                 30       154487             427557              37267                  1            -1.0000          5
+cltimestats  time_1stSol    totaltime
+ctimestats         0.00      7187.75

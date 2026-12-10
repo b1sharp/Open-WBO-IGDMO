@@ -1,0 +1,374 @@
+c
+c Open-WBO:	 a Modular MaxSAT Solver -- based on Glucose4.1 (core version)
+c Version:	 September 2018 -- Release: 2.1
+c Authors:	 Ruben Martins, Vasco Manquinho, Ines Lynce
+c Contributors:	 Miguel Neves, Saurabh Joshi, Norbert Manthey, Mikolas Janota
+c Contact:	 open-wbo@sat.inesc-id.pt -- http://sat.inesc-id.pt/open-wbo/
+c
+c WARNING: for repeatability, setting FPU to use double precision
+c [Main] ParserPB()
+c Instance file instances/AP/AP_3o13n_corr.pbmo
+c File size is 6970 bytes.
+c |                                                                                                       |
+c ========================================[ Problem Statistics ]===========================================
+c |                                                                                                       |
+c |  Problem Format:                 PB                                                                   |
+c |  Number of objectives:            3                                                                   |
+c |  Problem Type:           Unweighted                                                                   |
+c |  Number of variables:           169                                                                   |
+c |  Number of hard clauses:         26                                                                   |
+c |  Number of soft clauses:          0                                                                   |
+c |  Number of cardinality:          26                                                                   |
+c |  Number of PB :                   0                                                                   |
+c |  Parse time:                   0.00 s                                                                 |
+c |                                                                                                       |
+c [Main] mxsolver->loadFormula()
+c [MaxSAT.h: loadFormula] maxsat_formula->convertPBtoMaxSAT()
+c [MaxSAT.h: loadFormula] ubCost: 0
+c set my output files
+c objv_file saved to: instances/outAP/igdmo-i(100)/AP_3o13n_corr_.objv
+c effsols_file saved to: instances/outAP/igdmo-i(100)/AP_3o13n_corr_.effs
+c stats_file saved to: instances/outAP/igdmo-i(100)/AP_3o13n_corr_.stats
+c lbset_file saved to: instances/outAP/igdmo-i(100)/AP_3o13n_corr_.lbset
+c igdmo_file saved to: instances/outAP/igdmo-i(100)/AP_3o13n_corr_.igdmo
+c Reference points file instances/reference/AP_100m/AP_3o13n_corr_.ref
+c Reference points file size is 26 bytes.
+c [Main] mxsolver->search()
+c [IGDMO] buildSolverMO -- nVars: 169 nHard: 26 nSoft: 0 nPB: 0 nObj: 3
+c [checkSatisfiability]
+c first call to solver
+c oi 561 743 1385
+c updateMOEncoding
+
+c encode (function 0 upper bound: 1204)
+c	min (169)	93 x1 75 x2 61 x3 43 x4 52 x5 95 x6 53 x7 7 x8 81 x9 60 x10 86 x11 28 x12 30 x13 33 x14 6 x15 24 x16 98 x17 33 x18 8 x19 71 x20 ... (169 lits)
+c max obj value: 8100
+c _const: 0
+c [KP::encode] rhs: 1204, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:1204 /tmp/in-serpens-235593.opb -o /tmp/out-serpens-235593.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-235593.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-235593.opb /tmp/out-serpens-235593.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	27654	83577	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 1204)
+c vals size: 0
+c n new clauses: 86243 / 86243
+c n new less clauses: 2666 / 86243
+c different obj values: 1204 (max: 1204)
+c [KP::update]
+
+c encode (function 1 upper bound: 1217)
+c	min (169)	29 x1 39 x2 35 x3 60 x4 10 x5 44 x6 9 x7 60 x8 6 x9 22 x10 85 x11 30 x12 30 x13 78 x14 35 x15 33 x16 41 x17 80 x18 5 x19 14 x20 ... (169 lits)
+c max obj value: 8209
+c _const: 0
+c [KP::encode] rhs: 1217, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:1217 /tmp/in-serpens-235593.opb -o /tmp/out-serpens-235593.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-235593.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-235593.opb /tmp/out-serpens-235593.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	26961	81484	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 1217)
+c vals size: 0
+c n new clauses: 84175 / 84175
+c n new less clauses: 2691 / 84175
+c different obj values: 1217 (max: 1217)
+c [KP::update]
+
+c encode (function 2 upper bound: 2311)
+c	min (169)	85 x1 96 x2 114 x3 99 x4 143 x5 66 x6 141 x7 139 x8 122 x9 126 x10 36 x11 148 x12 144 x13 95 x14 167 x15 151 x16 64 x17 93 x18 191 x19 116 x20 ... (169 lits)
+c max obj value: 18448
+c _const: 0
+c [KP::encode] rhs: 2311, epsilon: 1.000000
+c offset: 0
+
+c [KP::run_sat4j]
+c [run_sat4j] cmd: java -jar  external_code/moco/target/org.sat4j.moco.threeAlgorithms-0.0.1-SNAPSHOT-jar-with-dependencies.jar -ib 1 -ul 0:2311 /tmp/in-serpens-235593.opb -o /tmp/out-serpens-235593.mocnf
+c :verbosity 0
+c :decimal-scale 5
+c [run_sat4j] finished
+c [KP::read_mocnf] /tmp/out-serpens-235593.mocnf
+c [KP::read_mocnf] cmd: rm /tmp/in-serpens-235593.opb /tmp/out-serpens-235593.mocnf
+c lkpa nvars nclauses nvars_root
+c kpa	35758	108277	0
+c DP not worth it!
+c [KPA] encode full version -- all obj values (rhs: 2311)
+c vals size: 0
+c n new clauses: 113467 / 113467
+c n new less clauses: 5190 / 113467
+c different obj values: 2311 (max: 2311)
+c [KP::update]
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 28979 86246 1205
+c objstats 2 28299 84178 1218
+c objstats 3 38317 113470 2312
+c search
+c o 558 739 1371	[ 558 739 1371]
+c o 557 738 1377	[ 557 738 1377]
+c o 550 735 1380	[ 550 735 1380]
+c o 554 739 1375	[ 554 739 1375]
+c o 555 727 1375	[ 555 727 1375]
+c o 545 743 1384	[ 545 743 1384]
+c o 545 739 1383	[ 545 739 1383]
+c o 561 737 1368	[ 561 737 1368]
+c o 535 734 1383	[ 535 734 1383]
+c o 555 743 1371	[ 555 743 1371]
+c o 557 738 1369	[ 557 738 1369]
+c o 553 741 1379	[ 553 741 1379]
+c o 548 737 1375	[ 548 737 1375]
+c o 556 742 1366	[ 556 742 1366]
+c o 559 740 1368	[ 559 740 1368]
+c o 561 722 1380	[ 561 722 1380]
+c o 554 733 1370	[ 554 733 1370]
+c o 545 741 1376	[ 545 741 1376]
+c o 554 728 1384	[ 554 728 1384]
+c o 558 728 1369	[ 558 728 1369]
+c o 550 728 1384	[ 550 728 1384]
+c o 551 734 1363	[ 551 734 1363]
+c o 554 743 1355	[ 554 743 1355]
+c o 543 720 1379	[ 543 720 1379]
+c o 548 736 1373	[ 548 736 1373]
+c o 559 742 1361	[ 559 742 1361]
+c o 559 726 1378	[ 559 726 1378]
+c o 560 723 1376	[ 560 723 1376]
+c o 558 740 1362	[ 558 740 1362]
+c o 559 717 1381	[ 559 717 1381]
+c o 544 740 1375	[ 544 740 1375]
+c o 557 732 1372	[ 557 732 1372]
+c o 556 721 1374	[ 556 721 1374]
+c o 560 742 1359	[ 560 742 1359]
+c o 550 736 1372	[ 550 736 1372]
+c o 531 743 1385	[ 531 743 1385]
+c o 560 720 1376	[ 560 720 1376]
+c o 546 738 1378	[ 546 738 1378]
+c o 561 739 1352	[ 561 739 1352]
+c o 540 740 1381	[ 540 740 1381]
+c o 551 731 1370	[ 551 731 1370]
+c o 552 735 1356	[ 552 735 1356]
+c o 555 716 1371	[ 555 716 1371]
+c o 546 739 1372	[ 546 739 1372]
+c o 556 733 1361	[ 556 733 1361]
+c o 548 732 1375	[ 548 732 1375]
+c o 548 716 1382	[ 548 716 1382]
+c o 543 741 1371	[ 543 741 1371]
+c o 561 712 1384	[ 561 712 1384]
+c o 531 741 1379	[ 531 741 1379]
+c o 561 712 1381	[ 561 712 1381]
+c o 549 743 1368	[ 549 743 1368]
+c o 560 714 1383	[ 560 714 1383]
+c o 550 733 1367	[ 550 733 1367]
+c o 552 739 1353	[ 552 739 1353]
+c o 530 740 1382	[ 530 740 1382]
+c o 541 732 1385	[ 541 732 1385]
+c o 544 738 1376	[ 544 738 1376]
+c o 546 737 1378	[ 546 737 1378]
+c o 547 732 1373	[ 547 732 1373]
+c o 552 730 1366	[ 552 730 1366]
+c o 556 729 1368	[ 556 729 1368]
+c o 550 731 1377	[ 550 731 1377]
+c o 538 737 1371	[ 538 737 1371]
+c o 542 736 1374	[ 542 736 1374]
+c o 541 731 1376	[ 541 731 1376]
+c o 545 727 1378	[ 545 727 1378]
+c o 549 739 1370	[ 549 739 1370]
+c o 553 726 1377	[ 553 726 1377]
+c o 548 742 1366	[ 548 742 1366]
+c o 554 726 1369	[ 554 726 1369]
+c o 559 727 1366	[ 559 727 1366]
+c o 540 735 1376	[ 540 735 1376]
+c o 554 725 1376	[ 554 725 1376]
+c o 560 728 1362	[ 560 728 1362]
+c o 551 739 1355	[ 551 739 1355]
+c o 525 743 1380	[ 525 743 1380]
+c o 553 725 1378	[ 553 725 1378]
+c o 553 732 1358	[ 553 732 1358]
+c o 549 742 1365	[ 549 742 1365]
+c o 556 738 1355	[ 556 738 1355]
+c o 529 743 1378	[ 529 743 1378]
+c o 545 740 1362	[ 545 740 1362]
+c o 534 737 1384	[ 534 737 1384]
+c o 551 717 1377	[ 551 717 1377]
+c o 548 739 1369	[ 548 739 1369]
+c o 545 736 1371	[ 545 736 1371]
+c o 529 742 1385	[ 529 742 1385]
+c o 535 740 1379	[ 535 740 1379]
+c o 560 724 1370	[ 560 724 1370]
+c o 552 726 1373	[ 552 726 1373]
+c o 561 731 1358	[ 561 731 1358]
+c o 555 726 1363	[ 555 726 1363]
+c o 550 730 1376	[ 550 730 1376]
+c o 537 743 1374	[ 537 743 1374]
+c o 561 743 1350	[ 561 743 1350]
+c o 556 714 1381	[ 556 714 1381]
+c o 535 731 1384	[ 535 731 1384]
+c o 554 731 1365	[ 554 731 1365]
+c o 547 739 1370	[ 547 739 1370]
+c o 537 731 1383	[ 537 731 1383]
+c o 559 725 1364	[ 559 725 1364]
+c o 555 743 1352	[ 555 743 1352]
+c o 561 710 1383	[ 561 710 1383]
+c o 534 738 1382	[ 534 738 1382]
+c o 550 729 1377	[ 550 729 1377]
+c o 561 715 1378	[ 561 715 1378]
+c o 545 733 1374	[ 545 733 1374]
+c o 551 742 1352	[ 551 742 1352]
+c o 561 714 1378	[ 561 714 1378]
+c o 547 739 1369	[ 547 739 1369]
+c o 556 710 1384	[ 556 710 1384]
+c o 561 715 1372	[ 561 715 1372]
+c o 555 711 1385	[ 555 711 1385]
+c o 561 735 1355	[ 561 735 1355]
+c o 558 722 1370	[ 558 722 1370]
+c o 543 726 1378	[ 543 726 1378]
+c o 549 740 1359	[ 549 740 1359]
+c o 551 734 1358	[ 551 734 1358]
+c o 561 709 1385	[ 561 709 1385]
+c o 554 721 1371	[ 554 721 1371]
+c o 538 736 1382	[ 538 736 1382]
+c o 561 738 1351	[ 561 738 1351]
+c o 535 738 1375	[ 535 738 1375]
+c o 560 716 1369	[ 560 716 1369]
+c o 538 740 1370	[ 538 740 1370]
+c o 546 730 1373	[ 546 730 1373]
+c o 552 729 1370	[ 552 729 1370]
+c o 534 740 1369	[ 534 740 1369]
+c o 561 735 1353	[ 561 735 1353]
+c o 548 733 1362	[ 548 733 1362]
+c o 551 727 1376	[ 551 727 1376]
+c o 548 727 1376	[ 548 727 1376]
+c o 555 709 1376	[ 555 709 1376]
+c o 542 722 1382	[ 542 722 1382]
+c o 541 735 1375	[ 541 735 1375]
+c o 541 737 1365	[ 541 737 1365]
+c o 553 724 1374	[ 553 724 1374]
+c o 543 739 1363	[ 543 739 1363]
+c o 546 716 1383	[ 546 716 1383]
+c o 561 708 1383	[ 561 708 1383]
+c o 551 727 1375	[ 551 727 1375]
+c o 537 737 1374	[ 537 737 1374]
+c o 546 726 1377	[ 546 726 1377]
+c o 528 736 1383	[ 528 736 1383]
+c o 538 736 1381	[ 538 736 1381]
+c o 538 733 1376	[ 538 733 1376]
+c o 541 728 1383	[ 541 728 1383]
+c o 547 742 1357	[ 547 742 1357]
+c o 534 737 1378	[ 534 737 1378]
+c o 549 730 1370	[ 549 730 1370]
+c o 561 706 1380	[ 561 706 1380]
+c o 536 733 1382	[ 536 733 1382]
+c o 538 728 1383	[ 538 728 1383]
+c o 536 728 1382	[ 536 728 1382]
+c o 558 720 1369	[ 558 720 1369]
+c o 526 742 1384	[ 526 742 1384]
+c o 561 724 1368	[ 561 724 1368]
+c o 561 718 1367	[ 561 718 1367]
+c o 558 738 1350	[ 558 738 1350]
+c o 560 707 1385	[ 560 707 1385]
+c o 557 742 1343	[ 557 742 1343]
+c o 556 740 1342	[ 556 740 1342]
+c o 549 729 1365	[ 549 729 1365]
+c o 546 732 1372	[ 546 732 1372]
+c o 550 719 1380	[ 550 719 1380]
+c o 561 729 1360	[ 561 729 1360]
+c o 542 724 1378	[ 542 724 1378]
+c o 550 740 1354	[ 550 740 1354]
+c o 535 733 1382	[ 535 733 1382]
+c o 559 719 1369	[ 559 719 1369]
+c o 551 715 1385	[ 551 715 1385]
+c o 540 741 1367	[ 540 741 1367]
+c o 545 741 1357	[ 545 741 1357]
+c o 552 724 1375	[ 552 724 1375]
+c o 553 726 1371	[ 553 726 1371]
+c o 556 708 1382	[ 556 708 1382]
+c o 525 742 1384	[ 525 742 1384]
+c o 547 731 1370	[ 547 731 1370]
+c o 524 743 1382	[ 524 743 1382]
+c o 552 713 1384	[ 552 713 1384]
+c o 549 724 1375	[ 549 724 1375]
+c o 536 743 1368	[ 536 743 1368]
+c o 526 739 1380	[ 526 739 1380]
+c o 541 728 1380	[ 541 728 1380]
+c o 554 720 1376	[ 554 720 1376]
+c o 549 743 1355	[ 549 743 1355]
+c o 527 737 1385	[ 527 737 1385]
+c o 535 729 1385	[ 535 729 1385]
+c o 548 727 1375	[ 548 727 1375]
+c o 556 714 1375	[ 556 714 1375]
+c o 552 728 1371	[ 552 728 1371]
+c o 555 734 1357	[ 555 734 1357]
+c o 559 723 1367	[ 559 723 1367]
+c o 559 708 1378	[ 559 708 1378]
+c o 545 713 1384	[ 545 713 1384]
+c o 539 723 1382	[ 539 723 1382]
+c o 532 729 1383	[ 532 729 1383]
+c o 541 730 1379	[ 541 730 1379]
+c o 559 723 1363	[ 559 723 1363]
+c o 557 738 1354	[ 557 738 1354]
+c o 547 736 1368	[ 547 736 1368]
+c o 548 723 1374	[ 548 723 1374]
+c o 533 743 1377	[ 533 743 1377]
+c o 527 738 1383	[ 527 738 1383]
+c o 553 720 1373	[ 553 720 1373]
+c o 540 731 1377	[ 540 731 1377]
+c o 552 732 1361	[ 552 732 1361]
+c o 550 717 1377	[ 550 717 1377]
+c o 535 729 1380	[ 535 729 1380]
+c o 557 722 1368	[ 557 722 1368]
+c o 547 729 1373	[ 547 729 1373]
+c o 534 736 1376	[ 534 736 1376]
+c o 554 715 1383	[ 554 715 1383]
+c o 555 731 1361	[ 555 731 1361]
+c o 554 721 1367	[ 554 721 1367]
+c o 547 721 1374	[ 547 721 1374]
+c o 544 734 1375	[ 544 734 1375]
+c o 533 738 1382	[ 533 738 1382]
+c o 522 741 1379	[ 522 741 1379]
+c o 560 732 1349	[ 560 732 1349]
+c
+c  Best solution:                     0
+c  Total time:                  7193.37 s
+c  Nb SAT calls:                    221
+c  Nb UNSAT calls:                    0
+c  Average core size:              0.00
+c  Nb symmetry clauses:               0
+c lfinal satcalls usatcalls best totaltime
+c final	221	0	0	     7193.37
+c
+c ---------- OUTPUT ---------------
+s SATISFIABLE
+c satisfiable, print lb set (? no
+c 2 (efficient) solutions
+c ------- 
+c pts of transformed prob
+c pt 551 734 1358
+c pt 561 706 1380
+c ------- 
+c 2 points T
+c ------- 
+c lower bound set of transformed prob
+c ------- 
+c 0 lbs T
+c ------- 
+c 2 nondominated points
+c _consts: 0 0 0
+c lobjstats obj nvars, nclauses, nrootvars
+c objstats 1 28979 86246 1205
+c objstats 2 28299 84178 1218
+c objstats 3 38317 113470 2312
+clrunstats   nsatcalls_1stSol    nsatcalls       ncalls   n_eff_sols     n_nondom  n_prob_vars     n_prob_clauses n_enc_vars(sum) n_enc_clauses(sum) n_enc_rootvars(sum) n_reencodes  rapprox     nobj
+crunstats            0          221          223            2            2          169                 26        95595             283894               4735                  1            -1.0000          3
+cltimestats  time_1stSol    totaltime
+ctimestats         0.26      7193.38
